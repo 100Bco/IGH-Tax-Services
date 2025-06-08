@@ -53,22 +53,22 @@ export default function Home() {
                 {/* Statistics Row */}
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-6 mb-12 animate-scale-in" style={{ animationDelay: '600ms' }}>
                   <div className="text-center">
-                    <div className="text-3xl md:text-4xl font-bold text-igh-red">
+                    <div className="text-3xl md:text-4xl font-bold" style={{ color: '#dc2626' }}>
                       <AnimatedCounter end={17} suffix="M+" prefix="$" />
                     </div>
-                    <div className="text-sm md:text-base opacity-90">Saved for Clients</div>
+                    <div className="text-sm md:text-base" style={{ color: '#ffffff' }}>Saved for Clients</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-3xl md:text-4xl font-bold text-white">
+                    <div className="text-3xl md:text-4xl font-bold" style={{ color: '#ffffff' }}>
                       <AnimatedCounter end={500} suffix="+" />
                     </div>
-                    <div className="text-sm md:text-base opacity-90">Happy Clients</div>
+                    <div className="text-sm md:text-base" style={{ color: '#ffffff' }}>Happy Clients</div>
                   </div>
                   <div className="text-center col-span-2 md:col-span-1">
-                    <div className="text-3xl md:text-4xl font-bold text-igh-red">
+                    <div className="text-3xl md:text-4xl font-bold" style={{ color: '#dc2626' }}>
                       <AnimatedCounter end={15} suffix=" Years" />
                     </div>
-                    <div className="text-sm md:text-base opacity-90">Experience</div>
+                    <div className="text-sm md:text-base" style={{ color: '#ffffff' }}>Experience</div>
                   </div>
                 </div>
                 
