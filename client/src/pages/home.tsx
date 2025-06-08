@@ -363,8 +363,8 @@ export default function Home() {
             <Card className="text-center hover:shadow-lg transition-shadow">
               <CardContent className="p-6">
                 <FileText className="text-igh-blue w-8 h-8 mx-auto mb-4" />
-                <h3 className="text-lg font-semibold text-igh-gray mb-2">Refund Tracker</h3>
-                <p className="text-gray-600 text-sm mb-4">Check your refund status</p>
+                <h3 className="text-lg font-semibold text-gray-900 mb-2">Refund Tracker</h3>
+                <p className="text-gray-700 text-sm mb-4">Check your refund status</p>
                 <Button variant="link" className="text-igh-blue font-medium p-0">
                   Track Now →
                 </Button>
@@ -374,8 +374,8 @@ export default function Home() {
             <Card className="text-center hover:shadow-lg transition-shadow">
               <CardContent className="p-6">
                 <Calendar className="text-igh-red w-8 h-8 mx-auto mb-4" />
-                <h3 className="text-lg font-semibold text-igh-gray mb-2">Payment Guidelines</h3>
-                <p className="text-gray-600 text-sm mb-4">Due dates & calculators</p>
+                <h3 className="text-lg font-semibold text-gray-900 mb-2">Payment Guidelines</h3>
+                <p className="text-gray-700 text-sm mb-4">Due dates & calculators</p>
                 <Button variant="link" className="text-igh-red font-medium p-0">
                   View Guidelines →
                 </Button>
@@ -385,8 +385,8 @@ export default function Home() {
             <Card className="text-center hover:shadow-lg transition-shadow">
               <CardContent className="p-6">
                 <Briefcase className="text-igh-blue w-8 h-8 mx-auto mb-4" />
-                <h3 className="text-lg font-semibold text-igh-gray mb-2">Business Tools</h3>
-                <p className="text-gray-600 text-sm mb-4">Templates & calendars</p>
+                <h3 className="text-lg font-semibold text-gray-900 mb-2">Business Tools</h3>
+                <p className="text-gray-700 text-sm mb-4">Templates & calendars</p>
                 <Button variant="link" className="text-igh-blue font-medium p-0">
                   Download Tools →
                 </Button>
@@ -396,8 +396,8 @@ export default function Home() {
             <Card className="text-center hover:shadow-lg transition-shadow">
               <CardContent className="p-6">
                 <TrendingUp className="text-igh-red w-8 h-8 mx-auto mb-4" />
-                <h3 className="text-lg font-semibold text-igh-gray mb-2">Tax Education</h3>
-                <p className="text-gray-600 text-sm mb-4">Articles & guides</p>
+                <h3 className="text-lg font-semibold text-gray-900 mb-2">Tax Education</h3>
+                <p className="text-gray-700 text-sm mb-4">Articles & guides</p>
                 <Button variant="link" className="text-igh-red font-medium p-0">
                   Learn More →
                 </Button>
