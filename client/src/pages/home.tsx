@@ -33,20 +33,20 @@ export default function Home() {
       <Navigation />
       
       {/* Hero Section with Asymmetric Layout */}
-      <section className="relative bg-gradient-to-br from-igh-blue via-blue-700 to-blue-800 text-white py-20 lg:py-32 overflow-hidden">
+      <section className="relative bg-gray-900 text-white py-20 lg:py-32 overflow-hidden" style={{ backgroundColor: '#1f2937' }}>
         <FloatingElements />
         
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7">
               <div className="animate-fade-in">
-                <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 text-white">
+                <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6" style={{ color: '#ffffff' }}>
                   Comprehensive Financial & Tax Services
                 </h1>
-                <p className="text-xl md:text-3xl font-light mb-8 opacity-90 animate-slide-up" style={{ animationDelay: '200ms' }}>
+                <p className="text-xl md:text-3xl font-light mb-8 animate-slide-up" style={{ animationDelay: '200ms', color: '#ffffff' }}>
                   Tailored to Your Goals
                 </p>
-                <p className="text-lg md:text-xl mb-12 opacity-80 animate-slide-up" style={{ animationDelay: '400ms' }}>
+                <p className="text-lg md:text-xl mb-12 animate-slide-up" style={{ animationDelay: '400ms', color: '#ffffff' }}>
                   We handle everything—preparation, planning, resolution—so you can focus on what matters.
                 </p>
                 

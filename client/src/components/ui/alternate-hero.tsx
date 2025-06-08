@@ -18,15 +18,15 @@ export function AlternateHero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Trust Indicators Bar */}
         <div className="flex flex-wrap justify-center items-center gap-8 mb-16 animate-fade-in">
-          <div className="flex items-center space-x-2 text-igh-gray">
+          <div className="flex items-center space-x-2 text-gray-900">
             <Star className="w-5 h-5 text-yellow-500" />
             <span className="font-medium">5-Star Rated</span>
           </div>
-          <div className="flex items-center space-x-2 text-igh-gray">
+          <div className="flex items-center space-x-2 text-gray-900">
             <Users className="w-5 h-5 text-igh-blue" />
             <span className="font-medium">500+ Happy Clients</span>
           </div>
-          <div className="flex items-center space-x-2 text-igh-gray">
+          <div className="flex items-center space-x-2 text-gray-900">
             <Trophy className="w-5 h-5 text-igh-red" />
             <span className="font-medium">EA Certified</span>
           </div>
@@ -41,12 +41,12 @@ export function AlternateHero() {
                 <span className="text-igh-blue font-medium">Trusted by Orange County</span>
               </div>
               
-              <h1 className="text-4xl md:text-6xl font-bold text-igh-gray leading-tight mb-6">
+              <h1 className="text-4xl md:text-6xl font-bold text-gray-900 leading-tight mb-6">
                 Stop Overpaying 
                 <span className="text-igh-red"> Taxes</span>
               </h1>
               
-              <p className="text-xl md:text-2xl text-gray-600 mb-8 leading-relaxed">
+              <p className="text-xl md:text-2xl text-gray-700 mb-8 leading-relaxed">
                 Expert tax preparation and financial planning that <strong>saves you money</strong> and eliminates stress.
               </p>
 
