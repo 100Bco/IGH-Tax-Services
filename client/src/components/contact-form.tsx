@@ -88,11 +88,11 @@ export function ContactForm() {
               <Card className="shadow-2xl border-0 bg-gradient-to-br from-white to-blue-50 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-igh-blue/5 rounded-full -translate-y-16 translate-x-16"></div>
                 <CardHeader className="relative z-10">
-                  <CardTitle className="text-2xl font-bold text-igh-gray flex items-center">
+                  <CardTitle className="text-2xl font-bold text-gray-900 flex items-center">
                     <CheckCircle className="w-6 h-6 text-igh-blue mr-2" />
                     Request Free Consultation
                   </CardTitle>
-                  <p className="text-gray-600">Get expert advice tailored to your specific needs</p>
+                  <p className="text-gray-700">Get expert advice tailored to your specific needs</p>
                 </CardHeader>
                 <CardContent className="relative z-10">
                   <Form {...form}>
@@ -215,27 +215,27 @@ export function ContactForm() {
             <SectionReveal delay={400}>
               <div className="space-y-8">
             <div>
-              <h3 className="text-2xl font-semibold text-igh-gray mb-6">Contact Information</h3>
+              <h3 className="text-2xl font-semibold text-gray-900 mb-6">Contact Information</h3>
               <div className="space-y-4">
                 <div className="flex items-start space-x-4">
                   <MapPin className="text-igh-red w-6 h-6 mt-1" />
                   <div>
-                    <p className="font-semibold text-igh-gray">Address</p>
-                    <p className="text-gray-600">11501 Brookhurst St, Ste 204<br />Garden Grove, CA 92840</p>
+                    <p className="font-semibold text-gray-900">Address</p>
+                    <p className="text-gray-700">11501 Brookhurst St, Ste 204<br />Garden Grove, CA 92840</p>
                   </div>
                 </div>
                 <div className="flex items-center space-x-4">
                   <Phone className="text-igh-blue w-6 h-6" />
                   <div>
-                    <p className="font-semibold text-igh-gray">Phone</p>
-                    <p className="text-gray-600">(714) 266-6603</p>
+                    <p className="font-semibold text-gray-900">Phone</p>
+                    <p className="text-gray-700">(714) 266-6603</p>
                   </div>
                 </div>
                 <div className="flex items-center space-x-4">
                   <Mail className="text-igh-red w-6 h-6" />
                   <div>
-                    <p className="font-semibold text-igh-gray">Email</p>
-                    <p className="text-gray-600">ingoodhandsservices714@gmail.com</p>
+                    <p className="font-semibold text-gray-900">Email</p>
+                    <p className="text-gray-700">ingoodhandsservices714@gmail.com</p>
                   </div>
                 </div>
               </div>

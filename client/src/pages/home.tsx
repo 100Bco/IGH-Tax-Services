@@ -270,9 +270,9 @@ export default function Home() {
               <CardContent className="p-8">
                 <div className="text-center mb-6">
                   <FileText className="text-igh-blue w-12 h-12 mx-auto mb-4" />
-                  <h3 className="text-xl font-semibold text-igh-gray mb-4">Tax Preparation</h3>
+                  <h3 className="text-xl font-semibold text-gray-900 mb-4">Tax Preparation</h3>
                 </div>
-                <p className="text-gray-600 mb-6">
+                <p className="text-gray-700 mb-6">
                   Accurate federal & state filings (personal & business) with maximized deductions.
                 </p>
                 <Button className="w-full bg-igh-blue hover:bg-igh-blue/90 text-white font-medium">
@@ -286,9 +286,9 @@ export default function Home() {
               <CardContent className="p-8">
                 <div className="text-center mb-6">
                   <Calendar className="text-igh-blue w-12 h-12 mx-auto mb-4" />
-                  <h3 className="text-xl font-semibold text-igh-gray mb-4">Tax Planning</h3>
+                  <h3 className="text-xl font-semibold text-gray-900 mb-4">Tax Planning</h3>
                 </div>
-                <p className="text-gray-600 mb-6">
+                <p className="text-gray-700 mb-6">
                   Year-round strategies for optimizing withholding, credits, investments.
                 </p>
                 <Button className="w-full bg-igh-blue hover:bg-igh-blue/90 text-white font-medium">
@@ -302,9 +302,9 @@ export default function Home() {
               <CardContent className="p-8">
                 <div className="text-center mb-6">
                   <Scale className="text-igh-blue w-12 h-12 mx-auto mb-4" />
-                  <h3 className="text-xl font-semibold text-igh-gray mb-4">Tax Resolution</h3>
+                  <h3 className="text-xl font-semibold text-gray-900 mb-4">Tax Resolution</h3>
                 </div>
-                <p className="text-gray-600 mb-6">
+                <p className="text-gray-700 mb-6">
                   IRS back taxes, payment plans, penalty abatement, offers-in-compromise.
                 </p>
                 <Button className="w-full bg-igh-red hover:bg-igh-red/90 text-white font-medium">
