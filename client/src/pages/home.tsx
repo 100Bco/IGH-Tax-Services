@@ -2,6 +2,9 @@ import { Navigation } from "@/components/navigation";
 import { Footer } from "@/components/footer";
 import { ContactForm } from "@/components/contact-form";
 import { NewsletterSignup } from "@/components/newsletter-signup";
+import { SectionReveal } from "@/components/ui/section-reveal";
+import { AnimatedCounter } from "@/components/ui/animated-counter";
+import { FloatingElements } from "@/components/ui/floating-elements";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Link } from "wouter";
@@ -16,163 +19,237 @@ import {
   FileText,
   Calendar,
   Scale,
-  Quote
+  Quote,
+  Users,
+  DollarSign,
+  Award,
+  CheckCircle2
 } from "lucide-react";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-white smooth-scroll">
       <Navigation />
       
-      {/* Hero Section */}
-      <section className="bg-gradient-to-br from-igh-blue to-blue-800 text-white py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div>
-              <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6">
-                Comprehensive Financial & Tax Services
-              </h1>
-              <p className="text-xl md:text-2xl font-light mb-8 opacity-90">
-                Tailored to Your Goals
+      {/* Hero Section with Asymmetric Layout */}
+      <section className="relative bg-gradient-to-br from-igh-blue via-blue-700 to-blue-800 text-white py-20 lg:py-32 overflow-hidden">
+        <FloatingElements />
+        
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="grid lg:grid-cols-12 gap-12 items-center">
+            <div className="lg:col-span-7">
+              <div className="animate-fade-in">
+                <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 bg-gradient-to-r from-white to-blue-100 bg-clip-text text-transparent">
+                  Comprehensive Financial & Tax Services
+                </h1>
+                <p className="text-xl md:text-3xl font-light mb-8 opacity-90 animate-slide-up" style={{ animationDelay: '200ms' }}>
+                  Tailored to Your Goals
+                </p>
+                <p className="text-lg md:text-xl mb-12 opacity-80 animate-slide-up" style={{ animationDelay: '400ms' }}>
+                  We handle everything—preparation, planning, resolution—so you can focus on what matters.
+                </p>
+                
+                {/* Statistics Row */}
+                <div className="grid grid-cols-2 md:grid-cols-3 gap-6 mb-12 animate-scale-in" style={{ animationDelay: '600ms' }}>
+                  <div className="text-center">
+                    <div className="text-3xl md:text-4xl font-bold text-igh-red">
+                      <AnimatedCounter end={17} suffix="M+" prefix="$" />
+                    </div>
+                    <div className="text-sm md:text-base opacity-90">Saved for Clients</div>
+                  </div>
+                  <div className="text-center">
+                    <div className="text-3xl md:text-4xl font-bold text-white">
+                      <AnimatedCounter end={500} suffix="+" />
+                    </div>
+                    <div className="text-sm md:text-base opacity-90">Happy Clients</div>
+                  </div>
+                  <div className="text-center col-span-2 md:col-span-1">
+                    <div className="text-3xl md:text-4xl font-bold text-igh-red">
+                      <AnimatedCounter end={15} suffix=" Years" />
+                    </div>
+                    <div className="text-sm md:text-base opacity-90">Experience</div>
+                  </div>
+                </div>
+                
+                <div className="flex flex-col sm:flex-row gap-4 animate-bounce-in" style={{ animationDelay: '800ms' }}>
+                  <Button 
+                    className="bg-igh-red hover:bg-igh-red/90 text-white px-8 py-4 text-lg font-semibold ripple transform transition-all duration-200 hover:scale-105 hover:shadow-xl"
+                    onClick={() => {
+                      const element = document.getElementById('contact-form');
+                      if (element) {
+                        element.scrollIntoView({ behavior: 'smooth' });
+                      }
+                    }}
+                  >
+                    Schedule Free Consultation
+                  </Button>
+                  <Button 
+                    variant="outline" 
+                    className="border-2 border-white text-white hover:bg-white hover:text-igh-blue px-8 py-4 text-lg font-semibold transition-all duration-200 hover:scale-105"
+                    onClick={() => {
+                      const element = document.getElementById('services');
+                      if (element) {
+                        element.scrollIntoView({ behavior: 'smooth' });
+                      }
+                    }}
+                  >
+                    Learn More
+                  </Button>
+                </div>
+              </div>
+            </div>
+            
+            <div className="lg:col-span-5 hidden lg:block">
+              <div className="relative animate-scale-in" style={{ animationDelay: '400ms' }}>
+                <div className="absolute -inset-4 bg-gradient-to-r from-igh-red to-igh-blue rounded-2xl blur-xl opacity-30"></div>
+                <img 
+                  src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                  alt="Professional tax office environment" 
+                  className="relative rounded-2xl shadow-2xl tilt-card"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        {/* Background Pattern */}
+        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white/10 to-transparent"></div>
+      </section>
+
+      {/* Trust Indicators with Enhanced Design */}
+      <SectionReveal>
+        <section className="bg-gradient-to-r from-gray-50 to-blue-50 py-16">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div className="flex items-center justify-center space-x-4 group">
+                <div className="p-4 bg-gradient-to-br from-igh-blue to-blue-600 rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
+                  <Shield className="text-white w-8 h-8" />
+                </div>
+                <div>
+                  <p className="font-bold text-igh-gray text-lg">Federally Authorized</p>
+                  <p className="text-gray-600">Enrolled Agents with MST</p>
+                </div>
+              </div>
+              <div className="flex items-center justify-center space-x-4 group">
+                <div className="p-4 bg-gradient-to-br from-igh-red to-red-600 rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
+                  <MapPin className="text-white w-8 h-8" />
+                </div>
+                <div>
+                  <p className="font-bold text-igh-gray text-lg">Local Experts</p>
+                  <p className="text-gray-600">Serving Orange County since 2024</p>
+                </div>
+              </div>
+              <div className="flex items-center justify-center space-x-4 group">
+                <div className="p-4 bg-gradient-to-br from-igh-blue to-blue-600 rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
+                  <Trophy className="text-white w-8 h-8" />
+                </div>
+                <div>
+                  <p className="font-bold text-igh-gray text-lg">Proven Track Record</p>
+                  <p className="text-gray-600">Millions saved for businesses</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </SectionReveal>
+
+      {/* Services Overview with 3D Cards */}
+      <SectionReveal>
+        <section id="services" className="py-20 bg-gradient-to-b from-white to-gray-50">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-16">
+              <h2 className="text-3xl md:text-5xl font-bold text-igh-gray mb-6 bg-gradient-to-r from-igh-gray to-igh-blue bg-clip-text text-transparent">
+                Our Services
+              </h2>
+              <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                Comprehensive financial solutions designed to maximize your success and minimize your stress
               </p>
-              <p className="text-lg mb-8 opacity-80">
-                We handle everything—preparation, planning, resolution—so you can focus on what matters.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Button 
-                  className="bg-igh-red hover:bg-igh-red/90 text-white px-8 py-4 text-lg font-semibold"
-                  onClick={() => {
-                    const element = document.getElementById('contact-form');
-                    if (element) {
-                      element.scrollIntoView({ behavior: 'smooth' });
-                    }
-                  }}
-                >
-                  Schedule Free Consultation
-                </Button>
-                <Button 
-                  variant="outline" 
-                  className="border-2 border-white text-white hover:bg-white hover:text-igh-blue px-8 py-4 text-lg font-semibold"
-                  onClick={() => {
-                    const element = document.getElementById('services');
-                    if (element) {
-                      element.scrollIntoView({ behavior: 'smooth' });
-                    }
-                  }}
-                >
-                  Learn More
-                </Button>
-              </div>
             </div>
-            <div className="hidden md:block">
-              <img 
-                src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
-                alt="Professional tax office environment" 
-                className="rounded-lg shadow-2xl"
-              />
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+              {/* Tax Services */}
+              <SectionReveal delay={100}>
+                <Card className="tilt-card hover:shadow-2xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-blue-50 relative overflow-hidden group">
+                  <div className="absolute inset-0 bg-gradient-to-br from-igh-blue/5 to-igh-blue/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  <CardContent className="p-8 text-center relative z-10">
+                    <div className="relative mb-6">
+                      <div className="absolute inset-0 bg-igh-blue/20 rounded-full blur-xl scale-75"></div>
+                      <Calculator className="text-igh-blue w-16 h-16 mx-auto relative floating-element" />
+                    </div>
+                    <h3 className="text-xl font-bold text-igh-gray mb-4">Tax Services</h3>
+                    <p className="text-gray-600 mb-6 leading-relaxed">Federal & state preparation, planning, and resolution services</p>
+                    <Link href="/tax-services">
+                      <Button className="bg-igh-blue hover:bg-igh-blue/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
+                        Learn More
+                      </Button>
+                    </Link>
+                  </CardContent>
+                </Card>
+              </SectionReveal>
+
+              {/* Business Services */}
+              <SectionReveal delay={200}>
+                <Card className="tilt-card hover:shadow-2xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-red-50 relative overflow-hidden group">
+                  <div className="absolute inset-0 bg-gradient-to-br from-igh-red/5 to-igh-red/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  <CardContent className="p-8 text-center relative z-10">
+                    <div className="relative mb-6">
+                      <div className="absolute inset-0 bg-igh-red/20 rounded-full blur-xl scale-75"></div>
+                      <Briefcase className="text-igh-red w-16 h-16 mx-auto relative floating-element-slow" />
+                    </div>
+                    <h3 className="text-xl font-bold text-igh-gray mb-4">Business Services</h3>
+                    <p className="text-gray-600 mb-6 leading-relaxed">CFO services, accounting, payroll, and business consulting</p>
+                    <Link href="/business-services">
+                      <Button className="bg-igh-red hover:bg-igh-red/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
+                        Learn More
+                      </Button>
+                    </Link>
+                  </CardContent>
+                </Card>
+              </SectionReveal>
+
+              {/* Financial Services */}
+              <SectionReveal delay={300}>
+                <Card className="tilt-card hover:shadow-2xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-blue-50 relative overflow-hidden group">
+                  <div className="absolute inset-0 bg-gradient-to-br from-igh-blue/5 to-igh-blue/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  <CardContent className="p-8 text-center relative z-10">
+                    <div className="relative mb-6">
+                      <div className="absolute inset-0 bg-igh-blue/20 rounded-full blur-xl scale-75"></div>
+                      <TrendingUp className="text-igh-blue w-16 h-16 mx-auto relative floating-element" />
+                    </div>
+                    <h3 className="text-xl font-bold text-igh-gray mb-4">Financial Services</h3>
+                    <p className="text-gray-600 mb-6 leading-relaxed">Analysis, debt reduction, and financial statement preparation</p>
+                    <Link href="/financial-services">
+                      <Button className="bg-igh-blue hover:bg-igh-blue/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
+                        Learn More
+                      </Button>
+                    </Link>
+                  </CardContent>
+                </Card>
+              </SectionReveal>
+
+              {/* Representation Services */}
+              <SectionReveal delay={400}>
+                <Card className="tilt-card hover:shadow-2xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-red-50 relative overflow-hidden group">
+                  <div className="absolute inset-0 bg-gradient-to-br from-igh-red/5 to-igh-red/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  <CardContent className="p-8 text-center relative z-10">
+                    <div className="relative mb-6">
+                      <div className="absolute inset-0 bg-igh-red/20 rounded-full blur-xl scale-75"></div>
+                      <Gavel className="text-igh-red w-16 h-16 mx-auto relative floating-element-slow" />
+                    </div>
+                    <h3 className="text-xl font-bold text-igh-gray mb-4">Representation</h3>
+                    <p className="text-gray-600 mb-6 leading-relaxed">IRS audit representation and tax issue resolution</p>
+                    <Link href="/representation-services">
+                      <Button className="bg-igh-red hover:bg-igh-red/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
+                        Learn More
+                      </Button>
+                    </Link>
+                  </CardContent>
+                </Card>
+              </SectionReveal>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* Trust Indicators */}
-      <section className="bg-gray-50 py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-            <div className="flex items-center justify-center space-x-4">
-              <Shield className="text-igh-blue w-8 h-8" />
-              <div>
-                <p className="font-semibold text-igh-gray">Federally Authorized</p>
-                <p className="text-sm text-gray-600">Enrolled Agents with MST</p>
-              </div>
-            </div>
-            <div className="flex items-center justify-center space-x-4">
-              <MapPin className="text-igh-red w-8 h-8" />
-              <div>
-                <p className="font-semibold text-igh-gray">Local Experts</p>
-                <p className="text-sm text-gray-600">Serving Orange County since 2024</p>
-              </div>
-            </div>
-            <div className="flex items-center justify-center space-x-4">
-              <Trophy className="text-igh-blue w-8 h-8" />
-              <div>
-                <p className="font-semibold text-igh-gray">Proven Track Record</p>
-                <p className="text-sm text-gray-600">Millions saved for businesses</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Services Overview */}
-      <section id="services" className="py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-igh-gray mb-4">Our Services</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Comprehensive financial solutions designed to maximize your success and minimize your stress
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {/* Tax Services */}
-            <Card className="hover:shadow-xl transition-shadow border-t-4 border-igh-blue">
-              <CardContent className="p-8 text-center">
-                <Calculator className="text-igh-blue w-12 h-12 mx-auto mb-4" />
-                <h3 className="text-xl font-semibold text-igh-gray mb-4">Tax Services</h3>
-                <p className="text-gray-600 mb-6">Federal & state preparation, planning, and resolution services</p>
-                <Link href="/tax-services">
-                  <Button className="bg-igh-blue hover:bg-igh-blue/90 text-white font-medium">
-                    Learn More
-                  </Button>
-                </Link>
-              </CardContent>
-            </Card>
-
-            {/* Business Services */}
-            <Card className="hover:shadow-xl transition-shadow border-t-4 border-igh-red">
-              <CardContent className="p-8 text-center">
-                <Briefcase className="text-igh-red w-12 h-12 mx-auto mb-4" />
-                <h3 className="text-xl font-semibold text-igh-gray mb-4">Business Services</h3>
-                <p className="text-gray-600 mb-6">CFO services, accounting, payroll, and business consulting</p>
-                <Link href="/business-services">
-                  <Button className="bg-igh-red hover:bg-igh-red/90 text-white font-medium">
-                    Learn More
-                  </Button>
-                </Link>
-              </CardContent>
-            </Card>
-
-            {/* Financial Services */}
-            <Card className="hover:shadow-xl transition-shadow border-t-4 border-igh-blue">
-              <CardContent className="p-8 text-center">
-                <TrendingUp className="text-igh-blue w-12 h-12 mx-auto mb-4" />
-                <h3 className="text-xl font-semibold text-igh-gray mb-4">Financial Services</h3>
-                <p className="text-gray-600 mb-6">Analysis, debt reduction, and financial statement preparation</p>
-                <Link href="/financial-services">
-                  <Button className="bg-igh-blue hover:bg-igh-blue/90 text-white font-medium">
-                    Learn More
-                  </Button>
-                </Link>
-              </CardContent>
-            </Card>
-
-            {/* Representation Services */}
-            <Card className="hover:shadow-xl transition-shadow border-t-4 border-igh-red">
-              <CardContent className="p-8 text-center">
-                <Gavel className="text-igh-red w-12 h-12 mx-auto mb-4" />
-                <h3 className="text-xl font-semibold text-igh-gray mb-4">Representation</h3>
-                <p className="text-gray-600 mb-6">IRS audit representation and tax issue resolution</p>
-                <Link href="/representation-services">
-                  <Button className="bg-igh-red hover:bg-igh-red/90 text-white font-medium">
-                    Learn More
-                  </Button>
-                </Link>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
+        </section>
+      </SectionReveal>
 
       {/* Tax Services Preview */}
       <section className="bg-gray-50 py-20">
