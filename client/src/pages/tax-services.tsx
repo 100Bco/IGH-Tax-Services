@@ -33,9 +33,9 @@ export default function TaxServices() {
               <CardContent className="p-8">
                 <div className="text-center mb-6">
                   <FileText className="text-igh-blue w-16 h-16 mx-auto mb-4" />
-                  <h3 className="text-2xl font-semibold text-igh-gray mb-4">Tax Preparation</h3>
+                  <h3 className="text-2xl font-semibold text-gray-900 mb-4">Tax Preparation</h3>
                 </div>
-                <p className="text-gray-600 mb-6">
+                <p className="text-gray-700 mb-6">
                   Accurate federal & state filings (personal & business) with maximized deductions.
                 </p>
                 <ul className="text-gray-600 space-y-2 mb-6">

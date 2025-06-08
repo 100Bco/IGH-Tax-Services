@@ -33,9 +33,9 @@ export default function BusinessServices() {
               <CardContent className="p-8">
                 <div className="flex items-center mb-4">
                   <Calculator className="text-igh-red w-8 h-8 mr-3" />
-                  <h3 className="text-2xl font-semibold text-igh-gray">Accounting & Bookkeeping</h3>
+                  <h3 className="text-2xl font-semibold text-gray-900">Accounting & Bookkeeping</h3>
                 </div>
-                <p className="text-gray-600 mb-4">
+                <p className="text-gray-700 mb-4">
                   Weekly or monthly ledger management, reconciliations, payroll coordination.
                 </p>
                 <ul className="text-gray-600 space-y-2 mb-6">
@@ -64,9 +64,9 @@ export default function BusinessServices() {
               <CardContent className="p-8">
                 <div className="flex items-center mb-4">
                   <Users className="text-igh-blue w-8 h-8 mr-3" />
-                  <h3 className="text-2xl font-semibold text-igh-gray">Payroll Services</h3>
+                  <h3 className="text-2xl font-semibold text-gray-900">Payroll Services</h3>
                 </div>
-                <p className="text-gray-600 mb-4">
+                <p className="text-gray-700 mb-4">
                   Compliance with federal, state payroll & unemployment tax filings.
                 </p>
                 <ul className="text-gray-600 space-y-2 mb-6">

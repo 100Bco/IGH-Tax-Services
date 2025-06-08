@@ -36,8 +36,8 @@ export default function RepresentationServices() {
                     <Shield className="w-8 h-8" />
                   </div>
                   <div>
-                    <h3 className="text-2xl font-semibold text-igh-gray mb-2">IRS & State Audit Representation</h3>
-                    <p className="text-gray-600">
+                    <h3 className="text-2xl font-semibold text-gray-900 mb-2">IRS & State Audit Representation</h3>
+                    <p className="text-gray-700">
                       Full advocacy during audits, prior file returns, documentation preparation, and representation before the IRS and state tax authorities.
                     </p>
                     <ul className="mt-3 text-gray-600 space-y-1">
@@ -63,8 +63,8 @@ export default function RepresentationServices() {
                     <Zap className="w-8 h-8" />
                   </div>
                   <div>
-                    <h3 className="text-2xl font-semibold text-igh-gray mb-2">Preemptive IRS Execution</h3>
-                    <p className="text-gray-600">
+                    <h3 className="text-2xl font-semibold text-gray-900 mb-2">Preemptive IRS Execution</h3>
+                    <p className="text-gray-700">
                       Stop IRS action before it starts—analyze notices & respond proactively to prevent escalation and protect your assets.
                     </p>
                     <ul className="mt-3 text-gray-600 space-y-1">
