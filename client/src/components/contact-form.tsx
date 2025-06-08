@@ -9,9 +9,10 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
+import { SectionReveal } from "@/components/ui/section-reveal";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
-import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, Send, CheckCircle } from "lucide-react";
 
 const consultationSchema = z.object({
   firstName: z.string().min(1, "First name is required"),
@@ -63,23 +64,40 @@ export function ContactForm() {
   };
 
   return (
-    <section className="py-20 bg-gray-50" id="contact-form">
+    <section className="py-20 bg-gradient-to-b from-gray-50 to-white" id="contact-form">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-igh-gray mb-4">Get Started Today</h2>
-          <p className="text-xl text-gray-600">Schedule your free consultation and discover how we can help</p>
-        </div>
+        <SectionReveal>
+          <div className="text-center mb-16">
+            <div className="flex justify-center mb-4">
+              <div className="p-4 bg-gradient-to-br from-igh-blue to-blue-600 rounded-2xl shadow-lg floating-element">
+                <Send className="w-8 h-8 text-white" />
+              </div>
+            </div>
+            <h2 className="text-3xl md:text-5xl font-bold text-igh-gray mb-6 bg-gradient-to-r from-igh-gray to-igh-blue bg-clip-text text-transparent">
+              Get Started Today
+            </h2>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
+              Schedule your free consultation and discover how we can help maximize your financial success
+            </p>
+          </div>
+        </SectionReveal>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-          {/* Contact Form */}
-          <Card className="shadow-lg">
-            <CardHeader>
-              <CardTitle className="text-2xl font-semibold text-igh-gray">Request Free Consultation</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <Form {...form}>
-                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {/* Enhanced Contact Form */}
+            <SectionReveal delay={200}>
+              <Card className="shadow-2xl border-0 bg-gradient-to-br from-white to-blue-50 relative overflow-hidden">
+                <div className="absolute top-0 right-0 w-32 h-32 bg-igh-blue/5 rounded-full -translate-y-16 translate-x-16"></div>
+                <CardHeader className="relative z-10">
+                  <CardTitle className="text-2xl font-bold text-igh-gray flex items-center">
+                    <CheckCircle className="w-6 h-6 text-igh-blue mr-2" />
+                    Request Free Consultation
+                  </CardTitle>
+                  <p className="text-gray-600">Get expert advice tailored to your specific needs</p>
+                </CardHeader>
+                <CardContent className="relative z-10">
+                  <Form {...form}>
+                    <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <FormField
                       control={form.control}
                       name="firstName"
@@ -180,20 +198,22 @@ export function ContactForm() {
                     )}
                   />
                   
-                  <Button 
-                    type="submit" 
-                    className="w-full bg-igh-blue hover:bg-igh-blue/90 text-white font-semibold text-lg py-3"
-                    disabled={consultationMutation.isPending}
-                  >
-                    {consultationMutation.isPending ? "Submitting..." : "Schedule Free Consultation"}
-                  </Button>
-                </form>
-              </Form>
-            </CardContent>
-          </Card>
+                      <Button 
+                        type="submit" 
+                        className="w-full bg-igh-blue hover:bg-igh-blue/90 text-white font-semibold text-lg py-3 ripple transition-all duration-200 hover:scale-105"
+                        disabled={consultationMutation.isPending}
+                      >
+                        {consultationMutation.isPending ? "Submitting..." : "Schedule Free Consultation"}
+                      </Button>
+                    </form>
+                  </Form>
+                </CardContent>
+              </Card>
+            </SectionReveal>
 
-          {/* Contact Information */}
-          <div className="space-y-8">
+            {/* Enhanced Contact Information */}
+            <SectionReveal delay={400}>
+              <div className="space-y-8">
             <div>
               <h3 className="text-2xl font-semibold text-igh-gray mb-6">Contact Information</h3>
               <div className="space-y-4">
@@ -250,6 +270,7 @@ export function ContactForm() {
               <p className="text-gray-500">Interactive Map</p>
             </div>
           </div>
+        </SectionReveal>
         </div>
       </div>
     </section>
