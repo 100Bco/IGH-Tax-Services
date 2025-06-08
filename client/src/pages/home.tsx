@@ -145,8 +145,8 @@ export default function Home() {
                   <Trophy className="text-white w-8 h-8" />
                 </div>
                 <div>
-                  <p className="font-bold text-igh-gray text-lg">Proven Track Record</p>
-                  <p className="text-gray-600">Millions saved for businesses</p>
+                  <p className="font-bold text-gray-900 text-lg">Proven Track Record</p>
+                  <p className="text-gray-700">Millions saved for businesses</p>
                 </div>
               </div>
             </div>
@@ -159,7 +159,7 @@ export default function Home() {
         <section id="services" className="py-20 bg-gradient-to-b from-white to-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-5xl font-bold text-igh-gray mb-6 bg-gradient-to-r from-igh-gray to-igh-blue bg-clip-text text-transparent">
+              <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6">
                 Our Services
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
@@ -177,8 +177,8 @@ export default function Home() {
                       <div className="absolute inset-0 bg-igh-blue/20 rounded-full blur-xl scale-75"></div>
                       <Calculator className="text-igh-blue w-16 h-16 mx-auto relative floating-element" />
                     </div>
-                    <h3 className="text-xl font-bold text-igh-gray mb-4">Tax Services</h3>
-                    <p className="text-gray-600 mb-6 leading-relaxed">Federal & state preparation, planning, and resolution services</p>
+                    <h3 className="text-xl font-bold text-gray-900 mb-4">Tax Services</h3>
+                    <p className="text-gray-700 mb-6 leading-relaxed">Federal & state preparation, planning, and resolution services</p>
                     <Link href="/tax-services">
                       <Button className="bg-igh-blue hover:bg-igh-blue/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
                         Learn More
@@ -197,8 +197,8 @@ export default function Home() {
                       <div className="absolute inset-0 bg-igh-red/20 rounded-full blur-xl scale-75"></div>
                       <Briefcase className="text-igh-red w-16 h-16 mx-auto relative floating-element-slow" />
                     </div>
-                    <h3 className="text-xl font-bold text-igh-gray mb-4">Business Services</h3>
-                    <p className="text-gray-600 mb-6 leading-relaxed">CFO services, accounting, payroll, and business consulting</p>
+                    <h3 className="text-xl font-bold text-gray-900 mb-4">Business Services</h3>
+                    <p className="text-gray-700 mb-6 leading-relaxed">CFO services, accounting, payroll, and business consulting</p>
                     <Link href="/business-services">
                       <Button className="bg-igh-red hover:bg-igh-red/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
                         Learn More
@@ -217,8 +217,8 @@ export default function Home() {
                       <div className="absolute inset-0 bg-igh-blue/20 rounded-full blur-xl scale-75"></div>
                       <TrendingUp className="text-igh-blue w-16 h-16 mx-auto relative floating-element" />
                     </div>
-                    <h3 className="text-xl font-bold text-igh-gray mb-4">Financial Services</h3>
-                    <p className="text-gray-600 mb-6 leading-relaxed">Analysis, debt reduction, and financial statement preparation</p>
+                    <h3 className="text-xl font-bold text-gray-900 mb-4">Financial Services</h3>
+                    <p className="text-gray-700 mb-6 leading-relaxed">Analysis, debt reduction, and financial statement preparation</p>
                     <Link href="/financial-services">
                       <Button className="bg-igh-blue hover:bg-igh-blue/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
                         Learn More
@@ -237,8 +237,8 @@ export default function Home() {
                       <div className="absolute inset-0 bg-igh-red/20 rounded-full blur-xl scale-75"></div>
                       <Gavel className="text-igh-red w-16 h-16 mx-auto relative floating-element-slow" />
                     </div>
-                    <h3 className="text-xl font-bold text-igh-gray mb-4">Representation</h3>
-                    <p className="text-gray-600 mb-6 leading-relaxed">IRS audit representation and tax issue resolution</p>
+                    <h3 className="text-xl font-bold text-gray-900 mb-4">Representation</h3>
+                    <p className="text-gray-700 mb-6 leading-relaxed">IRS audit representation and tax issue resolution</p>
                     <Link href="/representation-services">
                       <Button className="bg-igh-red hover:bg-igh-red/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
                         Learn More
@@ -256,7 +256,7 @@ export default function Home() {
       <section className="bg-gray-50 py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-igh-gray mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
               Maximize Your Refunds & Minimize Tax Stress
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
