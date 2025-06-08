@@ -46,8 +46,8 @@ export default function Resources() {
             <Card className="hover:shadow-lg transition-shadow cursor-pointer">
               <CardContent className="p-6 text-center">
                 <Search className="text-igh-blue w-12 h-12 mx-auto mb-4" />
-                <h3 className="text-lg font-semibold text-igh-gray mb-2">Refund Tracker</h3>
-                <p className="text-gray-600 text-sm mb-4">Check your federal and state refund status</p>
+                <h3 className="text-lg font-semibold text-gray-900 mb-2">Refund Tracker</h3>
+                <p className="text-gray-700 text-sm mb-4">Check your federal and state refund status</p>
                 <Button 
                   variant="link" 
                   className="text-igh-blue font-medium p-0"
@@ -62,8 +62,8 @@ export default function Resources() {
             <Card className="hover:shadow-lg transition-shadow cursor-pointer">
               <CardContent className="p-6 text-center">
                 <Calendar className="text-igh-red w-12 h-12 mx-auto mb-4" />
-                <h3 className="text-lg font-semibold text-igh-gray mb-2">Payment Guidelines</h3>
-                <p className="text-gray-600 text-sm mb-4">Due dates, calculators & payment options</p>
+                <h3 className="text-lg font-semibold text-gray-900 mb-2">Payment Guidelines</h3>
+                <p className="text-gray-700 text-sm mb-4">Due dates, calculators & payment options</p>
                 <Button 
                   variant="link" 
                   className="text-igh-red font-medium p-0"
@@ -83,8 +83,8 @@ export default function Resources() {
             <Card className="hover:shadow-lg transition-shadow cursor-pointer">
               <CardContent className="p-6 text-center">
                 <Building className="text-igh-blue w-12 h-12 mx-auto mb-4" />
-                <h3 className="text-lg font-semibold text-igh-gray mb-2">Business Tools</h3>
-                <p className="text-gray-600 text-sm mb-4">Templates, calendars & business resources</p>
+                <h3 className="text-lg font-semibold text-gray-900 mb-2">Business Tools</h3>
+                <p className="text-gray-700 text-sm mb-4">Templates, calendars & business resources</p>
                 <Button 
                   variant="link" 
                   className="text-igh-blue font-medium p-0"
@@ -104,8 +104,8 @@ export default function Resources() {
             <Card className="hover:shadow-lg transition-shadow cursor-pointer">
               <CardContent className="p-6 text-center">
                 <GraduationCap className="text-igh-red w-12 h-12 mx-auto mb-4" />
-                <h3 className="text-lg font-semibold text-igh-gray mb-2">Tax Education</h3>
-                <p className="text-gray-600 text-sm mb-4">Articles, guides & educational content</p>
+                <h3 className="text-lg font-semibold text-gray-900 mb-2">Tax Education</h3>
+                <p className="text-gray-700 text-sm mb-4">Articles, guides & educational content</p>
                 <Button 
                   variant="link" 
                   className="text-igh-red font-medium p-0"
