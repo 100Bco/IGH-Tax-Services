@@ -5,6 +5,7 @@ import { NewsletterSignup } from "@/components/newsletter-signup";
 import { SectionReveal } from "@/components/ui/section-reveal";
 import { AnimatedCounter } from "@/components/ui/animated-counter";
 import { FloatingElements } from "@/components/ui/floating-elements";
+import { FAQSection } from "@/components/ui/faq-section";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Link } from "wouter";
@@ -313,16 +314,37 @@ export default function Home() {
             </Card>
           </div>
 
-          {/* Client Testimonial */}
-          <Card className="bg-igh-blue text-white text-center">
-            <CardContent className="p-8">
-              <Quote className="w-8 h-8 mx-auto mb-4 opacity-70" />
-              <p className="text-xl mb-4">
-                "They saved us over $17 million—top-tier planning."
-              </p>
-              <p className="font-semibold">— Darlena Tran, EA</p>
-            </CardContent>
-          </Card>
+          {/* Enhanced Client Testimonial */}
+          <SectionReveal delay={400}>
+            <Card className="bg-gradient-to-br from-igh-blue to-blue-800 text-white text-center relative overflow-hidden">
+              <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -translate-y-16 translate-x-16"></div>
+              <div className="absolute bottom-0 left-0 w-24 h-24 bg-igh-red/20 rounded-full translate-y-12 -translate-x-12"></div>
+              <CardContent className="p-12 relative z-10">
+                <div className="mb-6">
+                  <Quote className="w-12 h-12 mx-auto mb-4 opacity-80 floating-element" />
+                  <div className="flex justify-center mb-4">
+                    {[1,2,3,4,5].map((star) => (
+                      <div key={star} className="w-6 h-6 text-yellow-300 animate-pulse" style={{ animationDelay: `${star * 200}ms` }}>
+                        ⭐
+                      </div>
+                    ))}
+                  </div>
+                </div>
+                <p className="text-2xl mb-6 font-light leading-relaxed">
+                  "They saved us over <span className="font-bold text-igh-red">$17 million</span>—top-tier planning and exceptional service."
+                </p>
+                <div className="flex items-center justify-center space-x-4">
+                  <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center">
+                    <Award className="w-8 h-8 text-white" />
+                  </div>
+                  <div className="text-left">
+                    <p className="font-bold text-lg">Darlena Tran, EA</p>
+                    <p className="text-blue-200">Enrolled Agent</p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </SectionReveal>
         </div>
       </section>
 
@@ -387,6 +409,9 @@ export default function Home() {
           <NewsletterSignup />
         </div>
       </section>
+
+      {/* FAQ Section */}
+      <FAQSection />
 
       <ContactForm />
       <Footer />

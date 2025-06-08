@@ -49,6 +49,7 @@ export class MemStorage implements IStorage {
     const consultation: Consultation = {
       ...insertConsultation,
       id,
+      message: insertConsultation.message || null,
       createdAt: new Date(),
     };
     this.consultations.set(id, consultation);
