@@ -73,7 +73,7 @@ export function ContactForm() {
                 <Send className="w-8 h-8 text-white" />
               </div>
             </div>
-            <h2 className="text-3xl md:text-5xl font-bold text-igh-gray mb-6 bg-gradient-to-r from-igh-gray to-igh-blue bg-clip-text text-transparent">
+            <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6">
               Get Started Today
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">

@@ -40,7 +40,7 @@ export default function Home() {
           <div className="grid lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7">
               <div className="animate-fade-in">
-                <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 bg-gradient-to-r from-white to-blue-100 bg-clip-text text-transparent">
+                <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 text-white">
                   Comprehensive Financial & Tax Services
                 </h1>
                 <p className="text-xl md:text-3xl font-light mb-8 opacity-90 animate-slide-up" style={{ animationDelay: '200ms' }}>
@@ -127,8 +127,8 @@ export default function Home() {
                   <Shield className="text-white w-8 h-8" />
                 </div>
                 <div>
-                  <p className="font-bold text-igh-gray text-lg">Federally Authorized</p>
-                  <p className="text-gray-600">Enrolled Agents with MST</p>
+                  <p className="font-bold text-gray-900 text-lg">Federally Authorized</p>
+                  <p className="text-gray-700">Enrolled Agents with MST</p>
                 </div>
               </div>
               <div className="flex items-center justify-center space-x-4 group">
@@ -136,8 +136,8 @@ export default function Home() {
                   <MapPin className="text-white w-8 h-8" />
                 </div>
                 <div>
-                  <p className="font-bold text-igh-gray text-lg">Local Experts</p>
-                  <p className="text-gray-600">Serving Orange County since 2024</p>
+                  <p className="font-bold text-gray-900 text-lg">Local Experts</p>
+                  <p className="text-gray-700">Serving Orange County since 2024</p>
                 </div>
               </div>
               <div className="flex items-center justify-center space-x-4 group">
