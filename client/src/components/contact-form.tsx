@@ -1,0 +1,257 @@
+import { useState } from "react";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { useMutation } from "@tanstack/react-query";
+import { z } from "zod";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
+import { Input } from "@/components/ui/input";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Textarea } from "@/components/ui/textarea";
+import { useToast } from "@/hooks/use-toast";
+import { apiRequest } from "@/lib/queryClient";
+import { MapPin, Phone, Mail, Clock } from "lucide-react";
+
+const consultationSchema = z.object({
+  firstName: z.string().min(1, "First name is required"),
+  lastName: z.string().min(1, "Last name is required"),
+  email: z.string().email("Invalid email address"),
+  phone: z.string().min(1, "Phone number is required"),
+  serviceInterest: z.string().min(1, "Please select a service"),
+  message: z.string().optional(),
+});
+
+type ConsultationForm = z.infer<typeof consultationSchema>;
+
+export function ContactForm() {
+  const { toast } = useToast();
+  
+  const form = useForm<ConsultationForm>({
+    resolver: zodResolver(consultationSchema),
+    defaultValues: {
+      firstName: "",
+      lastName: "",
+      email: "",
+      phone: "",
+      serviceInterest: "",
+      message: "",
+    },
+  });
+
+  const consultationMutation = useMutation({
+    mutationFn: (data: ConsultationForm) => 
+      apiRequest("POST", "/api/consultations", data),
+    onSuccess: () => {
+      toast({
+        title: "Consultation Requested",
+        description: "Thank you for your inquiry! We will contact you soon.",
+      });
+      form.reset();
+    },
+    onError: (error) => {
+      toast({
+        title: "Error",
+        description: "Failed to submit consultation request. Please try again.",
+        variant: "destructive",
+      });
+    },
+  });
+
+  const onSubmit = (data: ConsultationForm) => {
+    consultationMutation.mutate(data);
+  };
+
+  return (
+    <section className="py-20 bg-gray-50" id="contact-form">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-4xl font-bold text-igh-gray mb-4">Get Started Today</h2>
+          <p className="text-xl text-gray-600">Schedule your free consultation and discover how we can help</p>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          {/* Contact Form */}
+          <Card className="shadow-lg">
+            <CardHeader>
+              <CardTitle className="text-2xl font-semibold text-igh-gray">Request Free Consultation</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <Form {...form}>
+                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <FormField
+                      control={form.control}
+                      name="firstName"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel>First Name</FormLabel>
+                          <FormControl>
+                            <Input placeholder="First Name" {...field} />
+                          </FormControl>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+                    <FormField
+                      control={form.control}
+                      name="lastName"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel>Last Name</FormLabel>
+                          <FormControl>
+                            <Input placeholder="Last Name" {...field} />
+                          </FormControl>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+                  </div>
+                  
+                  <FormField
+                    control={form.control}
+                    name="email"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Email Address</FormLabel>
+                        <FormControl>
+                          <Input type="email" placeholder="Email Address" {...field} />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+                  
+                  <FormField
+                    control={form.control}
+                    name="phone"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Phone Number</FormLabel>
+                        <FormControl>
+                          <Input type="tel" placeholder="Phone Number" {...field} />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+                  
+                  <FormField
+                    control={form.control}
+                    name="serviceInterest"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Service Interest</FormLabel>
+                        <Select onValueChange={field.onChange} defaultValue={field.value}>
+                          <FormControl>
+                            <SelectTrigger>
+                              <SelectValue placeholder="Select Service Interest" />
+                            </SelectTrigger>
+                          </FormControl>
+                          <SelectContent>
+                            <SelectItem value="tax-preparation">Tax Preparation</SelectItem>
+                            <SelectItem value="business-services">Business Services</SelectItem>
+                            <SelectItem value="financial-planning">Financial Planning</SelectItem>
+                            <SelectItem value="irs-representation">IRS Representation</SelectItem>
+                            <SelectItem value="tax-planning">Tax Planning</SelectItem>
+                            <SelectItem value="other">Other</SelectItem>
+                          </SelectContent>
+                        </Select>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+                  
+                  <FormField
+                    control={form.control}
+                    name="message"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Message (Optional)</FormLabel>
+                        <FormControl>
+                          <Textarea 
+                            placeholder="Tell us about your needs..." 
+                            rows={4} 
+                            {...field} 
+                          />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+                  
+                  <Button 
+                    type="submit" 
+                    className="w-full bg-igh-blue hover:bg-igh-blue/90 text-white font-semibold text-lg py-3"
+                    disabled={consultationMutation.isPending}
+                  >
+                    {consultationMutation.isPending ? "Submitting..." : "Schedule Free Consultation"}
+                  </Button>
+                </form>
+              </Form>
+            </CardContent>
+          </Card>
+
+          {/* Contact Information */}
+          <div className="space-y-8">
+            <div>
+              <h3 className="text-2xl font-semibold text-igh-gray mb-6">Contact Information</h3>
+              <div className="space-y-4">
+                <div className="flex items-start space-x-4">
+                  <MapPin className="text-igh-red w-6 h-6 mt-1" />
+                  <div>
+                    <p className="font-semibold text-igh-gray">Address</p>
+                    <p className="text-gray-600">11501 Brookhurst St, Ste 204<br />Garden Grove, CA 92840</p>
+                  </div>
+                </div>
+                <div className="flex items-center space-x-4">
+                  <Phone className="text-igh-blue w-6 h-6" />
+                  <div>
+                    <p className="font-semibold text-igh-gray">Phone</p>
+                    <p className="text-gray-600">(714) 266-6603</p>
+                  </div>
+                </div>
+                <div className="flex items-center space-x-4">
+                  <Mail className="text-igh-red w-6 h-6" />
+                  <div>
+                    <p className="font-semibold text-igh-gray">Email</p>
+                    <p className="text-gray-600">ingoodhandsservices714@gmail.com</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Business Hours */}
+            <Card className="shadow-lg">
+              <CardContent className="p-6">
+                <h4 className="text-lg font-semibold text-igh-gray mb-4 flex items-center">
+                  <Clock className="w-5 h-5 mr-2" />
+                  Business Hours
+                </h4>
+                <div className="space-y-2 text-gray-600">
+                  <div className="flex justify-between">
+                    <span>Monday - Friday</span>
+                    <span>9:00 AM - 6:00 PM</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span>Saturday</span>
+                    <span>10:00 AM - 4:00 PM</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span>Sunday</span>
+                    <span>By Appointment</span>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Map placeholder */}
+            <div className="bg-gray-200 rounded-xl h-48 flex items-center justify-center">
+              <p className="text-gray-500">Interactive Map</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

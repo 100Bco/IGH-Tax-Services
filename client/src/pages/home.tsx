@@ -1,0 +1,318 @@
+import { Navigation } from "@/components/navigation";
+import { Footer } from "@/components/footer";
+import { ContactForm } from "@/components/contact-form";
+import { NewsletterSignup } from "@/components/newsletter-signup";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Link } from "wouter";
+import { 
+  Calculator, 
+  Briefcase, 
+  TrendingUp, 
+  Gavel, 
+  Shield, 
+  MapPin, 
+  Trophy,
+  FileText,
+  Calendar,
+  Scale,
+  Quote
+} from "lucide-react";
+
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-white">
+      <Navigation />
+      
+      {/* Hero Section */}
+      <section className="bg-gradient-to-br from-igh-blue to-blue-800 text-white py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                Comprehensive Financial & Tax Services
+              </h1>
+              <p className="text-xl md:text-2xl font-light mb-8 opacity-90">
+                Tailored to Your Goals
+              </p>
+              <p className="text-lg mb-8 opacity-80">
+                We handle everything—preparation, planning, resolution—so you can focus on what matters.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button 
+                  className="bg-igh-red hover:bg-igh-red/90 text-white px-8 py-4 text-lg font-semibold"
+                  onClick={() => {
+                    const element = document.getElementById('contact-form');
+                    if (element) {
+                      element.scrollIntoView({ behavior: 'smooth' });
+                    }
+                  }}
+                >
+                  Schedule Free Consultation
+                </Button>
+                <Button 
+                  variant="outline" 
+                  className="border-2 border-white text-white hover:bg-white hover:text-igh-blue px-8 py-4 text-lg font-semibold"
+                  onClick={() => {
+                    const element = document.getElementById('services');
+                    if (element) {
+                      element.scrollIntoView({ behavior: 'smooth' });
+                    }
+                  }}
+                >
+                  Learn More
+                </Button>
+              </div>
+            </div>
+            <div className="hidden md:block">
+              <img 
+                src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                alt="Professional tax office environment" 
+                className="rounded-lg shadow-2xl"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Trust Indicators */}
+      <section className="bg-gray-50 py-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div className="flex items-center justify-center space-x-4">
+              <Shield className="text-igh-blue w-8 h-8" />
+              <div>
+                <p className="font-semibold text-igh-gray">Federally Authorized</p>
+                <p className="text-sm text-gray-600">Enrolled Agents with MST</p>
+              </div>
+            </div>
+            <div className="flex items-center justify-center space-x-4">
+              <MapPin className="text-igh-red w-8 h-8" />
+              <div>
+                <p className="font-semibold text-igh-gray">Local Experts</p>
+                <p className="text-sm text-gray-600">Serving Orange County since 2024</p>
+              </div>
+            </div>
+            <div className="flex items-center justify-center space-x-4">
+              <Trophy className="text-igh-blue w-8 h-8" />
+              <div>
+                <p className="font-semibold text-igh-gray">Proven Track Record</p>
+                <p className="text-sm text-gray-600">Millions saved for businesses</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Services Overview */}
+      <section id="services" className="py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold text-igh-gray mb-4">Our Services</h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Comprehensive financial solutions designed to maximize your success and minimize your stress
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {/* Tax Services */}
+            <Card className="hover:shadow-xl transition-shadow border-t-4 border-igh-blue">
+              <CardContent className="p-8 text-center">
+                <Calculator className="text-igh-blue w-12 h-12 mx-auto mb-4" />
+                <h3 className="text-xl font-semibold text-igh-gray mb-4">Tax Services</h3>
+                <p className="text-gray-600 mb-6">Federal & state preparation, planning, and resolution services</p>
+                <Link href="/tax-services">
+                  <Button className="bg-igh-blue hover:bg-igh-blue/90 text-white font-medium">
+                    Learn More
+                  </Button>
+                </Link>
+              </CardContent>
+            </Card>
+
+            {/* Business Services */}
+            <Card className="hover:shadow-xl transition-shadow border-t-4 border-igh-red">
+              <CardContent className="p-8 text-center">
+                <Briefcase className="text-igh-red w-12 h-12 mx-auto mb-4" />
+                <h3 className="text-xl font-semibold text-igh-gray mb-4">Business Services</h3>
+                <p className="text-gray-600 mb-6">CFO services, accounting, payroll, and business consulting</p>
+                <Link href="/business-services">
+                  <Button className="bg-igh-red hover:bg-igh-red/90 text-white font-medium">
+                    Learn More
+                  </Button>
+                </Link>
+              </CardContent>
+            </Card>
+
+            {/* Financial Services */}
+            <Card className="hover:shadow-xl transition-shadow border-t-4 border-igh-blue">
+              <CardContent className="p-8 text-center">
+                <TrendingUp className="text-igh-blue w-12 h-12 mx-auto mb-4" />
+                <h3 className="text-xl font-semibold text-igh-gray mb-4">Financial Services</h3>
+                <p className="text-gray-600 mb-6">Analysis, debt reduction, and financial statement preparation</p>
+                <Link href="/financial-services">
+                  <Button className="bg-igh-blue hover:bg-igh-blue/90 text-white font-medium">
+                    Learn More
+                  </Button>
+                </Link>
+              </CardContent>
+            </Card>
+
+            {/* Representation Services */}
+            <Card className="hover:shadow-xl transition-shadow border-t-4 border-igh-red">
+              <CardContent className="p-8 text-center">
+                <Gavel className="text-igh-red w-12 h-12 mx-auto mb-4" />
+                <h3 className="text-xl font-semibold text-igh-gray mb-4">Representation</h3>
+                <p className="text-gray-600 mb-6">IRS audit representation and tax issue resolution</p>
+                <Link href="/representation-services">
+                  <Button className="bg-igh-red hover:bg-igh-red/90 text-white font-medium">
+                    Learn More
+                  </Button>
+                </Link>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Tax Services Preview */}
+      <section className="bg-gray-50 py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold text-igh-gray mb-4">
+              Maximize Your Refunds & Minimize Tax Stress
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              We handle everything—preparation, planning, resolution—so you can focus on what matters.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+            {/* Tax Preparation */}
+            <Card className="shadow-lg">
+              <CardContent className="p-8">
+                <div className="text-center mb-6">
+                  <FileText className="text-igh-blue w-12 h-12 mx-auto mb-4" />
+                  <h3 className="text-xl font-semibold text-igh-gray mb-4">Tax Preparation</h3>
+                </div>
+                <p className="text-gray-600 mb-6">
+                  Accurate federal & state filings (personal & business) with maximized deductions.
+                </p>
+                <Button className="w-full bg-igh-blue hover:bg-igh-blue/90 text-white font-medium">
+                  Get Started →
+                </Button>
+              </CardContent>
+            </Card>
+
+            {/* Tax Planning */}
+            <Card className="shadow-lg">
+              <CardContent className="p-8">
+                <div className="text-center mb-6">
+                  <Calendar className="text-igh-blue w-12 h-12 mx-auto mb-4" />
+                  <h3 className="text-xl font-semibold text-igh-gray mb-4">Tax Planning</h3>
+                </div>
+                <p className="text-gray-600 mb-6">
+                  Year-round strategies for optimizing withholding, credits, investments.
+                </p>
+                <Button className="w-full bg-igh-blue hover:bg-igh-blue/90 text-white font-medium">
+                  Book Planning Session →
+                </Button>
+              </CardContent>
+            </Card>
+
+            {/* Tax Resolution */}
+            <Card className="shadow-lg">
+              <CardContent className="p-8">
+                <div className="text-center mb-6">
+                  <Scale className="text-igh-blue w-12 h-12 mx-auto mb-4" />
+                  <h3 className="text-xl font-semibold text-igh-gray mb-4">Tax Resolution</h3>
+                </div>
+                <p className="text-gray-600 mb-6">
+                  IRS back taxes, payment plans, penalty abatement, offers-in-compromise.
+                </p>
+                <Button className="w-full bg-igh-red hover:bg-igh-red/90 text-white font-medium">
+                  Resolve My Tax Issue →
+                </Button>
+              </CardContent>
+            </Card>
+          </div>
+
+          {/* Client Testimonial */}
+          <Card className="bg-igh-blue text-white text-center">
+            <CardContent className="p-8">
+              <Quote className="w-8 h-8 mx-auto mb-4 opacity-70" />
+              <p className="text-xl mb-4">
+                "They saved us over $17 million—top-tier planning."
+              </p>
+              <p className="font-semibold">— Darlena Tran, EA</p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Resources Preview */}
+      <section className="bg-igh-blue py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Resources Hub</h2>
+            <p className="text-xl text-blue-100 max-w-3xl mx-auto">
+              Tools, calculators, and educational resources to help you stay informed
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+            {/* Resource cards */}
+            <Card className="text-center hover:shadow-lg transition-shadow">
+              <CardContent className="p-6">
+                <FileText className="text-igh-blue w-8 h-8 mx-auto mb-4" />
+                <h3 className="text-lg font-semibold text-igh-gray mb-2">Refund Tracker</h3>
+                <p className="text-gray-600 text-sm mb-4">Check your refund status</p>
+                <Button variant="link" className="text-igh-blue font-medium p-0">
+                  Track Now →
+                </Button>
+              </CardContent>
+            </Card>
+
+            <Card className="text-center hover:shadow-lg transition-shadow">
+              <CardContent className="p-6">
+                <Calendar className="text-igh-red w-8 h-8 mx-auto mb-4" />
+                <h3 className="text-lg font-semibold text-igh-gray mb-2">Payment Guidelines</h3>
+                <p className="text-gray-600 text-sm mb-4">Due dates & calculators</p>
+                <Button variant="link" className="text-igh-red font-medium p-0">
+                  View Guidelines →
+                </Button>
+              </CardContent>
+            </Card>
+
+            <Card className="text-center hover:shadow-lg transition-shadow">
+              <CardContent className="p-6">
+                <Briefcase className="text-igh-blue w-8 h-8 mx-auto mb-4" />
+                <h3 className="text-lg font-semibold text-igh-gray mb-2">Business Tools</h3>
+                <p className="text-gray-600 text-sm mb-4">Templates & calendars</p>
+                <Button variant="link" className="text-igh-blue font-medium p-0">
+                  Download Tools →
+                </Button>
+              </CardContent>
+            </Card>
+
+            <Card className="text-center hover:shadow-lg transition-shadow">
+              <CardContent className="p-6">
+                <TrendingUp className="text-igh-red w-8 h-8 mx-auto mb-4" />
+                <h3 className="text-lg font-semibold text-igh-gray mb-2">Tax Education</h3>
+                <p className="text-gray-600 text-sm mb-4">Articles & guides</p>
+                <Button variant="link" className="text-igh-red font-medium p-0">
+                  Learn More →
+                </Button>
+              </CardContent>
+            </Card>
+          </div>
+
+          {/* Newsletter Signup */}
+          <NewsletterSignup />
+        </div>
+      </section>
+
+      <ContactForm />
+      <Footer />
+    </div>
+  );
+}
