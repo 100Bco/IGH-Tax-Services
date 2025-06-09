@@ -90,7 +90,7 @@ export default function RepresentationServices() {
                     <Award className="w-8 h-8" />
                   </div>
                   <div>
-                    <h3 className="text-2xl font-semibold text-igh-gray mb-2">Enrolled Agent Expertise</h3>
+                    <h3 className="text-2xl font-semibold text-gray-900 mb-2">Enrolled Agent Expertise</h3>
                     <p className="text-gray-600">
                       Federally certified EA representation for Federal + CA state matters, providing the highest level of professional representation.
                     </p>

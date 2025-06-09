@@ -75,7 +75,7 @@ export default function TaxServices() {
               <CardContent className="p-8">
                 <div className="text-center mb-6">
                   <Calendar className="text-igh-blue w-16 h-16 mx-auto mb-4" />
-                  <h3 className="text-2xl font-semibold text-igh-gray mb-4">Tax Planning</h3>
+                  <h3 className="text-2xl font-semibold text-gray-900 mb-4">Tax Planning</h3>
                 </div>
                 <p className="text-gray-600 mb-6">
                   Year-round strategies for optimizing withholding, credits, investments.
@@ -117,7 +117,7 @@ export default function TaxServices() {
               <CardContent className="p-8">
                 <div className="text-center mb-6">
                   <Scale className="text-igh-red w-16 h-16 mx-auto mb-4" />
-                  <h3 className="text-2xl font-semibold text-igh-gray mb-4">Tax Resolution</h3>
+                  <h3 className="text-2xl font-semibold text-gray-900 mb-4">Tax Resolution</h3>
                 </div>
                 <p className="text-gray-600 mb-6">
                   IRS back taxes, payment plans, penalty abatement, offers-in-compromise.
@@ -161,7 +161,7 @@ export default function TaxServices() {
       <section className="bg-gray-50 py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-igh-gray mb-4">Why Choose Us</h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Why Choose Us</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
@@ -170,7 +170,7 @@ export default function TaxServices() {
                 <div className="bg-igh-blue text-white p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
                   <CheckCircle className="w-8 h-8" />
                 </div>
-                <h3 className="text-xl font-semibold text-igh-gray mb-4">Federally Authorized</h3>
+                <h3 className="text-xl font-semibold text-gray-900 mb-4">Federally Authorized</h3>
                 <p className="text-gray-600">
                   Enrolled Agents with Master of Science in Taxation (MST) qualifications
                 </p>
@@ -182,7 +182,7 @@ export default function TaxServices() {
                 <div className="bg-igh-red text-white p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
                   <CheckCircle className="w-8 h-8" />
                 </div>
-                <h3 className="text-xl font-semibold text-igh-gray mb-4">Local Experts</h3>
+                <h3 className="text-xl font-semibold text-gray-900 mb-4">Local Experts</h3>
                 <p className="text-gray-600">
                   Serving Orange County with personalized service since 2024
                 </p>
@@ -194,7 +194,7 @@ export default function TaxServices() {
                 <div className="bg-igh-blue text-white p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
                   <CheckCircle className="w-8 h-8" />
                 </div>
-                <h3 className="text-xl font-semibold text-igh-gray mb-4">Proven Results</h3>
+                <h3 className="text-xl font-semibold text-gray-900 mb-4">Proven Results</h3>
                 <p className="text-gray-600">
                   Millions saved for businesses through strategic tax planning
                 </p>

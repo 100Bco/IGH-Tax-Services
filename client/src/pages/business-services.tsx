@@ -95,7 +95,7 @@ export default function BusinessServices() {
               <CardContent className="p-8">
                 <div className="flex items-center mb-4">
                   <TrendingUp className="text-igh-red w-8 h-8 mr-3" />
-                  <h3 className="text-2xl font-semibold text-igh-gray">Business Consulting / CFO Services</h3>
+                  <h3 className="text-2xl font-semibold text-gray-900">Business Consulting / CFO Services</h3>
                 </div>
                 <p className="text-gray-600 mb-4">
                   Forecasting, budgeting, tax structure optimization (LLC/S‑Corp, etc.).
