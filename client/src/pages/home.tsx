@@ -86,7 +86,7 @@ export default function Home() {
                   </Button>
                   <Button 
                     variant="outline" 
-                    className="border-2 border-white text-white hover:bg-white hover:text-igh-blue px-8 py-4 text-lg font-semibold transition-all duration-200 hover:scale-105"
+                    className="border-2 border-white text-white bg-white/10 hover:bg-white hover:text-igh-blue px-8 py-4 text-lg font-semibold transition-all duration-200 hover:scale-105"
                     onClick={() => {
                       const element = document.getElementById('services');
                       if (element) {
@@ -119,7 +119,7 @@ export default function Home() {
 
       {/* Trust Indicators with Enhanced Design */}
       <SectionReveal>
-        <section className="bg-gradient-to-r from-gray-50 to-blue-50 py-16">
+        <section className="bg-gradient-to-r from-gray-100 to-gray-200 py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="flex items-center justify-center space-x-4 group">
@@ -316,7 +316,7 @@ export default function Home() {
 
           {/* Enhanced Client Testimonial */}
           <SectionReveal delay={400}>
-            <Card className="bg-gradient-to-br from-igh-blue to-blue-800 text-white text-center relative overflow-hidden">
+            <Card className="bg-gradient-to-br from-gray-800 to-gray-900 text-white text-center relative overflow-hidden">
               <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -translate-y-16 translate-x-16"></div>
               <div className="absolute bottom-0 left-0 w-24 h-24 bg-igh-red/20 rounded-full translate-y-12 -translate-x-12"></div>
               <CardContent className="p-12 relative z-10">

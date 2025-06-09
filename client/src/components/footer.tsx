@@ -21,20 +21,7 @@ export function Footer() {
               Serving Orange County with professional, reliable expertise.
             </p>
             
-            {/* Interactive Map */}
-            <div className="mb-6">
-              <h4 className="text-lg font-semibold mb-3 text-white">Find Us</h4>
-              <div className="bg-gray-700 rounded-lg overflow-hidden shadow-lg">
-                <img 
-                  src="https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300" 
-                  alt="Interactive map showing our location in Garden Grove, CA" 
-                  className="w-full h-48 object-cover"
-                />
-                <div className="p-3 bg-gray-700">
-                  <p className="text-sm text-gray-300">Click to view interactive map</p>
-                </div>
-              </div>
-            </div>
+
 
             {/* Contact Information */}
             <div>

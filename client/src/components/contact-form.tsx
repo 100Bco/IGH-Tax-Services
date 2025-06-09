@@ -214,6 +214,15 @@ export function ContactForm() {
             {/* Enhanced Contact Information */}
             <SectionReveal delay={400}>
               <div className="space-y-8">
+                {/* Contact-themed Image */}
+                <div className="mb-6">
+                  <img 
+                    src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300" 
+                    alt="Professional consultation and contact" 
+                    className="w-full h-48 object-cover rounded-lg shadow-lg"
+                  />
+                </div>
+                
             <div>
               <h3 className="text-2xl font-semibold text-gray-900 mb-6">Contact Information</h3>
               <div className="space-y-4">
