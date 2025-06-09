@@ -128,7 +128,7 @@ export default function Home() {
                 </div>
                 <div>
                   <p className="font-bold text-gray-900 text-lg">Federally Authorized</p>
-                  <p className="text-gray-700">Enrolled Agents with MST</p>
+                  <p className="text-gray-800">Enrolled Agents with MST</p>
                 </div>
               </div>
               <div className="flex items-center justify-center space-x-4 group">
@@ -137,7 +137,7 @@ export default function Home() {
                 </div>
                 <div>
                   <p className="font-bold text-gray-900 text-lg">Local Experts</p>
-                  <p className="text-gray-700">Serving Orange County since 2024</p>
+                  <p className="text-gray-800">Serving Orange County since 2024</p>
                 </div>
               </div>
               <div className="flex items-center justify-center space-x-4 group">
@@ -146,7 +146,7 @@ export default function Home() {
                 </div>
                 <div>
                   <p className="font-bold text-gray-900 text-lg">Proven Track Record</p>
-                  <p className="text-gray-700">Millions saved for businesses</p>
+                  <p className="text-gray-800">Millions saved for businesses</p>
                 </div>
               </div>
             </div>

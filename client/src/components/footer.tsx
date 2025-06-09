@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { BarChart3, CheckCircle, Facebook, Linkedin, Twitter } from "lucide-react";
+import logoImg from "@assets/image_1749424280645.png";
 
 export function Footer() {
   return (
@@ -9,23 +10,39 @@ export function Footer() {
           {/* Company Info */}
           <div className="md:col-span-2">
             <div className="flex items-center space-x-3 mb-4">
-              <div className="flex items-center relative">
-                <BarChart3 className="text-gray-400 w-8 h-8" />
-                <CheckCircle className="text-igh-red w-5 h-5 absolute -right-1 -bottom-1 fill-current" />
-              </div>
-              <div className="text-2xl font-bold">
-                <span className="text-gray-400">IGH</span>
-                <span className="text-igh-blue">TAX</span>
-                <div className="text-igh-blue text-sm font-medium -mt-1">SERVICES</div>
-              </div>
+              <img 
+                src={logoImg} 
+                alt="IGH Tax Services Logo" 
+                className="h-16 w-auto"
+              />
             </div>
             <p className="text-gray-300 mb-4">
               Comprehensive financial and tax services tailored to your goals. 
               Serving Orange County with professional, reliable expertise.
             </p>
-            <div className="text-sm text-gray-400">
-              <p>11501 Brookhurst St, Ste 204, Garden Grove, CA 92840</p>
-              <p>(714) 266-6603 • ingoodhandsservices714@gmail.com</p>
+            
+            {/* Interactive Map */}
+            <div className="mb-6">
+              <h4 className="text-lg font-semibold mb-3 text-white">Find Us</h4>
+              <div className="bg-gray-700 rounded-lg overflow-hidden shadow-lg">
+                <img 
+                  src="https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=300" 
+                  alt="Interactive map showing our location in Garden Grove, CA" 
+                  className="w-full h-48 object-cover"
+                />
+                <div className="p-3 bg-gray-700">
+                  <p className="text-sm text-gray-300">Click to view interactive map</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Contact Information */}
+            <div>
+              <h4 className="text-lg font-semibold mb-3 text-white">Contact Information</h4>
+              <div className="text-sm text-gray-300">
+                <p className="mb-1">11501 Brookhurst St, Ste 204, Garden Grove, CA 92840</p>
+                <p>(714) 266-6603 • ingoodhandsservices714@gmail.com</p>
+              </div>
             </div>
           </div>
 

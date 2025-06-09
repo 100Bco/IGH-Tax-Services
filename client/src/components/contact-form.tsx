@@ -76,7 +76,7 @@ export function ContactForm() {
             <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6">
               Get Started Today
             </h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
+            <p className="text-xl text-gray-800 max-w-2xl mx-auto leading-relaxed">
               Schedule your free consultation and discover how we can help maximize your financial success
             </p>
           </div>
