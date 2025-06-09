@@ -69,7 +69,7 @@ export function ContactForm() {
         <SectionReveal>
           <div className="text-center mb-16">
             <div className="flex justify-center mb-4">
-              <div className="p-4 bg-gradient-to-br from-igh-blue to-blue-600 rounded-2xl shadow-lg floating-element">
+              <div className="p-4 bg-gradient-to-br from-gray-700 to-gray-900 rounded-2xl shadow-lg floating-element">
                 <Send className="w-8 h-8 text-white" />
               </div>
             </div>
