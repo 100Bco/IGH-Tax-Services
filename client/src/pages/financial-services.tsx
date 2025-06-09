@@ -11,13 +11,13 @@ export default function FinancialServices() {
       <Navigation />
       
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-igh-blue to-blue-800 text-white py-20">
+      <section className="bg-gray-900 text-white py-20" style={{ backgroundColor: '#1f2937' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h1 className="text-4xl md:text-6xl font-bold mb-6">
+            <h1 className="text-4xl md:text-6xl font-bold mb-6" style={{ color: '#ffffff' }}>
               Smart Financial Planning Starts Here
             </h1>
-            <p className="text-xl md:text-2xl mb-8 opacity-90 max-w-3xl mx-auto">
+            <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto" style={{ color: '#ffffff' }}>
               Invest your dollars, not guesswork—gain clarity and control over your financial future
             </p>
           </div>
