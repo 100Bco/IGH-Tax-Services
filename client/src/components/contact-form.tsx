@@ -274,10 +274,7 @@ export function ContactForm() {
               </CardContent>
             </Card>
 
-            {/* Map placeholder */}
-            <div className="bg-gray-200 rounded-xl h-48 flex items-center justify-center">
-              <p className="text-gray-500">Interactive Map</p>
-            </div>
+            
           </div>
         </SectionReveal>
         </div>
