@@ -49,11 +49,7 @@ export function Footer() {
                   Business Services
                 </Link>
               </li>
-              <li>
-                <Link href="/financial" className="font-body hover:text-igh-gold transition-colors">
-                  Financial Services
-                </Link>
-              </li>
+
               <li>
                 <Link href="/resources" className="font-body hover:text-igh-gold transition-colors">
                   Resources

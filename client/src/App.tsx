@@ -7,8 +7,8 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import TaxServices from "@/pages/tax-services";
 import BusinessServices from "@/pages/business-services";
-import FinancialServices from "@/pages/financial-services";
-import RepresentationServices from "@/pages/representation-services";
+
+
 import Resources from "@/pages/resources";
 
 function Router() {
@@ -17,12 +17,12 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/tax" component={TaxServices} />
       <Route path="/business" component={BusinessServices} />
-      <Route path="/financial" component={FinancialServices} />
+
       <Route path="/resources" component={Resources} />
       {/* Legacy routes for SEO compatibility */}
       <Route path="/tax-services" component={TaxServices} />
       <Route path="/business-services" component={BusinessServices} />
-      <Route path="/financial-services" component={FinancialServices} />
+
       <Route path="/representation-services" component={TaxServices} />
       <Route path="/representation" component={TaxServices} />
       {/* Fallback to 404 */}

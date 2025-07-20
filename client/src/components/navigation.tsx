@@ -25,7 +25,6 @@ export function Navigation() {
   const navItems = [
     { href: "/tax", label: "Tax", type: "service" },
     { href: "/business", label: "Business", type: "service" },
-    { href: "/financial", label: "Financial", type: "service" },
     { href: "/resources", label: "Resources", type: "resource" },
   ];
 

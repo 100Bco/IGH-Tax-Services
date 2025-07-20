@@ -167,7 +167,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {/* Tax Services */}
               <SectionReveal delay={100}>
                 <Card className="tilt-card hover:shadow-2xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-blue-50 relative overflow-hidden group">
@@ -208,28 +208,10 @@ export default function Home() {
                 </Card>
               </SectionReveal>
 
-              {/* Financial Services */}
-              <SectionReveal delay={300}>
-                <Card className="tilt-card hover:shadow-2xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-blue-50 relative overflow-hidden group">
-                  <div className="absolute inset-0 bg-gradient-to-br from-igh-navy/5 to-igh-navy/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                  <CardContent className="p-8 text-center relative z-10">
-                    <div className="relative mb-6">
-                      <div className="absolute inset-0 bg-igh-navy/20 rounded-full blur-xl scale-75"></div>
-                      <TrendingUp className="text-igh-navy w-16 h-16 mx-auto relative floating-element" />
-                    </div>
-                    <h3 className="font-subheading text-xl font-bold text-igh-deep-blue mb-4">FINANCIAL SERVICES</h3>
-                    <p className="font-body text-igh-navy mb-6 leading-relaxed">Analysis, debt reduction, and financial statement preparation</p>
-                    <Link href="/financial">
-                      <Button className="bg-igh-navy hover:bg-igh-navy/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
-                        Learn More
-                      </Button>
-                    </Link>
-                  </CardContent>
-                </Card>
-              </SectionReveal>
+
 
               {/* Representation Services */}
-              <SectionReveal delay={400}>
+              <SectionReveal delay={300}>
                 <Card className="tilt-card hover:shadow-2xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-yellow-50 relative overflow-hidden group">
                   <div className="absolute inset-0 bg-gradient-to-br from-igh-gold/5 to-igh-gold/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                   <CardContent className="p-8 text-center relative z-10">
