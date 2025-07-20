@@ -2,6 +2,8 @@ import { Link } from "wouter";
 import { BarChart3, CheckCircle, Facebook, Linkedin, Twitter } from "lucide-react";
 import logoImg from "@assets/image_1749424280645.png";
 
+import Logo_1 from "@assets/Logo 1.png";
+
 export function Footer() {
   return (
     <footer className="bg-igh-gray text-white py-12">
@@ -11,7 +13,7 @@ export function Footer() {
           <div className="md:col-span-2">
             <div className="flex items-center space-x-3 mb-4">
               <img 
-                src={logoImg} 
+                src={Logo_1} 
                 alt="IGH Tax Services Logo" 
                 className="h-16 w-auto"
               />
