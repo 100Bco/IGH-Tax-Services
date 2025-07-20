@@ -12,13 +12,13 @@ export default function TaxServices() {
       <Navigation />
       
       {/* Hero Section */}
-      <section className="bg-gray-900 text-white py-20" style={{ backgroundColor: '#1f2937' }}>
+      <section className="bg-igh-navy text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h1 className="text-4xl md:text-6xl font-bold mb-6" style={{ color: '#ffffff' }}>
-              Complete Tax Solutions
+            <h1 className="font-heading text-4xl md:text-6xl font-bold mb-6 text-white tracking-wide">
+              COMPLETE TAX SOLUTIONS
             </h1>
-            <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto" style={{ color: '#ffffff' }}>
+            <p className="font-body text-xl md:text-2xl mb-8 max-w-3xl mx-auto text-white">
               From preparation to planning, representation to monitoring—comprehensive tax services tailored to your needs
             </p>
           </div>
@@ -39,56 +39,56 @@ export default function TaxServices() {
             {/* Tax Preparation Tab */}
             <TabsContent value="preparation">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
-                <Card className="shadow-lg border-l-4 border-igh-blue">
+                <Card className="shadow-lg border-l-4 border-igh-navy">
                   <CardContent className="p-8">
                     <div className="flex items-center mb-4">
-                      <FileText className="text-igh-blue w-8 h-8 mr-3" />
-                      <h3 className="text-2xl font-semibold text-gray-900">Individual Tax Returns</h3>
+                      <FileText className="text-igh-navy w-8 h-8 mr-3" />
+                      <h3 className="font-subheading text-2xl font-semibold text-igh-deep-blue tracking-wide">INDIVIDUAL TAX RETURNS</h3>
                     </div>
-                    <p className="text-gray-700 mb-4">
+                    <p className="font-body text-igh-navy mb-4">
                       Accurate federal and state filing with maximized deductions and credits.
                     </p>
-                    <ul className="text-gray-600 space-y-2">
+                    <ul className="font-body text-igh-navy space-y-2">
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Personal and business returns
                       </li>
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Maximize deductions and credits
                       </li>
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Electronic filing available
                       </li>
                     </ul>
                   </CardContent>
                 </Card>
 
-                <Card className="shadow-lg border-l-4 border-igh-red">
+                <Card className="shadow-lg border-l-4 border-igh-gold">
                   <CardContent className="p-8">
                     <div className="flex items-center mb-4">
-                      <BarChart3 className="text-igh-red w-8 h-8 mr-3" />
-                      <h3 className="text-2xl font-semibold text-gray-900">Business Tax Returns</h3>
+                      <BarChart3 className="text-igh-gold w-8 h-8 mr-3" />
+                      <h3 className="font-subheading text-2xl font-semibold text-igh-deep-blue tracking-wide">BUSINESS TAX RETURNS</h3>
                     </div>
-                    <p className="text-gray-700 mb-4">
+                    <p className="font-body text-igh-navy mb-4">
                       Comprehensive business tax preparation for all entity types.
                     </p>
-                    <ul className="text-gray-600 space-y-2">
+                    <ul className="font-body text-igh-navy space-y-2">
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-gold w-4 h-4 mr-2" />
                         S-Corporation returns
                       </li>
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-gold w-4 h-4 mr-2" />
                         Partnership returns
                       </li>
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-gold w-4 h-4 mr-2" />
                         C-Corporation returns
                       </li>
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-gold w-4 h-4 mr-2" />
                         Non-profit returns
                       </li>
                     </ul>
@@ -275,10 +275,10 @@ export default function TaxServices() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Why Choose IGH for Your Tax Needs?
+            <h2 className="font-heading text-3xl md:text-4xl font-bold text-igh-deep-blue mb-4 tracking-wide">
+              WHY CHOOSE IGH FOR YOUR TAX NEEDS?
             </h2>
-            <p className="text-xl text-gray-700 max-w-3xl mx-auto">
+            <p className="font-body text-xl text-igh-navy max-w-3xl mx-auto">
               Our comprehensive approach ensures your tax obligations are handled professionally while maximizing your financial benefits.
             </p>
           </div>

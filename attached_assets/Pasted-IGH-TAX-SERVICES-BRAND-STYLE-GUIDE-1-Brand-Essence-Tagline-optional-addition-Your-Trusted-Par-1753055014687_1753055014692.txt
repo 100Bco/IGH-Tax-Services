@@ -1,0 +1,84 @@
+IGH TAX SERVICES – BRAND STYLE GUIDE
+1. Brand Essence
+Tagline (optional addition): "Your Trusted Partner in Tax, Payroll, and Business Consulting"
+
+Brand Values: Precision • Integrity • Empowerment • Growth
+
+Tone of Voice: Professional, approachable, and confidence-inspiring
+
+2. Logo Usage
+Primary Logo:
+
+Blue "IGH" with golden "G" inner curve
+
+Vertical golden line separator
+
+"TAX SERVICES" stacked in navy blue
+
+Clear Space: Leave clear space equal to the height of the letter “H” on all sides.
+
+Minimum Size: Logo should never appear smaller than 1 inch in width for print or 100px on digital.
+
+Background Usage:
+
+Preferred: White or light neutral background
+
+Allowed: Dark backgrounds with logo in reversed (white + gold)
+
+Do Not:
+
+Rotate or skew the logo
+
+Change colors
+
+Add shadows or gradients
+
+Rearrange the elements
+
+3. Color Palette
+Purpose	Color Name	HEX	RGB
+Primary	IGH Navy Blue	#000080	0, 0, 128
+Accent	IGH Gold	#D1AF72	209, 175, 114
+Text/Dark Tone	Deep Blue Black	#00001A	0, 0, 26
+Background Light	Warm White	#F8F8F8	248, 248, 248
+
+4. Typography
+Primary Font:
+
+Headings: Montserrat Bold (or Poppins Bold)
+
+Subheadings/Callouts: Montserrat Medium or Semi-Bold
+
+Body Text: Open Sans Regular or Roboto
+
+Backup System Fonts:
+
+Arial, Helvetica, sans-serif
+
+Usage Tips:
+
+Maintain uppercase for key headers (e.g., TAX PLANNING, PAYROLL & BOOKKEEPING)
+
+Letter spacing for headers: 2%–5% for emphasis
+
+Maintain consistent text hierarchy: H1 > H2 > Body > Caption
+
+5. Photography & Imagery Style
+Use clean, well-lit business settings
+
+Focus on hands-on interactions with documents, calculators, and charts
+
+Human-centered: Diverse professionals, smiling, confident, friendly
+
+Feature a central spokesperson or team member (like in your cover banner)
+
+Mood: Smart, collaborative, optimistic
+Lighting: Soft warm light or neutral white balance
+
+6. Iconography & Design Elements
+Prefer minimalist icons (e.g., line or filled icons)
+
+Use diagonal light streaks or gold overlays sparingly for visual impact
+
+Use data-driven visuals (e.g., pie charts, bar graphs) to suggest analytical expertise
+

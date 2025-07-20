@@ -174,13 +174,13 @@ export default function Resources() {
       <Navigation />
       
       {/* Hero Section */}
-      <section className="bg-gray-900 text-white py-20" style={{ backgroundColor: '#1f2937' }}>
+      <section className="bg-igh-navy text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h1 className="text-4xl md:text-6xl font-bold mb-6" style={{ color: '#ffffff' }}>
-              Tax Resources Hub
+            <h1 className="font-heading text-4xl md:text-6xl font-bold mb-6 text-white tracking-wide">
+              TAX RESOURCES HUB
             </h1>
-            <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto" style={{ color: '#ffffff' }}>
+            <p className="font-body text-xl md:text-2xl mb-8 max-w-3xl mx-auto text-white">
               Essential tools, payment portals, and tax calendar to keep you organized and compliant
             </p>
           </div>
@@ -201,8 +201,8 @@ export default function Resources() {
             {/* State Payment Portals Tab */}
             <TabsContent value="portals">
               <div className="mb-8">
-                <h2 className="text-3xl font-bold text-gray-900 mb-4">State Tax Payment Portals</h2>
-                <p className="text-lg text-gray-700 mb-8">Direct links to all state tax payment systems for quick and secure tax payments.</p>
+                <h2 className="font-heading text-3xl font-bold text-igh-deep-blue mb-4 tracking-wide">STATE TAX PAYMENT PORTALS</h2>
+                <p className="font-body text-lg text-igh-navy mb-8">Direct links to all state tax payment systems for quick and secure tax payments.</p>
               </div>
               
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -211,17 +211,17 @@ export default function Resources() {
                     <CardContent className="p-4">
                       <div className="flex items-center justify-between">
                         <div className="flex items-center">
-                          <MapPin className="text-igh-blue w-5 h-5 mr-2" />
-                          <span className="font-semibold text-gray-900">{portal.state}</span>
+                          <MapPin className="text-igh-navy w-5 h-5 mr-2" />
+                          <span className="font-medium text-igh-deep-blue">{portal.state}</span>
                         </div>
                         {portal.url === "No state income tax" ? (
-                          <span className="text-sm text-gray-500 italic">No income tax</span>
+                          <span className="font-body text-sm text-igh-navy italic">No income tax</span>
                         ) : (
                           <Button
                             variant="outline"
                             size="sm"
                             onClick={() => window.open(portal.url, '_blank')}
-                            className="text-igh-blue border-igh-blue hover:bg-igh-blue hover:text-white"
+                            className="text-igh-navy border-igh-navy hover:bg-igh-navy hover:text-white font-medium"
                           >
                             <ExternalLink className="w-4 h-4 mr-1" />
                             Pay
@@ -250,8 +250,8 @@ export default function Resources() {
             {/* Tax Calendar Tab */}
             <TabsContent value="calendar">
               <div className="mb-8">
-                <h2 className="text-3xl font-bold text-gray-900 mb-4">2025 Important Tax Dates</h2>
-                <p className="text-lg text-gray-700 mb-8">Stay on top of all tax deadlines with our comprehensive calendar.</p>
+                <h2 className="font-heading text-3xl font-bold text-igh-deep-blue mb-4 tracking-wide">2025 IMPORTANT TAX DATES</h2>
+                <p className="font-body text-lg text-igh-navy mb-8">Stay on top of all tax deadlines with our comprehensive calendar.</p>
               </div>
 
               <div className="space-y-4">
@@ -260,24 +260,24 @@ export default function Resources() {
                   const isUpcoming = monthsUntil >= 0 && monthsUntil <= 3;
                   
                   return (
-                    <Card key={index} className={`border-l-4 ${isUpcoming ? 'border-igh-red bg-red-50' : 'border-igh-blue'}`}>
+                    <Card key={index} className={`border-l-4 ${isUpcoming ? 'border-igh-gold bg-yellow-50' : 'border-igh-navy'}`}>
                       <CardContent className="p-6">
                         <div className="flex items-center justify-between mb-3">
                           <div className="flex items-center">
-                            <Calendar className={`w-6 h-6 mr-3 ${isUpcoming ? 'text-igh-red' : 'text-igh-blue'}`} />
-                            <h3 className="text-xl font-semibold text-gray-900">{taxDate.title}</h3>
+                            <Calendar className={`w-6 h-6 mr-3 ${isUpcoming ? 'text-igh-gold' : 'text-igh-navy'}`} />
+                            <h3 className="font-subheading text-xl font-semibold text-igh-deep-blue tracking-wide">{taxDate.title}</h3>
                           </div>
                           <div className="text-right">
-                            <div className={`font-bold text-lg ${isUpcoming ? 'text-igh-red' : 'text-igh-blue'}`}>
+                            <div className={`font-heading font-bold text-lg ${isUpcoming ? 'text-igh-gold' : 'text-igh-navy'}`}>
                               {formatDate(taxDate.date)}
                             </div>
                             {isUpcoming && (
-                              <span className="text-sm text-igh-red font-medium">Upcoming!</span>
+                              <span className="font-body text-sm text-igh-gold font-medium">Upcoming!</span>
                             )}
                           </div>
                         </div>
                         
-                        <p className="text-gray-700 mb-3">{taxDate.description}</p>
+                        <p className="font-body text-igh-navy mb-3">{taxDate.description}</p>
                         
                         <div className="flex gap-2">
                           {taxDate.business && (

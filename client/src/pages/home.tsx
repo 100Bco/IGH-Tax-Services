@@ -33,48 +33,48 @@ export default function Home() {
       <Navigation />
       
       {/* Hero Section with Asymmetric Layout */}
-      <section className="relative bg-gray-900 text-white py-20 lg:py-32 overflow-hidden" style={{ backgroundColor: '#1f2937' }}>
+      <section className="relative bg-igh-navy text-white py-20 lg:py-32 overflow-hidden">
         <FloatingElements />
         
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7">
               <div className="animate-fade-in">
-                <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6" style={{ color: '#ffffff' }}>
-                  Comprehensive Financial & Tax Services
+                <h1 className="font-heading text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 text-white tracking-wide">
+                  COMPREHENSIVE FINANCIAL & TAX SERVICES
                 </h1>
-                <p className="text-xl md:text-3xl font-light mb-8 animate-slide-up" style={{ animationDelay: '200ms', color: '#ffffff' }}>
+                <p className="font-subheading text-xl md:text-3xl font-medium mb-8 animate-slide-up text-igh-gold" style={{ animationDelay: '200ms' }}>
                   Tailored to Your Goals
                 </p>
-                <p className="text-lg md:text-xl mb-12 animate-slide-up" style={{ animationDelay: '400ms', color: '#ffffff' }}>
+                <p className="font-body text-lg md:text-xl mb-12 animate-slide-up text-white" style={{ animationDelay: '400ms' }}>
                   We handle everything—preparation, planning, resolution—so you can focus on what matters.
                 </p>
                 
                 {/* Statistics Row */}
                 <div className="grid grid-cols-2 md:grid-cols-3 gap-6 mb-12 animate-scale-in" style={{ animationDelay: '600ms' }}>
                   <div className="text-center">
-                    <div className="text-3xl md:text-4xl font-bold" style={{ color: '#dc2626' }}>
+                    <div className="font-heading text-3xl md:text-4xl font-bold text-igh-gold">
                       <AnimatedCounter end={17} suffix="M+" prefix="$" />
                     </div>
-                    <div className="text-sm md:text-base" style={{ color: '#ffffff' }}>Saved for Clients</div>
+                    <div className="font-body text-sm md:text-base text-white">Saved for Clients</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-3xl md:text-4xl font-bold" style={{ color: '#ffffff' }}>
+                    <div className="font-heading text-3xl md:text-4xl font-bold text-white">
                       <AnimatedCounter end={500} suffix="+" />
                     </div>
-                    <div className="text-sm md:text-base" style={{ color: '#ffffff' }}>Happy Clients</div>
+                    <div className="font-body text-sm md:text-base text-white">Happy Clients</div>
                   </div>
                   <div className="text-center col-span-2 md:col-span-1">
-                    <div className="text-3xl md:text-4xl font-bold" style={{ color: '#dc2626' }}>
+                    <div className="font-heading text-3xl md:text-4xl font-bold text-igh-gold">
                       <AnimatedCounter end={15} suffix=" Years" />
                     </div>
-                    <div className="text-sm md:text-base" style={{ color: '#ffffff' }}>Experience</div>
+                    <div className="font-body text-sm md:text-base text-white">Experience</div>
                   </div>
                 </div>
                 
                 <div className="flex flex-col sm:flex-row gap-4 animate-bounce-in" style={{ animationDelay: '800ms' }}>
                   <Button 
-                    className="bg-igh-red hover:bg-igh-red/90 text-white px-8 py-4 text-lg font-semibold ripple transform transition-all duration-200 hover:scale-105 hover:shadow-xl"
+                    className="bg-igh-gold hover:bg-igh-gold/90 text-igh-navy font-medium px-8 py-4 text-lg font-semibold ripple transform transition-all duration-200 hover:scale-105 hover:shadow-xl"
                     onClick={() => {
                       const element = document.getElementById('contact-form');
                       if (element) {
@@ -86,7 +86,7 @@ export default function Home() {
                   </Button>
                   <Button 
                     variant="outline" 
-                    className="border-2 border-white text-white bg-white/10 hover:bg-white hover:text-igh-blue px-8 py-4 text-lg font-semibold transition-all duration-200 hover:scale-105"
+                    className="font-medium border-2 border-igh-gold text-igh-gold bg-igh-gold/10 hover:bg-igh-gold hover:text-igh-navy px-8 py-4 text-lg font-semibold transition-all duration-200 hover:scale-105"
                     onClick={() => {
                       const element = document.getElementById('services');
                       if (element) {
@@ -102,7 +102,7 @@ export default function Home() {
             
             <div className="lg:col-span-5 hidden lg:block">
               <div className="relative animate-scale-in" style={{ animationDelay: '400ms' }}>
-                <div className="absolute -inset-4 bg-gradient-to-r from-igh-red to-igh-blue rounded-2xl blur-xl opacity-30"></div>
+                <div className="absolute -inset-4 bg-gradient-to-r from-igh-gold to-igh-navy rounded-2xl blur-xl opacity-30"></div>
                 <img 
                   src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
                   alt="Professional tax office environment" 
@@ -119,34 +119,34 @@ export default function Home() {
 
       {/* Trust Indicators with Enhanced Design */}
       <SectionReveal>
-        <section className="bg-gradient-to-r from-gray-100 to-gray-200 py-16">
+        <section className="bg-igh-warm-white py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               <div className="flex items-center justify-center space-x-4 group">
-                <div className="p-4 bg-gradient-to-br from-igh-blue to-blue-600 rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
+                <div className="p-4 bg-gradient-to-br from-igh-navy to-igh-deep-blue rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
                   <Shield className="text-white w-8 h-8" />
                 </div>
                 <div>
-                  <p className="font-bold text-gray-900 text-lg">Federally Authorized</p>
-                  <p className="text-gray-800">Enrolled Agents with MST</p>
+                  <p className="font-subheading font-bold text-igh-deep-blue text-lg">Federally Authorized</p>
+                  <p className="font-body text-igh-navy">Enrolled Agents with MST</p>
                 </div>
               </div>
               <div className="flex items-center justify-center space-x-4 group">
-                <div className="p-4 bg-gradient-to-br from-igh-red to-red-600 rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
-                  <MapPin className="text-white w-8 h-8" />
+                <div className="p-4 bg-gradient-to-br from-igh-gold to-yellow-600 rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
+                  <MapPin className="text-igh-navy w-8 h-8" />
                 </div>
                 <div>
-                  <p className="font-bold text-gray-900 text-lg">Local Experts</p>
-                  <p className="text-gray-800">Serving Orange County since 2024</p>
+                  <p className="font-subheading font-bold text-igh-deep-blue text-lg">Local Experts</p>
+                  <p className="font-body text-igh-navy">Serving Orange County since 2024</p>
                 </div>
               </div>
               <div className="flex items-center justify-center space-x-4 group">
-                <div className="p-4 bg-gradient-to-br from-igh-blue to-blue-600 rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
+                <div className="p-4 bg-gradient-to-br from-igh-navy to-igh-deep-blue rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
                   <Trophy className="text-white w-8 h-8" />
                 </div>
                 <div>
-                  <p className="font-bold text-gray-900 text-lg">Proven Track Record</p>
-                  <p className="text-gray-800">Millions saved for businesses</p>
+                  <p className="font-subheading font-bold text-igh-deep-blue text-lg">Proven Track Record</p>
+                  <p className="font-body text-igh-navy">Millions saved for businesses</p>
                 </div>
               </div>
             </div>
@@ -156,13 +156,13 @@ export default function Home() {
 
       {/* Services Overview with 3D Cards */}
       <SectionReveal>
-        <section id="services" className="py-20 bg-gradient-to-b from-gray-50 to-gray-100">
+        <section id="services" className="py-20 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6">
-                Our Services
+              <h2 className="font-heading text-3xl md:text-5xl font-bold text-igh-deep-blue mb-6 tracking-wide">
+                OUR SERVICES
               </h2>
-              <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+              <p className="font-body text-xl text-igh-navy max-w-3xl mx-auto leading-relaxed">
                 Comprehensive financial solutions designed to maximize your success and minimize your stress
               </p>
             </div>
@@ -171,16 +171,16 @@ export default function Home() {
               {/* Tax Services */}
               <SectionReveal delay={100}>
                 <Card className="tilt-card hover:shadow-2xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-blue-50 relative overflow-hidden group">
-                  <div className="absolute inset-0 bg-gradient-to-br from-igh-blue/5 to-igh-blue/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  <div className="absolute inset-0 bg-gradient-to-br from-igh-navy/5 to-igh-navy/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                   <CardContent className="p-8 text-center relative z-10">
                     <div className="relative mb-6">
-                      <div className="absolute inset-0 bg-igh-blue/20 rounded-full blur-xl scale-75"></div>
-                      <Calculator className="text-igh-blue w-16 h-16 mx-auto relative floating-element" />
+                      <div className="absolute inset-0 bg-igh-navy/20 rounded-full blur-xl scale-75"></div>
+                      <Calculator className="text-igh-navy w-16 h-16 mx-auto relative floating-element" />
                     </div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-4">Tax Services</h3>
-                    <p className="text-gray-700 mb-6 leading-relaxed">Federal & state preparation, planning, and resolution services</p>
+                    <h3 className="font-subheading text-xl font-bold text-igh-deep-blue mb-4">TAX SERVICES</h3>
+                    <p className="font-body text-igh-navy mb-6 leading-relaxed">Federal & state preparation, planning, and resolution services</p>
                     <Link href="/tax">
-                      <Button className="bg-igh-blue hover:bg-igh-blue/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
+                      <Button className="bg-igh-navy hover:bg-igh-navy/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
                         Learn More
                       </Button>
                     </Link>
@@ -190,17 +190,17 @@ export default function Home() {
 
               {/* Business Services */}
               <SectionReveal delay={200}>
-                <Card className="tilt-card hover:shadow-2xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-red-50 relative overflow-hidden group">
-                  <div className="absolute inset-0 bg-gradient-to-br from-igh-red/5 to-igh-red/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <Card className="tilt-card hover:shadow-2xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-yellow-50 relative overflow-hidden group">
+                  <div className="absolute inset-0 bg-gradient-to-br from-igh-gold/5 to-igh-gold/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                   <CardContent className="p-8 text-center relative z-10">
                     <div className="relative mb-6">
-                      <div className="absolute inset-0 bg-igh-red/20 rounded-full blur-xl scale-75"></div>
-                      <Briefcase className="text-igh-red w-16 h-16 mx-auto relative floating-element-slow" />
+                      <div className="absolute inset-0 bg-igh-gold/20 rounded-full blur-xl scale-75"></div>
+                      <Briefcase className="text-igh-gold w-16 h-16 mx-auto relative floating-element-slow" />
                     </div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-4">Business Services</h3>
-                    <p className="text-gray-700 mb-6 leading-relaxed">CFO services, accounting, payroll, and business consulting</p>
+                    <h3 className="font-subheading text-xl font-bold text-igh-deep-blue mb-4">BUSINESS SERVICES</h3>
+                    <p className="font-body text-igh-navy mb-6 leading-relaxed">CFO services, accounting, payroll, and business consulting</p>
                     <Link href="/business">
-                      <Button className="bg-igh-red hover:bg-igh-red/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
+                      <Button className="bg-igh-gold hover:bg-igh-gold/90 text-igh-navy font-medium w-full ripple transition-all duration-200 hover:scale-105">
                         Learn More
                       </Button>
                     </Link>
@@ -211,16 +211,16 @@ export default function Home() {
               {/* Financial Services */}
               <SectionReveal delay={300}>
                 <Card className="tilt-card hover:shadow-2xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-blue-50 relative overflow-hidden group">
-                  <div className="absolute inset-0 bg-gradient-to-br from-igh-blue/5 to-igh-blue/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  <div className="absolute inset-0 bg-gradient-to-br from-igh-navy/5 to-igh-navy/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                   <CardContent className="p-8 text-center relative z-10">
                     <div className="relative mb-6">
-                      <div className="absolute inset-0 bg-igh-blue/20 rounded-full blur-xl scale-75"></div>
-                      <TrendingUp className="text-igh-blue w-16 h-16 mx-auto relative floating-element" />
+                      <div className="absolute inset-0 bg-igh-navy/20 rounded-full blur-xl scale-75"></div>
+                      <TrendingUp className="text-igh-navy w-16 h-16 mx-auto relative floating-element" />
                     </div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-4">Financial Services</h3>
-                    <p className="text-gray-700 mb-6 leading-relaxed">Analysis, debt reduction, and financial statement preparation</p>
+                    <h3 className="font-subheading text-xl font-bold text-igh-deep-blue mb-4">FINANCIAL SERVICES</h3>
+                    <p className="font-body text-igh-navy mb-6 leading-relaxed">Analysis, debt reduction, and financial statement preparation</p>
                     <Link href="/financial">
-                      <Button className="bg-igh-blue hover:bg-igh-blue/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
+                      <Button className="bg-igh-navy hover:bg-igh-navy/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
                         Learn More
                       </Button>
                     </Link>
@@ -230,17 +230,17 @@ export default function Home() {
 
               {/* Representation Services */}
               <SectionReveal delay={400}>
-                <Card className="tilt-card hover:shadow-2xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-red-50 relative overflow-hidden group">
-                  <div className="absolute inset-0 bg-gradient-to-br from-igh-red/5 to-igh-red/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <Card className="tilt-card hover:shadow-2xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-yellow-50 relative overflow-hidden group">
+                  <div className="absolute inset-0 bg-gradient-to-br from-igh-gold/5 to-igh-gold/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                   <CardContent className="p-8 text-center relative z-10">
                     <div className="relative mb-6">
-                      <div className="absolute inset-0 bg-igh-red/20 rounded-full blur-xl scale-75"></div>
-                      <Gavel className="text-igh-red w-16 h-16 mx-auto relative floating-element-slow" />
+                      <div className="absolute inset-0 bg-igh-gold/20 rounded-full blur-xl scale-75"></div>
+                      <Gavel className="text-igh-gold w-16 h-16 mx-auto relative floating-element-slow" />
                     </div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-4">Representation</h3>
-                    <p className="text-gray-700 mb-6 leading-relaxed">IRS audit representation and tax issue resolution</p>
+                    <h3 className="font-subheading text-xl font-bold text-igh-deep-blue mb-4">REPRESENTATION</h3>
+                    <p className="font-body text-igh-navy mb-6 leading-relaxed">IRS audit representation and tax issue resolution</p>
                     <Link href="/tax">
-                      <Button className="bg-igh-red hover:bg-igh-red/90 text-white font-medium w-full ripple transition-all duration-200 hover:scale-105">
+                      <Button className="bg-igh-gold hover:bg-igh-gold/90 text-igh-navy font-medium w-full ripple transition-all duration-200 hover:scale-105">
                         Learn More
                       </Button>
                     </Link>
@@ -253,29 +253,29 @@ export default function Home() {
       </SectionReveal>
 
       {/* Tax Services Preview */}
-      <section className="bg-gray-50 py-20">
+      <section className="bg-igh-warm-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Maximize Your Refunds & Minimize Tax Stress
+            <h2 className="font-heading text-3xl md:text-4xl font-bold text-igh-deep-blue mb-4 tracking-wide">
+              MAXIMIZE YOUR REFUNDS & MINIMIZE TAX STRESS
             </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="font-body text-xl text-igh-navy max-w-3xl mx-auto">
               We handle everything—preparation, planning, resolution—so you can focus on what matters.
             </p>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
             {/* Tax Preparation */}
-            <Card className="shadow-lg">
+            <Card className="shadow-lg border-l-4 border-igh-navy">
               <CardContent className="p-8">
                 <div className="text-center mb-6">
-                  <FileText className="text-igh-blue w-12 h-12 mx-auto mb-4" />
-                  <h3 className="text-xl font-semibold text-gray-900 mb-4">Tax Preparation</h3>
+                  <FileText className="text-igh-navy w-12 h-12 mx-auto mb-4" />
+                  <h3 className="font-subheading text-xl font-semibold text-igh-deep-blue mb-4 tracking-wide">TAX PREPARATION</h3>
                 </div>
-                <p className="text-gray-700 mb-6">
+                <p className="font-body text-igh-navy mb-6">
                   Accurate federal & state filings (personal & business) with maximized deductions.
                 </p>
-                <Button className="w-full bg-igh-blue hover:bg-igh-blue/90 text-white font-medium">
+                <Button className="w-full bg-igh-navy hover:bg-igh-navy/90 text-white font-medium">
                   Get Started →
                 </Button>
               </CardContent>

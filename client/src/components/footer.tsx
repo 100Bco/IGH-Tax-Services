@@ -6,7 +6,7 @@ import Logo_1 from "@assets/Logo 1.png";
 
 export function Footer() {
   return (
-    <footer className="bg-igh-gray text-white py-12">
+    <footer className="bg-igh-navy text-white py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Company Info */}
@@ -18,7 +18,7 @@ export function Footer() {
                 className="h-16 w-auto"
               />
             </div>
-            <p className="text-gray-300 mb-4">
+            <p className="font-body text-white mb-4">
               Comprehensive financial and tax services tailored to your goals. 
               Serving Orange County with professional, reliable expertise.
             </p>
@@ -27,8 +27,8 @@ export function Footer() {
 
             {/* Contact Information */}
             <div>
-              <h4 className="text-lg font-semibold mb-3 text-white">Contact Information</h4>
-              <div className="text-sm text-gray-300">
+              <h4 className="font-subheading text-lg font-semibold mb-3 text-white tracking-wide">CONTACT INFORMATION</h4>
+              <div className="font-body text-sm text-white">
                 <p className="mb-1">11501 Brookhurst St, Ste 204, Garden Grove, CA 92840</p>
                 <p>(714) 266-6603 • ingoodhandsservices714@gmail.com</p>
               </div>
@@ -37,25 +37,25 @@ export function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-lg font-semibold mb-4">Services</h4>
-            <ul className="space-y-2 text-gray-300">
+            <h4 className="font-subheading text-lg font-semibold mb-4 text-white tracking-wide">SERVICES</h4>
+            <ul className="space-y-2 text-white">
               <li>
-                <Link href="/tax" className="hover:text-igh-blue transition-colors">
+                <Link href="/tax" className="font-body hover:text-igh-gold transition-colors">
                   Tax Services
                 </Link>
               </li>
               <li>
-                <Link href="/business" className="hover:text-igh-blue transition-colors">
+                <Link href="/business" className="font-body hover:text-igh-gold transition-colors">
                   Business Services
                 </Link>
               </li>
               <li>
-                <Link href="/financial" className="hover:text-igh-blue transition-colors">
+                <Link href="/financial" className="font-body hover:text-igh-gold transition-colors">
                   Financial Services
                 </Link>
               </li>
               <li>
-                <Link href="/resources" className="hover:text-igh-blue transition-colors">
+                <Link href="/resources" className="font-body hover:text-igh-gold transition-colors">
                   Resources
                 </Link>
               </li>
@@ -64,15 +64,15 @@ export function Footer() {
 
           {/* Resources */}
           <div>
-            <h4 className="text-lg font-semibold mb-4">Resources</h4>
-            <ul className="space-y-2 text-gray-300">
+            <h4 className="font-subheading text-lg font-semibold mb-4 text-white tracking-wide">RESOURCES</h4>
+            <ul className="space-y-2 text-white">
               <li>
-                <a href="#" className="hover:text-igh-blue transition-colors">
+                <a href="#" className="font-body hover:text-igh-gold transition-colors">
                   Refund Tracker
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-igh-blue transition-colors">
+                <a href="#" className="font-body hover:text-igh-gold transition-colors">
                   Payment Portal
                 </a>
               </li>

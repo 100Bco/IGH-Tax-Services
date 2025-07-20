@@ -5,6 +5,12 @@ export default {
   content: ["./client/index.html", "./client/src/**/*.{js,jsx,ts,tsx}"],
   theme: {
     extend: {
+      fontFamily: {
+        'heading': ['Montserrat', 'Arial', 'Helvetica', 'sans-serif'],
+        'subheading': ['Montserrat', 'Arial', 'Helvetica', 'sans-serif'],
+        'body': ['Open Sans', 'Arial', 'Helvetica', 'sans-serif'],
+        'sans': ['Open Sans', 'Arial', 'Helvetica', 'sans-serif'],
+      },
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
@@ -61,6 +67,14 @@ export default {
           border: "var(--sidebar-border)",
           ring: "var(--sidebar-ring)",
         },
+        // IGH Brand Colors
+        'igh-navy': "var(--igh-navy-blue)",
+        'igh-gold': "var(--igh-gold)",
+        'igh-deep-blue': "var(--igh-deep-blue-black)",
+        'igh-warm-white': "var(--igh-warm-white)",
+        // Legacy brand colors (for backward compatibility)
+        'igh-blue': "var(--igh-blue)",
+        'igh-red': "var(--igh-red)",
       },
       keyframes: {
         "accordion-down": {

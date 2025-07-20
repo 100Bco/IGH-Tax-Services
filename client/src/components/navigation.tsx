@@ -70,18 +70,18 @@ export function Navigation() {
             <div className="hidden md:flex items-center space-x-8">
               {navItems.map((item) => {
                 const active = isActive(item.href);
-                const baseColor = item.type === "service" ? "text-igh-blue" : "text-igh-red";
-                const hoverColor = item.type === "service" ? "hover:text-igh-blue" : "hover:text-igh-red";
-                const activeUnderlineColor = item.type === "service" ? "bg-igh-blue" : "bg-igh-red";
+                const baseColor = item.type === "service" ? "text-igh-navy" : "text-igh-gold";
+                const hoverColor = item.type === "service" ? "hover:text-igh-deep-blue" : "hover:text-igh-gold";
+                const activeUnderlineColor = item.type === "service" ? "bg-igh-navy" : "bg-igh-gold";
                 
                 return (
                   <Link
                     key={item.href}
                     href={item.href}
-                    className={`font-medium transition-all duration-200 hover:scale-105 relative group ${
+                    className={`font-medium transition-all duration-200 hover:scale-105 relative group tracking-wide ${
                       active 
                         ? `${baseColor} font-semibold` 
-                        : `text-gray-700 ${hoverColor}`
+                        : `text-igh-navy ${hoverColor}`
                     }`}
                   >
                     {item.label}
@@ -92,7 +92,7 @@ export function Navigation() {
                 );
               })}
               <Button 
-                className="bg-igh-blue hover:bg-igh-blue/90 text-white font-medium ripple transform transition-all duration-200 hover:scale-105 hover:shadow-lg"
+                className="bg-igh-gold hover:bg-igh-gold/90 text-igh-navy font-medium ripple transform transition-all duration-200 hover:scale-105 hover:shadow-lg"
                 onClick={() => {
                   const element = document.getElementById('contact-form');
                   if (element) {
@@ -116,17 +116,17 @@ export function Navigation() {
                   <div className="flex flex-col space-y-4 mt-8">
                     {navItems.map((item, index) => {
                       const active = isActive(item.href);
-                      const baseColor = item.type === "service" ? "text-igh-blue" : "text-igh-red";
-                      const hoverColor = item.type === "service" ? "hover:text-igh-blue" : "hover:text-igh-red";
+                      const baseColor = item.type === "service" ? "text-igh-navy" : "text-igh-gold";
+                      const hoverColor = item.type === "service" ? "hover:text-igh-deep-blue" : "hover:text-igh-gold";
                       
                       return (
                         <Link
                           key={item.href}
                           href={item.href}
-                          className={`font-medium transition-all duration-200 py-2 animate-slide-up ${
+                          className={`font-medium transition-all duration-200 py-2 animate-slide-up tracking-wide ${
                             active 
                               ? `${baseColor} font-semibold` 
-                              : `text-gray-700 ${hoverColor}`
+                              : `text-igh-navy ${hoverColor}`
                           }`}
                           style={{ animationDelay: `${index * 100}ms` }}
                           onClick={() => setIsOpen(false)}

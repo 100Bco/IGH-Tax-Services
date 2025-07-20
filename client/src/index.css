@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -24,10 +26,16 @@
   --ring: hsl(20, 14.3%, 4.1%);
   --radius: 0.5rem;
   
-  /* IGH Tax Services Brand Colors */
-  --igh-blue: hsl(207, 90%, 54%);
-  --igh-red: hsl(0, 73%, 50%);
-  --igh-gray: hsl(218, 11%, 22%);
+  /* IGH Tax Services Brand Colors - Updated from Brand Guide */
+  --igh-navy-blue: hsl(240, 100%, 25%); /* #000080 - Primary */
+  --igh-gold: hsl(42, 52%, 63%); /* #D1AF72 - Accent */
+  --igh-deep-blue-black: hsl(240, 100%, 5%); /* #00001A - Text/Dark */
+  --igh-warm-white: hsl(0, 0%, 97%); /* #F8F8F8 - Background Light */
+  
+  /* Legacy colors for backward compatibility */
+  --igh-blue: hsl(240, 100%, 25%);
+  --igh-red: hsl(42, 52%, 63%);
+  --igh-gray: hsl(240, 100%, 5%);
   
   /* Animation variables */
   --scroll-progress: 0;
@@ -62,7 +70,63 @@
   }
 
   body {
-    @apply font-sans antialiased bg-background text-foreground;
+    @apply antialiased bg-background text-foreground;
+    font-family: 'Open Sans', 'Arial', 'Helvetica', sans-serif;
+  }
+  
+  /* IGH Brand Typography Classes */
+  .font-heading {
+    font-family: 'Montserrat', 'Arial', 'Helvetica', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  
+  .font-subheading {
+    font-family: 'Montserrat', 'Arial', 'Helvetica', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+  
+  .font-body {
+    font-family: 'Open Sans', 'Arial', 'Helvetica', sans-serif;
+    font-weight: 400;
+  }
+  
+  .font-medium {
+    font-family: 'Montserrat', 'Arial', 'Helvetica', sans-serif;
+    font-weight: 500;
+  }
+  
+  .text-igh-navy {
+    color: var(--igh-navy-blue);
+  }
+  
+  .text-igh-gold {
+    color: var(--igh-gold);
+  }
+  
+  .text-igh-deep-blue {
+    color: var(--igh-deep-blue-black);
+  }
+  
+  .bg-igh-navy {
+    background-color: var(--igh-navy-blue);
+  }
+  
+  .bg-igh-gold {
+    background-color: var(--igh-gold);
+  }
+  
+  .bg-igh-warm-white {
+    background-color: var(--igh-warm-white);
+  }
+  
+  .border-igh-navy {
+    border-color: var(--igh-navy-blue);
+  }
+  
+  .border-igh-gold {
+    border-color: var(--igh-gold);
   }
 }
 
