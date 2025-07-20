@@ -6,6 +6,8 @@ import { ScrollProgress } from "@/components/ui/scroll-progress";
 import { Menu, BarChart3, CheckCircle, ChevronUp } from "lucide-react";
 import logoImg from "@assets/image_1749424280645.png";
 
+import Logo_1 from "@assets/Logo 1.png";
+
 export function Navigation() {
   const [location] = useLocation();
   const [isOpen, setIsOpen] = useState(false);
@@ -43,9 +45,9 @@ export function Navigation() {
       <div className="flex items-center space-x-3 cursor-pointer group">
         <div className="transition-transform group-hover:scale-105">
           <img 
-            src={logoImg} 
+            src={Logo_1} 
             alt="IGH Tax Services Logo" 
-            className="h-12 w-auto"
+            className="h-12 w-auto mt-[-2px] mb-[-2px] pt-[0px] pb-[0px] pl-[0px] pr-[0px]"
           />
         </div>
       </div>
