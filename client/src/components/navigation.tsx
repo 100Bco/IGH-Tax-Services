@@ -21,10 +21,9 @@ export function Navigation() {
   }, []);
 
   const navItems = [
-    { href: "/tax-services", label: "Tax", type: "service" },
-    { href: "/business-services", label: "Business", type: "service" },
-    { href: "/financial-services", label: "Financial", type: "service" },
-    { href: "/representation-services", label: "Representation", type: "service" },
+    { href: "/tax", label: "Tax", type: "service" },
+    { href: "/business", label: "Business", type: "service" },
+    { href: "/financial", label: "Financial", type: "service" },
     { href: "/resources", label: "Resources", type: "resource" },
   ];
 

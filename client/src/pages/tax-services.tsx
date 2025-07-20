@@ -3,7 +3,8 @@ import { Footer } from "@/components/footer";
 import { ContactForm } from "@/components/contact-form";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { FileText, Calendar, Scale, Quote, CheckCircle } from "lucide-react";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { FileText, Calendar, Scale, Shield, BarChart3, Quote, CheckCircle, AlertTriangle, Clock } from "lucide-react";
 
 export default function TaxServices() {
   return (
@@ -15,256 +16,302 @@ export default function TaxServices() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6" style={{ color: '#ffffff' }}>
-              Maximize Your Refunds & Minimize Tax Stress
+              Complete Tax Solutions
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto" style={{ color: '#ffffff' }}>
-              We handle everything—preparation, planning, resolution—so you can focus on what matters.
+              From preparation to planning, representation to monitoring—comprehensive tax services tailored to your needs
             </p>
           </div>
         </div>
       </section>
 
-      {/* Services Grid */}
+      {/* Tax Services Tabs */}
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
-            {/* Tax Preparation */}
-            <Card className="shadow-lg">
-              <CardContent className="p-8">
-                <div className="text-center mb-6">
-                  <FileText className="text-igh-blue w-16 h-16 mx-auto mb-4" />
-                  <h3 className="text-2xl font-semibold text-gray-900 mb-4">Tax Preparation</h3>
-                </div>
-                <p className="text-gray-700 mb-6">
-                  Accurate federal & state filings (personal & business) with maximized deductions.
-                </p>
-                <ul className="text-gray-600 space-y-2 mb-6">
-                  <li className="flex items-center">
-                    <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
-                    Personal and business returns
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
-                    Maximize deductions and credits
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
-                    Federal and state filing
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
-                    Electronic filing available
-                  </li>
-                </ul>
-                <Button 
-                  className="w-full bg-igh-blue hover:bg-igh-blue/90 text-white font-medium"
-                  onClick={() => {
-                    const element = document.getElementById('contact-form');
-                    if (element) {
-                      element.scrollIntoView({ behavior: 'smooth' });
-                    }
-                  }}
-                >
-                  Get Started →
-                </Button>
-              </CardContent>
-            </Card>
+          <Tabs defaultValue="preparation" className="w-full">
+            <TabsList className="grid w-full grid-cols-4 mb-12">
+              <TabsTrigger value="preparation" className="text-sm md:text-base">Tax Preparation</TabsTrigger>
+              <TabsTrigger value="planning" className="text-sm md:text-base">Tax Planning</TabsTrigger>
+              <TabsTrigger value="representation" className="text-sm md:text-base">Tax Representation</TabsTrigger>
+              <TabsTrigger value="monitoring" className="text-sm md:text-base">Tax Monitoring</TabsTrigger>
+            </TabsList>
 
-            {/* Tax Planning */}
-            <Card className="shadow-lg">
-              <CardContent className="p-8">
-                <div className="text-center mb-6">
-                  <Calendar className="text-igh-blue w-16 h-16 mx-auto mb-4" />
-                  <h3 className="text-2xl font-semibold text-gray-900 mb-4">Tax Planning</h3>
-                </div>
-                <p className="text-gray-600 mb-6">
-                  Year-round strategies for optimizing withholding, credits, investments.
-                </p>
-                <ul className="text-gray-600 space-y-2 mb-6">
-                  <li className="flex items-center">
-                    <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
-                    Quarterly tax planning sessions
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
-                    Investment tax strategies
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
-                    Withholding optimization
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
-                    Retirement planning
-                  </li>
-                </ul>
-                <Button 
-                  className="w-full bg-igh-blue hover:bg-igh-blue/90 text-white font-medium"
-                  onClick={() => {
-                    const element = document.getElementById('contact-form');
-                    if (element) {
-                      element.scrollIntoView({ behavior: 'smooth' });
-                    }
-                  }}
-                >
-                  Book Planning Session →
-                </Button>
-              </CardContent>
-            </Card>
+            {/* Tax Preparation Tab */}
+            <TabsContent value="preparation">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+                <Card className="shadow-lg border-l-4 border-igh-blue">
+                  <CardContent className="p-8">
+                    <div className="flex items-center mb-4">
+                      <FileText className="text-igh-blue w-8 h-8 mr-3" />
+                      <h3 className="text-2xl font-semibold text-gray-900">Individual Tax Returns</h3>
+                    </div>
+                    <p className="text-gray-700 mb-4">
+                      Accurate federal and state filing with maximized deductions and credits.
+                    </p>
+                    <ul className="text-gray-600 space-y-2">
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        Personal and business returns
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        Maximize deductions and credits
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        Electronic filing available
+                      </li>
+                    </ul>
+                  </CardContent>
+                </Card>
 
-            {/* Tax Resolution */}
-            <Card className="shadow-lg">
-              <CardContent className="p-8">
-                <div className="text-center mb-6">
-                  <Scale className="text-igh-red w-16 h-16 mx-auto mb-4" />
-                  <h3 className="text-2xl font-semibold text-gray-900 mb-4">Tax Resolution</h3>
-                </div>
-                <p className="text-gray-600 mb-6">
-                  IRS back taxes, payment plans, penalty abatement, offers-in-compromise.
-                </p>
-                <ul className="text-gray-600 space-y-2 mb-6">
-                  <li className="flex items-center">
-                    <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
-                    IRS back tax resolution
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
-                    Payment plan negotiation
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
-                    Penalty abatement
-                  </li>
-                  <li className="flex items-center">
-                    <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
-                    Offers-in-compromise
-                  </li>
-                </ul>
-                <Button 
-                  className="w-full bg-igh-red hover:bg-igh-red/90 text-white font-medium"
-                  onClick={() => {
-                    const element = document.getElementById('contact-form');
-                    if (element) {
-                      element.scrollIntoView({ behavior: 'smooth' });
-                    }
-                  }}
-                >
-                  Resolve My Tax Issue →
-                </Button>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
-
-      {/* Why Choose Us */}
-      <section className="bg-gray-50 py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Why Choose Us</h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-            <Card className="text-center shadow-lg">
-              <CardContent className="p-8">
-                <div className="bg-igh-blue text-white p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                  <CheckCircle className="w-8 h-8" />
-                </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-4">Federally Authorized</h3>
-                <p className="text-gray-600">
-                  Enrolled Agents with Master of Science in Taxation (MST) qualifications
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="text-center shadow-lg">
-              <CardContent className="p-8">
-                <div className="bg-igh-red text-white p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                  <CheckCircle className="w-8 h-8" />
-                </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-4">Local Experts</h3>
-                <p className="text-gray-600">
-                  Serving Orange County with personalized service since 2024
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="text-center shadow-lg">
-              <CardContent className="p-8">
-                <div className="bg-igh-blue text-white p-4 rounded-full w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                  <CheckCircle className="w-8 h-8" />
-                </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-4">Proven Results</h3>
-                <p className="text-gray-600">
-                  Millions saved for businesses through strategic tax planning
-                </p>
-              </CardContent>
-            </Card>
-          </div>
-
-          {/* Client Testimonial */}
-          <Card className="bg-igh-blue text-white text-center">
-            <CardContent className="p-8">
-              <Quote className="w-8 h-8 mx-auto mb-4 opacity-70" />
-              <p className="text-xl mb-4">
-                "They saved us over $17 million—top-tier planning."
-              </p>
-              <p className="font-semibold">— Darlena Tran, EA</p>
-            </CardContent>
-          </Card>
-        </div>
-      </section>
-
-      {/* Detailed Service Information */}
-      <section className="py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            <div>
-              <h2 className="text-3xl font-bold text-igh-gray mb-6">Comprehensive Tax Solutions</h2>
-              <div className="space-y-6">
-                <div>
-                  <h3 className="text-xl font-semibold text-igh-gray mb-2">Personal Tax Returns</h3>
-                  <p className="text-gray-600">
-                    We prepare accurate individual tax returns, ensuring you claim every deduction and credit you're entitled to. Our team stays current with tax law changes to maximize your refund.
-                  </p>
-                </div>
-                <div>
-                  <h3 className="text-xl font-semibold text-igh-gray mb-2">Business Tax Returns</h3>
-                  <p className="text-gray-600">
-                    From sole proprietorships to corporations, we handle all types of business returns with expertise in entity-specific tax strategies and compliance requirements.
-                  </p>
-                </div>
-                <div>
-                  <h3 className="text-xl font-semibold text-igh-gray mb-2">Multi-State Filing</h3>
-                  <p className="text-gray-600">
-                    Our team manages complex multi-state tax situations, ensuring compliance with varying state tax laws and regulations.
-                  </p>
-                </div>
+                <Card className="shadow-lg border-l-4 border-igh-red">
+                  <CardContent className="p-8">
+                    <div className="flex items-center mb-4">
+                      <BarChart3 className="text-igh-red w-8 h-8 mr-3" />
+                      <h3 className="text-2xl font-semibold text-gray-900">Business Tax Returns</h3>
+                    </div>
+                    <p className="text-gray-700 mb-4">
+                      Comprehensive business tax preparation for all entity types.
+                    </p>
+                    <ul className="text-gray-600 space-y-2">
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        S-Corporation returns
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        Partnership returns
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        C-Corporation returns
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        Non-profit returns
+                      </li>
+                    </ul>
+                  </CardContent>
+                </Card>
               </div>
+            </TabsContent>
+
+            {/* Tax Planning Tab */}
+            <TabsContent value="planning">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+                <Card className="shadow-lg border-l-4 border-igh-blue">
+                  <CardContent className="p-8">
+                    <div className="flex items-center mb-4">
+                      <Calendar className="text-igh-blue w-8 h-8 mr-3" />
+                      <h3 className="text-2xl font-semibold text-gray-900">Strategic Tax Planning</h3>
+                    </div>
+                    <p className="text-gray-700 mb-4">
+                      Year-round tax strategies to minimize your tax liability and maximize savings.
+                    </p>
+                    <ul className="text-gray-600 space-y-2">
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        Quarterly estimated tax planning
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        Retirement contribution strategies
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        Business structure optimization
+                      </li>
+                    </ul>
+                  </CardContent>
+                </Card>
+
+                <Card className="shadow-lg border-l-4 border-igh-red">
+                  <CardContent className="p-8">
+                    <div className="flex items-center mb-4">
+                      <BarChart3 className="text-igh-red w-8 h-8 mr-3" />
+                      <h3 className="text-2xl font-semibold text-gray-900">Investment Tax Planning</h3>
+                    </div>
+                    <p className="text-gray-700 mb-4">
+                      Optimize your investment strategy for maximum tax efficiency.
+                    </p>
+                    <ul className="text-gray-600 space-y-2">
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        Capital gains/loss harvesting
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        IRA and Roth conversion strategies
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        Estate and gift tax planning
+                      </li>
+                    </ul>
+                  </CardContent>
+                </Card>
+              </div>
+            </TabsContent>
+
+            {/* Tax Representation Tab */}
+            <TabsContent value="representation">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+                <Card className="shadow-lg border-l-4 border-igh-blue">
+                  <CardContent className="p-8">
+                    <div className="flex items-center mb-4">
+                      <Shield className="text-igh-blue w-8 h-8 mr-3" />
+                      <h3 className="text-2xl font-semibold text-gray-900">IRS & State Audit Defense</h3>
+                    </div>
+                    <p className="text-gray-700 mb-4">
+                      Complete representation during audits and tax disputes.
+                    </p>
+                    <ul className="text-gray-600 space-y-2">
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        Full audit representation
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        Document preparation and organization
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        Professional advocacy at all meetings
+                      </li>
+                    </ul>
+                  </CardContent>
+                </Card>
+
+                <Card className="shadow-lg border-l-4 border-igh-red">
+                  <CardContent className="p-8">
+                    <div className="flex items-center mb-4">
+                      <Scale className="text-igh-red w-8 h-8 mr-3" />
+                      <h3 className="text-2xl font-semibold text-gray-900">Tax Resolution Services</h3>
+                    </div>
+                    <p className="text-gray-700 mb-4">
+                      Resolve tax problems, penalties, and payment issues.
+                    </p>
+                    <ul className="text-gray-600 space-y-2">
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        Installment agreement negotiations
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        Offer in compromise submissions
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        Penalty abatement requests
+                      </li>
+                    </ul>
+                  </CardContent>
+                </Card>
+              </div>
+            </TabsContent>
+
+            {/* Tax Monitoring Tab */}
+            <TabsContent value="monitoring">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+                <Card className="shadow-lg border-l-4 border-igh-blue">
+                  <CardContent className="p-8">
+                    <div className="flex items-center mb-4">
+                      <Clock className="text-igh-blue w-8 h-8 mr-3" />
+                      <h3 className="text-2xl font-semibold text-gray-900">Year-Round Tax Monitoring</h3>
+                    </div>
+                    <p className="text-gray-700 mb-4">
+                      Continuous oversight of your tax situation to prevent issues.
+                    </p>
+                    <ul className="text-gray-600 space-y-2">
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        Quarterly tax position reviews
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        Estimated payment calculations
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        Tax law change notifications
+                      </li>
+                    </ul>
+                  </CardContent>
+                </Card>
+
+                <Card className="shadow-lg border-l-4 border-igh-red">
+                  <CardContent className="p-8">
+                    <div className="flex items-center mb-4">
+                      <AlertTriangle className="text-igh-red w-8 h-8 mr-3" />
+                      <h3 className="text-2xl font-semibold text-gray-900">Compliance Monitoring</h3>
+                    </div>
+                    <p className="text-gray-700 mb-4">
+                      Stay compliant with all tax obligations and deadlines.
+                    </p>
+                    <ul className="text-gray-600 space-y-2">
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        Filing deadline reminders
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        Payroll tax monitoring
+                      </li>
+                      <li className="flex items-center">
+                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        Sales tax compliance tracking
+                      </li>
+                    </ul>
+                  </CardContent>
+                </Card>
+              </div>
+            </TabsContent>
+          </Tabs>
+        </div>
+      </section>
+
+      {/* Why Choose IGH for Tax Services */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Why Choose IGH for Your Tax Needs?
+            </h2>
+            <p className="text-xl text-gray-700 max-w-3xl mx-auto">
+              Our comprehensive approach ensures your tax obligations are handled professionally while maximizing your financial benefits.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="text-center">
+              <div className="bg-igh-blue text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                <CheckCircle className="w-8 h-8" />
+              </div>
+              <h3 className="text-xl font-semibold text-gray-900 mb-2">Accuracy Guaranteed</h3>
+              <p className="text-gray-600">
+                We stand behind our work with accuracy guarantees and error protection.
+              </p>
             </div>
 
-            <div>
-              <h2 className="text-3xl font-bold text-igh-gray mb-6">Year-Round Support</h2>
-              <div className="space-y-6">
-                <div>
-                  <h3 className="text-xl font-semibold text-igh-gray mb-2">Quarterly Check-ins</h3>
-                  <p className="text-gray-600">
-                    Regular quarterly meetings to review your tax situation, adjust withholdings, and plan for upcoming tax obligations.
-                  </p>
-                </div>
-                <div>
-                  <h3 className="text-xl font-semibold text-igh-gray mb-2">Tax Law Updates</h3>
-                  <p className="text-gray-600">
-                    Stay informed about tax law changes that could affect your situation with our regular updates and personalized advice.
-                  </p>
-                </div>
-                <div>
-                  <h3 className="text-xl font-semibold text-igh-gray mb-2">Emergency Support</h3>
-                  <p className="text-gray-600">
-                    When tax issues arise unexpectedly, our team is ready to provide immediate assistance and resolution strategies.
-                  </p>
-                </div>
+            <div className="text-center">
+              <div className="bg-igh-red text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Shield className="w-8 h-8" />
               </div>
+              <h3 className="text-xl font-semibold text-gray-900 mb-2">Full Representation</h3>
+              <p className="text-gray-600">
+                Complete IRS and state representation for audits, disputes, and collections.
+              </p>
+            </div>
+
+            <div className="text-center">
+              <div className="bg-igh-blue text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Calendar className="w-8 h-8" />
+              </div>
+              <h3 className="text-xl font-semibold text-gray-900 mb-2">Year-Round Support</h3>
+              <p className="text-gray-600">
+                Ongoing tax planning and monitoring to keep you compliant and optimized.
+              </p>
             </div>
           </div>
         </div>

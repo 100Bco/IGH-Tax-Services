@@ -15,12 +15,16 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/tax" component={TaxServices} />
+      <Route path="/business" component={BusinessServices} />
+      <Route path="/financial" component={FinancialServices} />
+      <Route path="/resources" component={Resources} />
+      {/* Legacy routes for SEO compatibility */}
       <Route path="/tax-services" component={TaxServices} />
       <Route path="/business-services" component={BusinessServices} />
       <Route path="/financial-services" component={FinancialServices} />
-      <Route path="/representation-services" component={RepresentationServices} />
-      <Route path="/representation" component={RepresentationServices} />
-      <Route path="/resources" component={Resources} />
+      <Route path="/representation-services" component={TaxServices} />
+      <Route path="/representation" component={TaxServices} />
       {/* Fallback to 404 */}
       <Route component={NotFound} />
     </Switch>

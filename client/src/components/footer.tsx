@@ -38,23 +38,18 @@ export function Footer() {
             <h4 className="text-lg font-semibold mb-4">Services</h4>
             <ul className="space-y-2 text-gray-300">
               <li>
-                <Link href="/tax-services" className="hover:text-igh-blue transition-colors">
+                <Link href="/tax" className="hover:text-igh-blue transition-colors">
                   Tax Services
                 </Link>
               </li>
               <li>
-                <Link href="/business-services" className="hover:text-igh-blue transition-colors">
+                <Link href="/business" className="hover:text-igh-blue transition-colors">
                   Business Services
                 </Link>
               </li>
               <li>
-                <Link href="/financial-services" className="hover:text-igh-blue transition-colors">
+                <Link href="/financial" className="hover:text-igh-blue transition-colors">
                   Financial Services
-                </Link>
-              </li>
-              <li>
-                <Link href="/representation-services" className="hover:text-igh-blue transition-colors">
-                  Representation
                 </Link>
               </li>
               <li>
