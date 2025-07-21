@@ -6,7 +6,7 @@ import Logo_1 from "@assets/Logo 1.png";
 
 export function Footer() {
   return (
-    <footer className="bg-igh-navy text-white py-12">
+    <footer className="text-white py-12 bg-[#4c4949]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Company Info */}
