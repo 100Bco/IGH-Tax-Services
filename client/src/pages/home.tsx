@@ -122,7 +122,7 @@ export default function Home() {
         <section className="bg-igh-warm-white py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className="flex items-center justify-center space-x-4 group">
+              <div className="flex items-center justify-start md:justify-center space-x-4 group">
                 <div className="p-4 bg-gradient-to-br from-igh-navy to-igh-deep-blue rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
                   <Shield className="text-white w-8 h-8" />
                 </div>
@@ -131,7 +131,7 @@ export default function Home() {
                   <p className="font-body text-igh-navy">Enrolled Agents with MST</p>
                 </div>
               </div>
-              <div className="flex items-center justify-center space-x-4 group">
+              <div className="flex items-center justify-start md:justify-center space-x-4 group">
                 <div className="p-4 bg-gradient-to-br from-igh-gold to-yellow-600 rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
                   <MapPin className="text-igh-navy w-8 h-8" />
                 </div>
@@ -140,7 +140,7 @@ export default function Home() {
                   <p className="font-body text-igh-navy">Serving Orange County since 2024</p>
                 </div>
               </div>
-              <div className="flex items-center justify-center space-x-4 group">
+              <div className="flex items-center justify-start md:justify-center space-x-4 group">
                 <div className="p-4 bg-gradient-to-br from-igh-navy to-igh-deep-blue rounded-2xl shadow-lg group-hover:shadow-xl transition-all duration-300 group-hover:scale-110">
                   <Trophy className="text-white w-8 h-8" />
                 </div>
