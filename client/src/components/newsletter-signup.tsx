@@ -48,40 +48,5 @@ export function NewsletterSignup() {
     newsletterMutation.mutate(data);
   };
 
-  return (
-    <div className="bg-blue-800 rounded-xl p-8 text-center">
-      <h3 className="text-2xl font-semibold text-white mb-4">Stay Updated</h3>
-      <p className="text-blue-100 mb-6">Get tax tips and updates delivered to your inbox</p>
-      <Form {...form}>
-        <form onSubmit={form.handleSubmit(onSubmit)} className="max-w-md mx-auto">
-          <div className="flex gap-4">
-            <FormField
-              control={form.control}
-              name="email"
-              render={({ field }) => (
-                <FormItem className="flex-1">
-                  <FormControl>
-                    <Input 
-                      type="email" 
-                      placeholder="Enter your email" 
-                      className="bg-white border-0 focus:ring-2 focus:ring-white"
-                      {...field} 
-                    />
-                  </FormControl>
-                  <FormMessage className="text-red-200" />
-                </FormItem>
-              )}
-            />
-            <Button 
-              type="submit" 
-              className="bg-igh-red hover:bg-igh-red/90 text-white font-medium"
-              disabled={newsletterMutation.isPending}
-            >
-              {newsletterMutation.isPending ? "..." : "Subscribe"}
-            </Button>
-          </div>
-        </form>
-      </Form>
-    </div>
-  );
+  return null;
 }

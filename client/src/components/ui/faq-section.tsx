@@ -140,25 +140,7 @@ export function FAQSection() {
             ))}
           </div>
 
-          {/* Contact CTA */}
-          <SectionReveal delay={600}>
-            <div className="text-center mt-12">
-              <p className="text-gray-600 mb-6">
-                Still have questions? We're here to help.
-              </p>
-              <button
-                onClick={() => {
-                  const element = document.getElementById('contact-form');
-                  if (element) {
-                    element.scrollIntoView({ behavior: 'smooth' });
-                  }
-                }}
-                className="bg-igh-blue hover:bg-igh-blue/90 text-white px-8 py-4 rounded-full font-semibold transition-all duration-200 hover:scale-105 hover:shadow-lg ripple"
-              >
-                Contact Us Today
-              </button>
-            </div>
-          </SectionReveal>
+          
         </div>
       </section>
     </SectionReveal>
