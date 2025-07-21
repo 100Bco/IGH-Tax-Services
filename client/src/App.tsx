@@ -7,9 +7,10 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import TaxServices from "@/pages/tax-services";
 import BusinessServices from "@/pages/business-services";
-
-
 import Resources from "@/pages/resources";
+import PrivacyPolicy from "@/pages/privacy-policy";
+import TermsOfUse from "@/pages/terms-of-use";
+import Accessibility from "@/pages/accessibility";
 
 function Router() {
   return (
@@ -19,10 +20,12 @@ function Router() {
       <Route path="/business" component={BusinessServices} />
 
       <Route path="/resources" component={Resources} />
+      <Route path="/privacy-policy" component={PrivacyPolicy} />
+      <Route path="/terms-of-use" component={TermsOfUse} />
+      <Route path="/accessibility" component={Accessibility} />
       {/* Legacy routes for SEO compatibility */}
       <Route path="/tax-services" component={TaxServices} />
       <Route path="/business-services" component={BusinessServices} />
-
       <Route path="/representation-services" component={TaxServices} />
       <Route path="/representation" component={TaxServices} />
       {/* Fallback to 404 */}

@@ -9,7 +9,7 @@ export function Footer() {
   return (
     <footer className="text-white py-12 bg-[#4c4949]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-5 gap-8">
           {/* Company Info */}
           <div className="md:col-span-2">
             <div className="flex items-center space-x-3 mb-4">
@@ -93,6 +93,37 @@ export function Footer() {
                   className="font-body hover:text-igh-gold transition-colors block"
                 >
                   Letters & Templates
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Legal */}
+          <div>
+            <h4 className="font-subheading text-lg font-semibold mb-4 text-white tracking-wide">LEGAL</h4>
+            <ul className="space-y-2 text-white">
+              <li>
+                <Link 
+                  href="/privacy-policy"
+                  className="font-body hover:text-igh-gold transition-colors block"
+                >
+                  Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  href="/terms-of-use"
+                  className="font-body hover:text-igh-gold transition-colors block"
+                >
+                  Terms of Use
+                </Link>
+              </li>
+              <li>
+                <Link 
+                  href="/accessibility"
+                  className="font-body hover:text-igh-gold transition-colors block"
+                >
+                  Accessibility
                 </Link>
               </li>
             </ul>

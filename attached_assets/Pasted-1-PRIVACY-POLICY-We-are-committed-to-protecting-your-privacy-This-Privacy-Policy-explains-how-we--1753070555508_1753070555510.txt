@@ -1,0 +1,71 @@
+1. PRIVACY POLICY
+We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website, including any other media form or mobile application related or connected thereto.
+Information We Collect
+We may collect personal information that you voluntarily provide to us, including:
+•	Name
+•	Email address
+•	Phone number
+•	Mailing address
+•	Business details
+•	Any other information you submit via contact forms or appointment scheduling
+We also collect non-personal information such as:
+•	Browser type
+•	Device type
+•	IP address
+•	Pages visited and time spent
+How We Use Your Information
+We use your information to:
+•	Respond to inquiries
+•	Provide services and consultations
+•	Improve website functionality
+•	Send updates or promotional content (if opted in)
+•	Comply with legal obligations
+Sharing Your Information
+We do not sell, rent, or trade your information. We may share data with trusted partners (e.g., service providers) to perform functions on our behalf, or when legally required.
+Your Choices
+You may:
+•	Opt out of marketing emails
+•	Request to access, update, or delete your data
+To do so, contact us via this website.
+Cookies
+We may use cookies and similar technologies to enhance your experience. You can adjust your browser settings to refuse cookies.
+Security
+We take appropriate security measures to protect your information. However, no method of transmission over the Internet is 100% secure.
+Updates
+We may update this Privacy Policy periodically. Changes will be posted here with an updated effective date.
+________________________________________
+2. TERMS OF USE
+Welcome to our website. By accessing or using our website, you agree to be bound by these Terms of Use.
+1. Use of the Site
+You may use this website for lawful purposes only. You may not:
+•	Violate any applicable laws or regulations
+•	Attempt to gain unauthorized access to the site
+•	Upload malicious code or spam
+•	Reproduce, distribute, or exploit any content without written permission
+2. Intellectual Property
+All content on this site—including text, graphics, logos, and software—is the property of our company and is protected by copyright and other intellectual property laws.
+3. Disclaimer
+This website is provided "as is" and "as available." We do not guarantee the accuracy or completeness of any information on this site. Use of this site is at your own risk.
+4. Limitation of Liability
+We are not liable for any damages resulting from the use of, or inability to use, this website. This includes indirect, incidental, or consequential damages.
+5. Links to Other Sites
+Our website may contain links to third-party websites. We are not responsible for the content or privacy practices of those sites.
+6. Modifications
+We reserve the right to modify these Terms at any time. Continued use of the site after changes means you accept those changes.
+7. Contact
+For questions about these Terms, contact us via this email
+________________________________________
+3. ACCESSIBILITY STATEMENT
+We are committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying relevant accessibility standards.
+Accessibility Features
+We aim to:
+•	Use semantic HTML and ARIA landmarks
+•	Provide sufficient contrast and scalable fonts
+•	Make the site navigable by keyboard
+•	Ensure images have alt text
+•	Use descriptive links and headings
+Ongoing Efforts
+We follow WCAG 2.1 AA guidelines as a goal for accessibility compliance and conduct periodic audits and updates.
+Need Assistance?
+If you encounter any accessibility barriers or need help navigating our site, please contact us via this website.
+We welcome your feedback and strive to respond within 2 business days.
