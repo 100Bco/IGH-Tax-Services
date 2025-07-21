@@ -1,5 +1,5 @@
 import { Link, useLocation } from "wouter";
-import { BarChart3, CheckCircle, Facebook, Linkedin, Twitter } from "lucide-react";
+import { BarChart3, CheckCircle, Facebook, Linkedin, Youtube } from "lucide-react";
 import logoImg from "@assets/image_1749424280645.png";
 
 import Logo_1 from "@assets/Logo 1.png";
@@ -102,19 +102,28 @@ export function Footer() {
         {/* Social Media & Copyright */}
         <div className="border-t border-gray-600 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
           <div className="flex space-x-4 mb-4 md:mb-0">
-            <a href="#" className="text-gray-300 hover:text-igh-blue transition-colors">
+            <a href="#" className="text-gray-300 hover:text-igh-gold transition-colors">
               <Facebook className="w-6 h-6" />
             </a>
-            <a href="#" className="text-gray-300 hover:text-igh-blue transition-colors">
+            <a href="#" className="text-gray-300 hover:text-igh-gold transition-colors">
+              <Youtube className="w-6 h-6" />
+            </a>
+            <a href="#" className="text-gray-300 hover:text-igh-gold transition-colors">
               <Linkedin className="w-6 h-6" />
             </a>
-            <a href="#" className="text-gray-300 hover:text-igh-blue transition-colors">
-              <Twitter className="w-6 h-6" />
+          </div>
+          <div className="flex items-center space-x-4 text-gray-400 text-sm">
+            <span>© 2025 IGH Tax Services</span>
+            <span>•</span>
+            <a 
+              href="https://100bold.co/" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="hover:text-igh-gold transition-colors"
+            >
+              By 100Bold
             </a>
           </div>
-          <p className="text-gray-400 text-sm">
-            © 2024 IGH Tax Services. All rights reserved.
-          </p>
         </div>
       </div>
     </footer>
