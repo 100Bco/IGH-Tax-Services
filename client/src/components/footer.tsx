@@ -117,7 +117,7 @@ export function Footer() {
               href="https://100bold.co/" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="hover:text-igh-gold transition-colors"
+              className="text-gray-300 underline underline-offset-2 hover:text-igh-gold hover:no-underline transition-colors"
             >
               100Bold
             </a>
