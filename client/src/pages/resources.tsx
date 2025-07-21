@@ -77,14 +77,14 @@ const statePortals = [
   { state: "Wyoming", url: "https://revenue.wyo.gov/" }
 ];
 
-// Important tax dates from Excel
+// Important tax dates from official tax calendar
 const taxDates = [
   {
     date: "2025-01-15",
     title: "Q4 Estimated Tax & Q4 Payroll Tax",
     business: true,
     individual: true,
-    description: "Fourth quarter estimated tax payments and payroll tax deposits due"
+    description: "Q4 estimated tax payments and Q4 payroll tax deposits due"
   },
   {
     date: "2025-01-31",
@@ -102,52 +102,52 @@ const taxDates = [
   },
   {
     date: "2025-04-15",
-    title: "Individual Tax Return & Q1 Payments",
+    title: "Individual, C-Corporation & Trust Tax Returns",
     business: true,
     individual: true,
-    description: "Individual and C-Corporation returns, Q1 estimated tax, Q1 payroll tax, IRA contributions"
+    description: "Individual, C-Corporation, and Trust tax returns due. Q1 estimated tax and Q1 payroll tax. IRA/Roth IRA contributions deadline"
   },
   {
     date: "2025-05-15",
     title: "Non-profit Tax Return",
     business: true,
     individual: false,
-    description: "Non-profit organization tax return filing deadline"
+    description: "Non-profit organization tax return filing deadline (990 series)"
   },
   {
     date: "2025-07-15",
     title: "Q2 Estimated Tax & Q2 Payroll Tax",
     business: true,
-    individual: false,
-    description: "Second quarter estimated tax payments and payroll tax deposits"
+    individual: true,
+    description: "Q2 estimated tax payments and Q2 payroll tax deposits due"
   },
   {
     date: "2025-09-15",
-    title: "Extension Deadlines",
+    title: "S-Corporation & Partnership Extension Deadline",
     business: true,
     individual: false,
-    description: "S-Corporation and Partnership returns with extension deadline"
+    description: "S-Corporation and Partnership tax returns with extension filing deadline"
   },
   {
     date: "2025-10-15",
-    title: "Individual Extensions & Q3 Payments",
+    title: "Individual & C-Corporation Extension Deadline",
     business: true,
     individual: true,
-    description: "Individual and C-Corporation extension deadline, Q3 estimated tax and payroll tax"
+    description: "Individual and C-Corporation tax returns with extension deadline. Q3 estimated tax and Q3 payroll tax due"
   },
   {
     date: "2025-11-15",
     title: "Non-profit Extension Deadline",
     business: true,
     individual: false,
-    description: "Non-profit organization tax return with extension deadline"
+    description: "Non-profit organization tax returns with extension filing deadline"
   },
   {
     date: "2025-12-31",
-    title: "Employee 401K Contribution",
+    title: "Employee 401K Contribution Deadline",
     business: true,
-    individual: false,
-    description: "Final deadline for employee 401K contributions for the tax year"
+    individual: true,
+    description: "Final deadline for employee 401(k) contributions for the tax year"
   }
 ];
 
