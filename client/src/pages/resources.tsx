@@ -19,7 +19,8 @@ import {
   DollarSign,
   Building,
   MapPin,
-  AlertCircle
+  AlertCircle,
+  Upload
 } from "lucide-react";
 
 // State tax payment portals data from official sources
@@ -185,6 +186,73 @@ export default function Resources() {
             <p className="font-body text-xl md:text-2xl mb-8 max-w-3xl mx-auto text-white">
               Essential tools, payment portals, and tax calendar to keep you organized and compliant
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Client Portal Buttons */}
+      <section className="py-16 bg-igh-warm-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {/* Client Portal Login */}
+            <Card className="text-center hover:shadow-lg transition-all duration-300 border-igh-navy/20">
+              <CardContent className="p-8">
+                <div className="mb-4">
+                  <div className="w-16 h-16 bg-igh-navy rounded-full flex items-center justify-center mx-auto mb-4">
+                    <Building className="text-white w-8 h-8" />
+                  </div>
+                  <h3 className="font-subheading text-xl font-bold text-igh-deep-blue mb-2">Client Portal Login</h3>
+                  <p className="font-body text-igh-navy mb-6">Access your secure client portal to view documents and communicate with our team</p>
+                </div>
+                <Button 
+                  onClick={() => window.open('https://www.ighservices.taxdome.com', '_blank')}
+                  className="bg-igh-navy hover:bg-igh-navy/90 text-white font-medium w-full"
+                >
+                  <ExternalLink className="w-4 h-4 mr-2" />
+                  Access Portal
+                </Button>
+              </CardContent>
+            </Card>
+
+            {/* Secured File Upload */}
+            <Card className="text-center hover:shadow-lg transition-all duration-300 border-igh-gold/20">
+              <CardContent className="p-8">
+                <div className="mb-4">
+                  <div className="w-16 h-16 bg-igh-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                    <Upload className="text-igh-navy w-8 h-8" />
+                  </div>
+                  <h3 className="font-subheading text-xl font-bold text-igh-deep-blue mb-2">Secured File Upload</h3>
+                  <p className="font-body text-igh-navy mb-6">Safely upload your tax documents through our encrypted file transfer system</p>
+                </div>
+                <Button 
+                  onClick={() => window.open('https://www.encyro.com/ighservices', '_blank')}
+                  className="bg-igh-gold hover:bg-igh-gold/90 text-igh-navy font-medium w-full"
+                >
+                  <Upload className="w-4 h-4 mr-2" />
+                  Upload Files
+                </Button>
+              </CardContent>
+            </Card>
+
+            {/* Schedule Appointment */}
+            <Card className="text-center hover:shadow-lg transition-all duration-300 border-igh-navy/20">
+              <CardContent className="p-8">
+                <div className="mb-4">
+                  <div className="w-16 h-16 bg-igh-navy rounded-full flex items-center justify-center mx-auto mb-4">
+                    <Calendar className="text-white w-8 h-8" />
+                  </div>
+                  <h3 className="font-subheading text-xl font-bold text-igh-deep-blue mb-2">Schedule Appointment</h3>
+                  <p className="font-body text-igh-navy mb-6">Book a consultation with our tax professionals at your convenience</p>
+                </div>
+                <Button 
+                  onClick={() => window.open('https://calendly.com/ighservices/connection', '_blank')}
+                  className="bg-igh-navy hover:bg-igh-navy/90 text-white font-medium w-full"
+                >
+                  <Calendar className="w-4 h-4 mr-2" />
+                  Book Now
+                </Button>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
