@@ -84,70 +84,70 @@ const taxDates = [
     title: "Q4 Estimated Tax & Q4 Payroll Tax",
     business: true,
     individual: true,
-    description: "Q4 Estimated Tax (Business & Individual), Q4 Payroll Tax (Business)"
+    description: "Q4 estimated tax payments and Q4 payroll tax deposits due"
   },
   {
     date: "2025-01-31",
     title: "Issue W2s & 1099s",
     business: true,
     individual: false,
-    description: "Issue W2s & 1099s (Business)"
+    description: "Employers must provide W-2s and 1099s to employees and contractors"
   },
   {
     date: "2025-03-15",
     title: "S-Corporation & Partnership Tax Returns",
     business: true,
     individual: false,
-    description: "S-Corporation Tax Return (Business), Partnership Tax Return (Business)"
+    description: "S-Corporation and Partnership tax return filing deadline"
   },
   {
     date: "2025-04-15",
-    title: "Individual, C-Corporation & Trust Tax Returns",
+    title: "Multiple Tax Deadlines",
     business: true,
     individual: true,
-    description: "Individual Tax Return (Individual), C Corporation Tax Return (Business), Trust Tax Return (Business), Q1 Estimated Tax (Business & Individual), Q1 Payroll Tax (Business), Tax Balance Due (Individual), IRA / Roth IRA Contribution (Individual)"
+    description: "Individual Tax Return, C Corporation Tax Return, Trust Tax Return, Q1 Estimated Tax, Q1 Payroll Tax, Tax Balance Due, IRA/Roth IRA Contribution"
   },
   {
     date: "2025-05-15",
     title: "Non-profit Tax Return",
     business: true,
     individual: false,
-    description: "Non-profit Tax Return (Business)"
+    description: "Non-profit organization tax return filing deadline"
   },
   {
     date: "2025-07-15",
     title: "Q2 Estimated Tax & Q2 Payroll Tax",
     business: true,
-    individual: true,
-    description: "Q2 Estimated Tax (Business & Individual), Q2 Payroll Tax (Business)"
+    individual: false,
+    description: "Q2 estimated tax payments and Q2 payroll tax deposits due"
   },
   {
     date: "2025-09-15",
     title: "S-Corporation & Partnership Extension Deadline",
     business: true,
     individual: false,
-    description: "S-Corporation with Extension Deadline (Business), Partnership with Extension Deadline (Business)"
+    description: "S-Corporation and Partnership tax returns with extension filing deadline"
   },
   {
     date: "2025-10-15",
-    title: "Individual & C-Corporation Extension Deadline",
+    title: "Extension Deadlines & Q3 Payments",
     business: true,
     individual: true,
-    description: "Individual Tax with Extension Deadline (Individual), C Corporation with Extension Deadline (Business), Q3 Estimated Tax (Business & Individual), Q3 Payroll Tax (Business)"
+    description: "Individual Tax with Extension Deadline, C Corporation with Extension Deadline, Q3 Estimated Tax, Q3 Payroll Tax"
   },
   {
     date: "2025-11-15",
     title: "Non-profit Extension Deadline",
     business: true,
     individual: false,
-    description: "Non-profit with Extension Deadline (Business)"
+    description: "Non-profit organization tax returns with extension filing deadline"
   },
   {
     date: "2025-12-31",
     title: "Employee 401K Contribution",
-    business: false,
-    individual: true,
-    description: "Employee 401K Contribution (Individual)"
+    business: true,
+    individual: false,
+    description: "Final deadline for employee 401K contributions for the tax year"
   }
 ];
 
