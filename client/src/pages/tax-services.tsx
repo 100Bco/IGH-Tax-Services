@@ -29,11 +29,11 @@ export default function TaxServices() {
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Tabs defaultValue="preparation" className="w-full">
-            <TabsList className="grid w-full grid-cols-4 mb-12">
-              <TabsTrigger value="preparation" className="text-sm md:text-base">Tax Preparation</TabsTrigger>
-              <TabsTrigger value="planning" className="text-sm md:text-base">Tax Planning</TabsTrigger>
-              <TabsTrigger value="representation" className="text-sm md:text-base">Tax Representation</TabsTrigger>
-              <TabsTrigger value="monitoring" className="text-sm md:text-base">Tax Monitoring</TabsTrigger>
+            <TabsList className="grid w-full grid-cols-2 md:grid-cols-4 mb-12 gap-1">
+              <TabsTrigger value="preparation" className="text-xs md:text-base px-2 py-3">Tax Preparation</TabsTrigger>
+              <TabsTrigger value="planning" className="text-xs md:text-base px-2 py-3">Tax Planning</TabsTrigger>
+              <TabsTrigger value="representation" className="text-xs md:text-base px-2 py-3">Tax Representation</TabsTrigger>
+              <TabsTrigger value="monitoring" className="text-xs md:text-base px-2 py-3">Tax Monitoring</TabsTrigger>
             </TabsList>
 
             {/* Tax Preparation Tab */}
