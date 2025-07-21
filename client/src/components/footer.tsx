@@ -144,7 +144,7 @@ export function Footer() {
             </a>
           </div>
           <div className="text-gray-400 text-sm text-center">
-            By <a 
+            Powered by <a 
               href="https://100bold.co/" 
               target="_blank" 
               rel="noopener noreferrer"
