@@ -255,9 +255,7 @@ export default function Home() {
                 <p className="font-body text-igh-navy mb-6">
                   Accurate federal & state filings (personal & business) with maximized deductions.
                 </p>
-                <Button className="w-full bg-igh-navy hover:bg-igh-navy/90 text-white font-medium">
-                  Get Started →
-                </Button>
+                
               </CardContent>
             </Card>
 
@@ -271,9 +269,7 @@ export default function Home() {
                 <p className="text-gray-700 mb-6">
                   Year-round strategies for optimizing withholding, credits, investments.
                 </p>
-                <Button className="w-full bg-igh-blue hover:bg-igh-blue/90 text-white font-medium">
-                  Book Planning Session →
-                </Button>
+                
               </CardContent>
             </Card>
 
@@ -287,9 +283,7 @@ export default function Home() {
                 <p className="text-gray-700 mb-6">
                   IRS back taxes, payment plans, penalty abatement, offers-in-compromise.
                 </p>
-                <Button className="w-full bg-igh-red hover:bg-igh-red/90 text-white font-medium">
-                  Resolve My Tax Issue →
-                </Button>
+                
               </CardContent>
             </Card>
           </div>
