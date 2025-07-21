@@ -1,10 +1,11 @@
-import { Link } from "wouter";
+import { Link, useLocation } from "wouter";
 import { BarChart3, CheckCircle, Facebook, Linkedin, Twitter } from "lucide-react";
 import logoImg from "@assets/image_1749424280645.png";
 
 import Logo_1 from "@assets/Logo 1.png";
 
 export function Footer() {
+  const [, setLocation] = useLocation();
   return (
     <footer className="text-white py-12 bg-[#4c4949]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -63,60 +64,36 @@ export function Footer() {
             <h4 className="font-subheading text-lg font-semibold mb-4 text-white tracking-wide">RESOURCES</h4>
             <ul className="space-y-2 text-white">
               <li>
-                <button 
-                  onClick={() => {
-                    window.location.href = '/resources';
-                    setTimeout(() => {
-                      const tabButton = document.querySelector('[value="federal"]') as HTMLButtonElement;
-                      if (tabButton) tabButton.click();
-                    }, 100);
-                  }}
-                  className="font-body hover:text-igh-gold transition-colors text-left"
+                <Link 
+                  href="/resources?tab=federal"
+                  className="font-body hover:text-igh-gold transition-colors block"
                 >
                   Federal Tax
-                </button>
+                </Link>
               </li>
               <li>
-                <button 
-                  onClick={() => {
-                    window.location.href = '/resources';
-                    setTimeout(() => {
-                      const tabButton = document.querySelector('[value="state"]') as HTMLButtonElement;
-                      if (tabButton) tabButton.click();
-                    }, 100);
-                  }}
-                  className="font-body hover:text-igh-gold transition-colors text-left"
+                <Link 
+                  href="/resources?tab=state"
+                  className="font-body hover:text-igh-gold transition-colors block"
                 >
                   State Tax
-                </button>
+                </Link>
               </li>
               <li>
-                <button 
-                  onClick={() => {
-                    window.location.href = '/resources';
-                    setTimeout(() => {
-                      const tabButton = document.querySelector('[value="calendar"]') as HTMLButtonElement;
-                      if (tabButton) tabButton.click();
-                    }, 100);
-                  }}
-                  className="font-body hover:text-igh-gold transition-colors text-left"
+                <Link 
+                  href="/resources?tab=calendar"
+                  className="font-body hover:text-igh-gold transition-colors block"
                 >
                   Tax Calendar
-                </button>
+                </Link>
               </li>
               <li>
-                <button 
-                  onClick={() => {
-                    window.location.href = '/resources';
-                    setTimeout(() => {
-                      const tabButton = document.querySelector('[value="templates"]') as HTMLButtonElement;
-                      if (tabButton) tabButton.click();
-                    }, 100);
-                  }}
-                  className="font-body hover:text-igh-gold transition-colors text-left"
+                <Link 
+                  href="/resources?tab=templates"
+                  className="font-body hover:text-igh-gold transition-colors block"
                 >
                   Letters & Templates
-                </button>
+                </Link>
               </li>
             </ul>
           </div>

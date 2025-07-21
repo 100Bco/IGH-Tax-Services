@@ -5,6 +5,7 @@ import { NewsletterSignup } from "@/components/newsletter-signup";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { useEffect, useState } from "react";
 import { 
   Search, 
   Calendar, 
@@ -153,6 +154,17 @@ const taxDates = [
 ];
 
 export default function Resources() {
+  const [activeTab, setActiveTab] = useState("federal");
+
+  useEffect(() => {
+    // Check for tab parameter in URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const tabParam = urlParams.get('tab');
+    if (tabParam && ['federal', 'state', 'calendar', 'templates'].includes(tabParam)) {
+      setActiveTab(tabParam);
+    }
+  }, []);
+
   const formatDate = (dateString: string) => {
     // Parse the date string as UTC to avoid timezone issues
     const [year, month, day] = dateString.split('-').map(Number);
@@ -195,7 +207,7 @@ export default function Resources() {
       {/* Main Resources Tabs */}
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <Tabs defaultValue="federal" className="w-full">
+          <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
             <TabsList className="grid w-full grid-cols-4 mb-12">
               <TabsTrigger value="federal" className="text-sm md:text-base">Federal Tax</TabsTrigger>
               <TabsTrigger value="state" className="text-sm md:text-base">State Tax</TabsTrigger>
