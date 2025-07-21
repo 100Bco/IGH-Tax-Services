@@ -270,6 +270,54 @@ export default function Resources() {
 
             {/* State Payment Portals Tab */}
             <TabsContent value="portals">
+              {/* Federal Section */}
+              <div className="mb-12">
+                <h2 className="font-heading text-3xl font-bold text-igh-deep-blue mb-4 tracking-wide">FEDERAL TAX SERVICES</h2>
+                <p className="font-body text-lg text-igh-navy mb-8">Official IRS services for federal tax payments and refund tracking.</p>
+                
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl">
+                  {/* Tax Payment Button */}
+                  <Card className="text-center hover:shadow-lg transition-all duration-300 border-igh-navy/20">
+                    <CardContent className="p-6">
+                      <div className="mb-4">
+                        <div className="w-16 h-16 bg-igh-navy rounded-full flex items-center justify-center mx-auto mb-4">
+                          <DollarSign className="text-white w-8 h-8" />
+                        </div>
+                        <h3 className="font-subheading text-xl font-bold text-igh-deep-blue mb-2">Tax Payment</h3>
+                        <p className="font-body text-igh-navy mb-6">Make secure federal tax payments directly to the IRS</p>
+                      </div>
+                      <Button 
+                        onClick={() => window.open('https://www.irs.gov/payments', '_blank')}
+                        className="bg-igh-navy hover:bg-igh-navy/90 text-white font-medium w-full"
+                      >
+                        <ExternalLink className="w-4 h-4 mr-2" />
+                        Pay Federal Taxes
+                      </Button>
+                    </CardContent>
+                  </Card>
+
+                  {/* Refund Status Button */}
+                  <Card className="text-center hover:shadow-lg transition-all duration-300 border-igh-gold/20">
+                    <CardContent className="p-6">
+                      <div className="mb-4">
+                        <div className="w-16 h-16 bg-igh-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                          <Search className="text-igh-navy w-8 h-8" />
+                        </div>
+                        <h3 className="font-subheading text-xl font-bold text-igh-deep-blue mb-2">Refund Status</h3>
+                        <p className="font-body text-igh-navy mb-6">Track your federal tax refund status with the IRS</p>
+                      </div>
+                      <Button 
+                        onClick={() => window.open('https://www.irs.gov/wheres-my-refund', '_blank')}
+                        className="bg-igh-gold hover:bg-igh-gold/90 text-igh-navy font-medium w-full"
+                      >
+                        <Search className="w-4 h-4 mr-2" />
+                        Check Refund
+                      </Button>
+                    </CardContent>
+                  </Card>
+                </div>
+              </div>
+
               <div className="mb-8">
                 <h2 className="font-heading text-3xl font-bold text-igh-deep-blue mb-4 tracking-wide">STATE TAX PAYMENT PORTALS</h2>
                 <p className="font-body text-lg text-igh-navy mb-8">Direct links to all state tax payment systems for quick and secure tax payments.</p>
