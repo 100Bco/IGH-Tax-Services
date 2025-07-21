@@ -157,52 +157,52 @@ export default function TaxServices() {
             {/* Tax Representation Tab */}
             <TabsContent value="representation">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
-                <Card className="shadow-lg border-l-4 border-igh-blue">
+                <Card className="shadow-lg border-l-4 border-igh-navy">
                   <CardContent className="p-8">
                     <div className="flex items-center mb-4">
-                      <Shield className="text-igh-blue w-8 h-8 mr-3" />
-                      <h3 className="text-2xl font-semibold text-gray-900">IRS & State Audit Defense</h3>
+                      <Shield className="text-igh-navy w-8 h-8 mr-3" />
+                      <h3 className="font-subheading text-2xl font-semibold text-igh-deep-blue tracking-wide">IRS & STATE AUDIT DEFENSE</h3>
                     </div>
-                    <p className="text-gray-700 mb-4">
+                    <p className="font-body text-igh-navy mb-4">
                       Complete representation during audits and tax disputes.
                     </p>
-                    <ul className="text-gray-600 space-y-2">
+                    <ul className="font-body text-igh-navy space-y-2">
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Full audit representation
                       </li>
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Document preparation and organization
                       </li>
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Professional advocacy at all meetings
                       </li>
                     </ul>
                   </CardContent>
                 </Card>
 
-                <Card className="shadow-lg border-l-4 border-igh-red">
+                <Card className="shadow-lg border-l-4 border-igh-gold">
                   <CardContent className="p-8">
                     <div className="flex items-center mb-4">
-                      <Scale className="text-igh-red w-8 h-8 mr-3" />
-                      <h3 className="text-2xl font-semibold text-gray-900">Tax Resolution Services</h3>
+                      <Scale className="text-igh-gold w-8 h-8 mr-3" />
+                      <h3 className="font-subheading text-2xl font-semibold text-igh-deep-blue tracking-wide">TAX RESOLUTION SERVICES</h3>
                     </div>
-                    <p className="text-gray-700 mb-4">
+                    <p className="font-body text-igh-navy mb-4">
                       Resolve tax problems, penalties, and payment issues.
                     </p>
-                    <ul className="text-gray-600 space-y-2">
+                    <ul className="font-body text-igh-navy space-y-2">
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Installment agreement negotiations
                       </li>
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Offer in compromise submissions
                       </li>
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Penalty abatement requests
                       </li>
                     </ul>
@@ -214,52 +214,52 @@ export default function TaxServices() {
             {/* Tax Monitoring Tab */}
             <TabsContent value="monitoring">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
-                <Card className="shadow-lg border-l-4 border-igh-blue">
+                <Card className="shadow-lg border-l-4 border-igh-navy">
                   <CardContent className="p-8">
                     <div className="flex items-center mb-4">
-                      <Clock className="text-igh-blue w-8 h-8 mr-3" />
-                      <h3 className="text-2xl font-semibold text-gray-900">Year-Round Tax Monitoring</h3>
+                      <Clock className="text-igh-navy w-8 h-8 mr-3" />
+                      <h3 className="font-subheading text-2xl font-semibold text-igh-deep-blue tracking-wide">YEAR-ROUND TAX MONITORING</h3>
                     </div>
-                    <p className="text-gray-700 mb-4">
+                    <p className="font-body text-igh-navy mb-4">
                       Continuous oversight of your tax situation to prevent issues.
                     </p>
-                    <ul className="text-gray-600 space-y-2">
+                    <ul className="font-body text-igh-navy space-y-2">
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Quarterly tax position reviews
                       </li>
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Estimated payment calculations
                       </li>
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-blue w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Tax law change notifications
                       </li>
                     </ul>
                   </CardContent>
                 </Card>
 
-                <Card className="shadow-lg border-l-4 border-igh-red">
+                <Card className="shadow-lg border-l-4 border-igh-gold">
                   <CardContent className="p-8">
                     <div className="flex items-center mb-4">
-                      <AlertTriangle className="text-igh-red w-8 h-8 mr-3" />
-                      <h3 className="text-2xl font-semibold text-gray-900">Compliance Monitoring</h3>
+                      <AlertTriangle className="text-igh-gold w-8 h-8 mr-3" />
+                      <h3 className="font-subheading text-2xl font-semibold text-igh-deep-blue tracking-wide">COMPLIANCE MONITORING</h3>
                     </div>
-                    <p className="text-gray-700 mb-4">
+                    <p className="font-body text-igh-navy mb-4">
                       Stay compliant with all tax obligations and deadlines.
                     </p>
-                    <ul className="text-gray-600 space-y-2">
+                    <ul className="font-body text-igh-navy space-y-2">
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Filing deadline reminders
                       </li>
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Payroll tax monitoring
                       </li>
                       <li className="flex items-center">
-                        <CheckCircle className="text-igh-red w-4 h-4 mr-2" />
+                        <CheckCircle className="text-igh-navy w-4 h-4 mr-2" />
                         Sales tax compliance tracking
                       </li>
                     </ul>
