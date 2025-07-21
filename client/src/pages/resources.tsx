@@ -68,7 +68,7 @@ const statePortals = [
   { state: "Tennessee", url: "https://tntap.tn.gov/eservices/_/" },
   { state: "Texas", url: "https://comptroller.texas.gov/taxes/file-pay/" },
   { state: "Utah", url: "https://tap.tax.utah.gov/TaxExpress/_/" },
-  { state: "Vermont", url: "https://myvtax.vermont.gov/_/?_gl=1*hc3tzp*_ga*NjQwMTgzMjQzLjE3NTE1MjE5NDI.*_ga_V9WQH77KLW*czE3NTE1MjE5NDIkbzEkZzEkdDE3NTE1MjE5NTIkajUwJGwwJGgw" },
+  { state: "Vermont", url: "https://myvtax.vermont.gov/_/" },
   { state: "Virginia", url: "https://www.tax.virginia.gov/payments" },
   { state: "Washington", url: "https://dor.wa.gov/file-pay-taxes/file-or-amend-my-return/payment-methods" },
   { state: "Washington DC", url: "https://mytax.dc.gov/_/" },
