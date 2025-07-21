@@ -80,42 +80,42 @@ const statePortals = [
 // Important tax dates from official tax calendar
 const taxDates = [
   {
-    date: "2025-01-15",
+    date: "2025-01-14",
     title: "Q4 Estimated Tax & Q4 Payroll Tax",
     business: true,
     individual: true,
     description: "Q4 estimated tax payments and Q4 payroll tax deposits due"
   },
   {
-    date: "2025-01-31",
+    date: "2025-01-30",
     title: "Issue W2s & 1099s",
     business: true,
     individual: false,
     description: "Employers must provide W-2s and 1099s to employees and contractors"
   },
   {
-    date: "2025-03-15",
+    date: "2025-03-14",
     title: "S-Corporation & Partnership Tax Returns",
     business: true,
     individual: false,
     description: "S-Corporation and Partnership tax return filing deadline"
   },
   {
-    date: "2025-04-15",
+    date: "2025-04-14",
     title: "Individual, C-Corporation & Trust Tax Returns",
     business: true,
     individual: true,
     description: "Individual, C-Corporation, and Trust tax returns due. Q1 estimated tax and Q1 payroll tax. IRA/Roth IRA contributions deadline"
   },
   {
-    date: "2025-05-15",
+    date: "2025-05-14",
     title: "Non-profit Tax Return",
     business: true,
     individual: false,
     description: "Non-profit organization tax return filing deadline (990 series)"
   },
   {
-    date: "2025-07-15",
+    date: "2025-07-14",
     title: "Q2 Estimated Tax & Q2 Payroll Tax",
     business: true,
     individual: true,
