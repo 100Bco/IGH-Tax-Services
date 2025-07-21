@@ -321,67 +321,7 @@ export default function Home() {
           </SectionReveal>
         </div>
       </section>
-      {/* Resources Preview */}
-      <section className="bg-igh-blue py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Resources Hub</h2>
-            <p className="text-xl text-blue-100 max-w-3xl mx-auto">
-              Tools, calculators, and educational resources to help you stay informed
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-            {/* Resource cards */}
-            <Card className="text-center hover:shadow-lg transition-shadow">
-              <CardContent className="p-6">
-                <FileText className="text-igh-blue w-8 h-8 mx-auto mb-4" />
-                <h3 className="text-lg font-semibold text-gray-900 mb-2">Refund Tracker</h3>
-                <p className="text-gray-700 text-sm mb-4">Check your refund status</p>
-                <Button variant="link" className="text-igh-blue font-medium p-0">
-                  Track Now →
-                </Button>
-              </CardContent>
-            </Card>
-
-            <Card className="text-center hover:shadow-lg transition-shadow">
-              <CardContent className="p-6">
-                <Calendar className="text-igh-red w-8 h-8 mx-auto mb-4" />
-                <h3 className="text-lg font-semibold text-gray-900 mb-2">Payment Guidelines</h3>
-                <p className="text-gray-700 text-sm mb-4">Due dates & calculators</p>
-                <Button variant="link" className="text-igh-red font-medium p-0">
-                  View Guidelines →
-                </Button>
-              </CardContent>
-            </Card>
-
-            <Card className="text-center hover:shadow-lg transition-shadow">
-              <CardContent className="p-6">
-                <Briefcase className="text-igh-blue w-8 h-8 mx-auto mb-4" />
-                <h3 className="text-lg font-semibold text-gray-900 mb-2">Business Tools</h3>
-                <p className="text-gray-700 text-sm mb-4">Templates & calendars</p>
-                <Button variant="link" className="text-igh-blue font-medium p-0">
-                  Download Tools →
-                </Button>
-              </CardContent>
-            </Card>
-
-            <Card className="text-center hover:shadow-lg transition-shadow">
-              <CardContent className="p-6">
-                <TrendingUp className="text-igh-red w-8 h-8 mx-auto mb-4" />
-                <h3 className="text-lg font-semibold text-gray-900 mb-2">Tax Education</h3>
-                <p className="text-gray-700 text-sm mb-4">Articles & guides</p>
-                <Button variant="link" className="text-igh-red font-medium p-0">
-                  Learn More →
-                </Button>
-              </CardContent>
-            </Card>
-          </div>
-
-          {/* Newsletter Signup */}
-          <NewsletterSignup />
-        </div>
-      </section>
+      
       {/* FAQ Section */}
       <FAQSection />
       <ContactForm />
