@@ -112,18 +112,19 @@ export function Footer() {
               <Linkedin className="w-6 h-6" />
             </a>
           </div>
-          <div className="flex items-center space-x-4 text-gray-400 text-sm">
-            <span>© 2025 IGH Tax Services</span>
-            <span>•</span>
-            <a 
+          <div className="text-gray-400 text-sm text-center">
+            By <a 
               href="https://100bold.co/" 
               target="_blank" 
               rel="noopener noreferrer"
               className="hover:text-igh-gold transition-colors"
             >
-              By 100Bold
+              100Bold
             </a>
           </div>
+          <p className="text-gray-400 text-sm mt-4 md:mt-0">
+            © 2025 IGH Tax Services. All rights reserved.
+          </p>
         </div>
       </div>
     </footer>
