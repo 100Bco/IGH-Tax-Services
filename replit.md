@@ -10,6 +10,13 @@ Preferred communication style: Simple, everyday language.
 
 ## Recent Changes
 
+### Mobile Layout Optimization & Navigation Fixes (July 21, 2025)
+- Fixed mobile tab layouts for both Tax and Resources pages (2-column grid on mobile)
+- Optimized floating elements to prevent text overlap on mobile devices
+- Improved footer navigation with React-based routing for smooth tab switching
+- Updated Tax Representation and Tax Monitoring tabs with consistent IGH brand styling
+- Enhanced mobile responsiveness across all navigation components
+
 ### Client Portal Integration & Contact Form Standardization (July 21, 2025)
 - Replaced "Request Free Consultation" forms with 3 client portal buttons across all pages
 - Implemented Client Portal Login button linking to ighservices.taxdome.com
