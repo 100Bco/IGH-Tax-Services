@@ -27,11 +27,12 @@ import {
   CheckCircle2
 } from "lucide-react";
 
+import IGH___Website_Hero_Image_01 from "@assets/IGH - Website Hero Image 01.png";
+
 export default function Home() {
   return (
     <div className="min-h-screen bg-white smooth-scroll">
       <Navigation />
-      
       {/* Hero Section with Asymmetric Layout */}
       <section className="relative bg-igh-navy text-white py-20 lg:py-32 overflow-hidden">
         <FloatingElements />
@@ -104,7 +105,7 @@ export default function Home() {
               <div className="relative animate-scale-in" style={{ animationDelay: '400ms' }}>
                 <div className="absolute -inset-4 bg-gradient-to-r from-igh-gold to-igh-navy rounded-2xl blur-xl opacity-30"></div>
                 <img 
-                  src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                  src={IGH___Website_Hero_Image_01} 
                   alt="Professional tax office environment" 
                   className="relative rounded-2xl shadow-2xl tilt-card"
                 />
@@ -116,7 +117,6 @@ export default function Home() {
         {/* Background Pattern */}
         <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-white/10 to-transparent"></div>
       </section>
-
       {/* Trust Indicators with Enhanced Design */}
       <SectionReveal>
         <section className="bg-igh-warm-white py-16">
@@ -153,7 +153,6 @@ export default function Home() {
           </div>
         </section>
       </SectionReveal>
-
       {/* Services Overview with 3D Cards */}
       <SectionReveal>
         <section id="services" className="py-20 bg-white">
@@ -233,7 +232,6 @@ export default function Home() {
           </div>
         </section>
       </SectionReveal>
-
       {/* Tax Services Preview */}
       <section className="bg-igh-warm-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -329,7 +327,6 @@ export default function Home() {
           </SectionReveal>
         </div>
       </section>
-
       {/* Resources Preview */}
       <section className="bg-igh-blue py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -391,10 +388,8 @@ export default function Home() {
           <NewsletterSignup />
         </div>
       </section>
-
       {/* FAQ Section */}
       <FAQSection />
-
       <ContactForm />
       <Footer />
     </div>
