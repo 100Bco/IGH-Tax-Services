@@ -1,0 +1,51 @@
+Alabama	https://myalabamataxes.alabama.gov/tap/_/#1
+Alaska	https://online-tax.alaska.gov/atp/webdoc/_/
+Arizona	https://azdor.gov/make-payment-online
+Arkansas	https://atap.arkansas.gov/_/#2
+California	https://www.ftb.ca.gov/pay/index.html
+Colorado	https://tax.colorado.gov/pay
+Connecticut	https://portal.ct.gov/drs
+Delaware	https://revenue.delaware.gov/payment/
+Florida	https://floridarevenue.com/taxes/eservices/Pages/filepay.aspx
+Georgia	https://gtc.dor.ga.gov/_/
+Hawaii	https://hitax.hawaii.gov/_/#0
+Idaho	https://tax.idaho.gov/online-services/e-pay/
+Illinois	https://tax.illinois.gov/programs/electronicservices.html
+Indiana	https://www.in.gov/dor/i-am-a/individual/payments-and-billing/
+Iowa	https://revenue.iowa.gov/taxes/make-payment
+Kansas	https://www.ksrevenue.gov/taxpayment.html
+Kentucky	https://epayment.ky.gov/epay
+Louisiana	https://revenue.louisiana.gov/file-pay-online/
+Maine	https://www.maine.gov/revenue/
+Maryland	https://interactive.marylandtaxes.gov/Individuals/Payment/
+Massachusetts	https://mtc.dor.state.ma.us/mtc/_/
+Michigan	https://www.michigan.gov/taxes
+Minnesota	https://www.revenue.state.mn.us/make-payment
+Mississippi	https://www.dor.ms.gov/e-services/make-online-tax-payments
+Missouri	https://dor.mo.gov/taxation/individual/pay-online.html
+Montana	https://tap.dor.mt.gov/_/
+Nebraska	https://revenue.nebraska.gov/businesses/make-payment-only
+Nevada	https://tax.nv.gov/file-pay-taxes/returns-payments-credits-and-refunds/
+New Hampshire	https://gtc.revenue.nh.gov/TAP/_/
+New Jersey	https://www.nj.gov/treasury/taxation/payments-notices.shtml
+New Mexico	https://tap.state.nm.us/TAP/_/
+New York	https://www.tax.ny.gov/pay/
+North Carolina	https://www.ncdor.gov/file-pay/collections/payment-options
+North Dakota	https://apps.nd.gov/tax/tap/_/
+Ohio	https://tax.ohio.gov/individual/pay-now-landing
+Oklahoma	https://oktap.tax.ok.gov/oktap/web/_/
+Oregon	https://www.oregon.gov/dor/pages/payments.aspx
+Pennsylvania	https://www.pa.gov/agencies/revenue/make-a-payment.html
+Rhode Island	https://tax.ri.gov/online-services/make-payment-online
+South Carolina	https://dor.sc.gov/mydorway
+South Dakota	https://dor.sd.gov/businesses/taxes/sales-use-tax/filing-and-paying-taxes-online-help/
+Tennessee	https://tntap.tn.gov/eservices/_/
+Texas	https://comptroller.texas.gov/taxes/file-pay/
+Utah	https://tap.tax.utah.gov/TaxExpress/_/
+Vermont	https://myvtax.vermont.gov/_/?_gl=1*hc3tzp*_ga*NjQwMTgzMjQzLjE3NTE1MjE5NDI.*_ga_V9WQH77KLW*czE3NTE1MjE5NDIkbzEkZzEkdDE3NTE1MjE5NTIkajUwJGwwJGgw
+Virginia	https://www.tax.virginia.gov/payments
+Washington	https://dor.wa.gov/file-pay-taxes/file-or-amend-my-return/payment-methods
+Washington DC	https://mytax.dc.gov/_/
+West Virginia	https://mytaxes.wvtax.gov/_/
+Wisconsin	https://www.revenue.wi.gov/Pages/OnlineServices/Pay.aspx
+Wyoming	https://revenue.wyo.gov/
