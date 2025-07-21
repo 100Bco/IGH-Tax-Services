@@ -10,6 +10,15 @@ Preferred communication style: Simple, everyday language.
 
 ## Recent Changes
 
+### Client Portal Integration & Contact Form Standardization (July 21, 2025)
+- Replaced "Request Free Consultation" forms with 3 client portal buttons across all pages
+- Implemented Client Portal Login button linking to ighservices.taxdome.com
+- Added Secured File Upload button linking to encyro.com/ighservices
+- Created Schedule Appointment button linking to calendly.com/ighservices/connection
+- Reorganized Contact Information & Business Hours into horizontal layout underneath buttons
+- Applied IGH brand styling (navy/gold) to all client portal buttons
+- Standardized "Get Started Today" sections across entire website
+
 ### Website Reorganization & Brand Implementation (July 20, 2025)
 - Updated navigation structure based on Excel organization document
 - Consolidated "Tax Representation" into main "Tax" section with subcategories

@@ -99,7 +99,7 @@ export function ContactForm() {
                 </p>
                 <Button 
                   className="w-full bg-igh-navy hover:bg-igh-navy/90 text-white font-medium"
-                  onClick={() => window.open('#', '_blank')}
+                  onClick={() => window.open('https://www.ighservices.taxdome.com', '_blank')}
                 >
                   <User className="w-4 h-4 mr-2" />
                   Access Portal
@@ -121,7 +121,7 @@ export function ContactForm() {
                 </p>
                 <Button 
                   className="w-full bg-igh-gold hover:bg-igh-gold/90 text-igh-navy font-medium"
-                  onClick={() => window.open('#', '_blank')}
+                  onClick={() => window.open('https://www.encyro.com/ighservices', '_blank')}
                 >
                   <Upload className="w-4 h-4 mr-2" />
                   Upload Files
@@ -143,7 +143,7 @@ export function ContactForm() {
                 </p>
                 <Button 
                   className="w-full bg-igh-navy hover:bg-igh-navy/90 text-white font-medium"
-                  onClick={() => window.open('#', '_blank')}
+                  onClick={() => window.open('https://calendly.com/ighservices/connection', '_blank')}
                 >
                   <Calendar className="w-4 h-4 mr-2" />
                   Book Now
