@@ -208,11 +208,11 @@ export default function Resources() {
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
-            <TabsList className="grid w-full grid-cols-4 mb-12">
-              <TabsTrigger value="federal" className="text-sm md:text-base">Federal Tax</TabsTrigger>
-              <TabsTrigger value="state" className="text-sm md:text-base">State Tax</TabsTrigger>
-              <TabsTrigger value="calendar" className="text-sm md:text-base">Tax Calendar</TabsTrigger>
-              <TabsTrigger value="templates" className="text-sm md:text-base">Letters & Templates</TabsTrigger>
+            <TabsList className="grid w-full grid-cols-2 md:grid-cols-4 mb-12 gap-1">
+              <TabsTrigger value="federal" className="text-xs md:text-base px-2 py-3">Federal Tax</TabsTrigger>
+              <TabsTrigger value="state" className="text-xs md:text-base px-2 py-3">State Tax</TabsTrigger>
+              <TabsTrigger value="calendar" className="text-xs md:text-base px-2 py-3">Tax Calendar</TabsTrigger>
+              <TabsTrigger value="templates" className="text-xs md:text-base px-2 py-3">Letters & Templates</TabsTrigger>
             </TabsList>
 
             {/* Federal Tax Tab */}
