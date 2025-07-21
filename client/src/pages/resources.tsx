@@ -260,16 +260,16 @@ export default function Resources() {
       {/* Main Resources Tabs */}
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <Tabs defaultValue="portals" className="w-full">
+          <Tabs defaultValue="federal" className="w-full">
             <TabsList className="grid w-full grid-cols-4 mb-12">
-              <TabsTrigger value="portals" className="text-sm md:text-base">Payment Portals</TabsTrigger>
+              <TabsTrigger value="federal" className="text-sm md:text-base">Federal Tax</TabsTrigger>
+              <TabsTrigger value="state" className="text-sm md:text-base">State Tax</TabsTrigger>
               <TabsTrigger value="calendar" className="text-sm md:text-base">Tax Calendar</TabsTrigger>
-              <TabsTrigger value="tools" className="text-sm md:text-base">Tools & Calculators</TabsTrigger>
-              <TabsTrigger value="education" className="text-sm md:text-base">Tax Education</TabsTrigger>
+              <TabsTrigger value="templates" className="text-sm md:text-base">Letters & Templates</TabsTrigger>
             </TabsList>
 
-            {/* State Payment Portals Tab */}
-            <TabsContent value="portals">
+            {/* Federal Tax Tab */}
+            <TabsContent value="federal">
               {/* Federal Section */}
               <div className="mb-12">
                 <h2 className="font-heading text-3xl font-bold text-igh-deep-blue mb-4 tracking-wide">FEDERAL TAX SERVICES</h2>
@@ -318,6 +318,10 @@ export default function Resources() {
                 </div>
               </div>
 
+            </TabsContent>
+
+            {/* State Tax Tab */}
+            <TabsContent value="state">
               <div className="mb-8">
                 <h2 className="font-heading text-3xl font-bold text-igh-deep-blue mb-4 tracking-wide">STATE TAX PAYMENT PORTALS</h2>
                 <p className="font-body text-lg text-igh-navy mb-8">Direct links to all state tax payment systems for quick and secure tax payments.</p>
@@ -412,173 +416,301 @@ export default function Resources() {
               </div>
             </TabsContent>
 
-            {/* Tools & Calculators Tab */}
-            <TabsContent value="tools">
+            {/* Letters & Templates Tab */}
+            <TabsContent value="templates">
               <div className="mb-8">
-                <h2 className="text-3xl font-bold text-gray-900 mb-4">Tax Tools & Calculators</h2>
-                <p className="text-lg text-gray-700 mb-8">Helpful tools to estimate taxes, plan payments, and stay organized.</p>
+                <h2 className="font-heading text-3xl font-bold text-igh-deep-blue mb-4 tracking-wide">LETTERS & TEMPLATES</h2>
+                <p className="font-body text-lg text-igh-navy mb-8">Professional templates and forms for your tax and business needs.</p>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <Card className="hover:shadow-lg transition-shadow">
-                  <CardContent className="p-6 text-center">
-                    <Search className="text-igh-blue w-12 h-12 mx-auto mb-4" />
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2">Refund Tracker</h3>
-                    <p className="text-gray-700 text-sm mb-4">Check your federal and state refund status</p>
-                    <Button 
-                      variant="outline" 
-                      className="w-full"
-                      onClick={() => window.open('https://www.irs.gov/refunds', '_blank')}
-                    >
-                      Track Federal Refund
-                    </Button>
-                  </CardContent>
-                </Card>
+                {/* Engagement Letters Section */}
+                <div className="col-span-full">
+                  <h3 className="font-subheading text-2xl font-bold text-igh-deep-blue mb-6 tracking-wide">Engagement Letters</h3>
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
+                    <Card className="hover:shadow-lg transition-shadow border-igh-navy/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center">
+                            <FileText className="text-igh-navy w-6 h-6 mr-3" />
+                            <span className="font-medium text-igh-deep-blue">Individual Tax Preparation Engagement Letter</span>
+                          </div>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="text-igh-navy border-igh-navy hover:bg-igh-navy hover:text-white font-medium ml-2"
+                          >
+                            <Download className="w-4 h-4 mr-1" />
+                            Get Template
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
 
-                <Card className="hover:shadow-lg transition-shadow">
-                  <CardContent className="p-6 text-center">
-                    <Calculator className="text-igh-red w-12 h-12 mx-auto mb-4" />
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2">Tax Calculator</h3>
-                    <p className="text-gray-700 text-sm mb-4">Estimate your federal tax liability</p>
-                    <Button 
-                      variant="outline" 
-                      className="w-full"
-                      onClick={() => window.open('https://www.irs.gov/help/ita', '_blank')}
-                    >
-                      Calculate Taxes
-                    </Button>
-                  </CardContent>
-                </Card>
+                    <Card className="hover:shadow-lg transition-shadow border-igh-navy/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center">
+                            <FileText className="text-igh-navy w-6 h-6 mr-3" />
+                            <span className="font-medium text-igh-deep-blue">Business Tax Preparation Engagement Letter</span>
+                          </div>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="text-igh-navy border-igh-navy hover:bg-igh-navy hover:text-white font-medium ml-2"
+                          >
+                            <Download className="w-4 h-4 mr-1" />
+                            Get Template
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
 
-                <Card className="hover:shadow-lg transition-shadow">
-                  <CardContent className="p-6 text-center">
-                    <DollarSign className="text-igh-blue w-12 h-12 mx-auto mb-4" />
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2">Payment Portal</h3>
-                    <p className="text-gray-700 text-sm mb-4">Make federal tax payments online</p>
-                    <Button 
-                      variant="outline" 
-                      className="w-full"
-                      onClick={() => window.open('https://www.irs.gov/payments', '_blank')}
-                    >
-                      Make Payment
-                    </Button>
-                  </CardContent>
-                </Card>
+                    <Card className="hover:shadow-lg transition-shadow border-igh-navy/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center">
+                            <FileText className="text-igh-navy w-6 h-6 mr-3" />
+                            <span className="font-medium text-igh-deep-blue">Bookkeeping & Payroll Engagement Letter</span>
+                          </div>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="text-igh-navy border-igh-navy hover:bg-igh-navy hover:text-white font-medium ml-2"
+                          >
+                            <Download className="w-4 h-4 mr-1" />
+                            Get Template
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
 
-                <Card className="hover:shadow-lg transition-shadow">
-                  <CardContent className="p-6 text-center">
-                    <FileText className="text-igh-red w-12 h-12 mx-auto mb-4" />
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2">Tax Forms</h3>
-                    <p className="text-gray-700 text-sm mb-4">Download current and prior year forms</p>
-                    <Button 
-                      variant="outline" 
-                      className="w-full"
-                      onClick={() => window.open('https://www.irs.gov/forms-instructions', '_blank')}
-                    >
-                      Get Forms
-                    </Button>
-                  </CardContent>
-                </Card>
+                    <Card className="hover:shadow-lg transition-shadow border-igh-navy/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center">
+                            <FileText className="text-igh-navy w-6 h-6 mr-3" />
+                            <span className="font-medium text-igh-deep-blue">Tax Planning Engagement Letter</span>
+                          </div>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="text-igh-navy border-igh-navy hover:bg-igh-navy hover:text-white font-medium ml-2"
+                          >
+                            <Download className="w-4 h-4 mr-1" />
+                            Get Template
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
 
-                <Card className="hover:shadow-lg transition-shadow">
-                  <CardContent className="p-6 text-center">
-                    <Building className="text-igh-blue w-12 h-12 mx-auto mb-4" />
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2">Business Tools</h3>
-                    <p className="text-gray-700 text-sm mb-4">EIN applications and business resources</p>
-                    <Button 
-                      variant="outline" 
-                      className="w-full"
-                      onClick={() => window.open('https://www.irs.gov/businesses', '_blank')}
-                    >
-                      Business Resources
-                    </Button>
-                  </CardContent>
-                </Card>
+                    <Card className="hover:shadow-lg transition-shadow border-igh-navy/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center">
+                            <FileText className="text-igh-navy w-6 h-6 mr-3" />
+                            <span className="font-medium text-igh-deep-blue">Tax Representation Engagement Letter</span>
+                          </div>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="text-igh-navy border-igh-navy hover:bg-igh-navy hover:text-white font-medium ml-2"
+                          >
+                            <Download className="w-4 h-4 mr-1" />
+                            Get Template
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
 
-                <Card className="hover:shadow-lg transition-shadow">
-                  <CardContent className="p-6 text-center">
-                    <Clock className="text-igh-red w-12 h-12 mx-auto mb-4" />
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2">Extension Request</h3>
-                    <p className="text-gray-700 text-sm mb-4">Request filing extensions online</p>
-                    <Button 
-                      variant="outline" 
-                      className="w-full"
-                      onClick={() => window.open('https://www.irs.gov/forms-instructions/about-form-4868', '_blank')}
-                    >
-                      Request Extension
-                    </Button>
-                  </CardContent>
-                </Card>
+                    <Card className="hover:shadow-lg transition-shadow border-igh-navy/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center">
+                            <FileText className="text-igh-navy w-6 h-6 mr-3" />
+                            <span className="font-medium text-igh-deep-blue">Tax Monitoring Engagement Letter</span>
+                          </div>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="text-igh-navy border-igh-navy hover:bg-igh-navy hover:text-white font-medium ml-2"
+                          >
+                            <Download className="w-4 h-4 mr-1" />
+                            Get Template
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
+
+                    <Card className="hover:shadow-lg transition-shadow border-igh-navy/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center">
+                            <FileText className="text-igh-navy w-6 h-6 mr-3" />
+                            <span className="font-medium text-igh-deep-blue">Contractor Engagement Letter</span>
+                          </div>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="text-igh-navy border-igh-navy hover:bg-igh-navy hover:text-white font-medium ml-2"
+                          >
+                            <Download className="w-4 h-4 mr-1" />
+                            Get Template
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
+                  </div>
+                </div>
+
+                {/* Forms Section */}
+                <div className="col-span-full">
+                  <h3 className="font-subheading text-2xl font-bold text-igh-deep-blue mb-6 tracking-wide">Forms</h3>
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+                    <Card className="hover:shadow-lg transition-shadow border-igh-gold/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center">
+                            <FileText className="text-igh-gold w-6 h-6 mr-3" />
+                            <span className="font-medium text-igh-deep-blue">Form 8332</span>
+                          </div>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="text-igh-gold border-igh-gold hover:bg-igh-gold hover:text-igh-navy font-medium ml-2"
+                          >
+                            <Download className="w-4 h-4 mr-1" />
+                            Download
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
+
+                    <Card className="hover:shadow-lg transition-shadow border-igh-gold/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center">
+                            <FileText className="text-igh-gold w-6 h-6 mr-3" />
+                            <span className="font-medium text-igh-deep-blue">Form 2553</span>
+                          </div>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="text-igh-gold border-igh-gold hover:bg-igh-gold hover:text-igh-navy font-medium ml-2"
+                          >
+                            <Download className="w-4 h-4 mr-1" />
+                            Download
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
+
+                    <Card className="hover:shadow-lg transition-shadow border-igh-gold/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center">
+                            <FileText className="text-igh-gold w-6 h-6 mr-3" />
+                            <span className="font-medium text-igh-deep-blue">Form 8821</span>
+                          </div>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="text-igh-gold border-igh-gold hover:bg-igh-gold hover:text-igh-navy font-medium ml-2"
+                          >
+                            <Download className="w-4 h-4 mr-1" />
+                            Download
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
+
+                    <Card className="hover:shadow-lg transition-shadow border-igh-gold/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center">
+                            <FileText className="text-igh-gold w-6 h-6 mr-3" />
+                            <span className="font-medium text-igh-deep-blue">Form 2848</span>
+                          </div>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="text-igh-gold border-igh-gold hover:bg-igh-gold hover:text-igh-navy font-medium ml-2"
+                          >
+                            <Download className="w-4 h-4 mr-1" />
+                            Download
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
+                  </div>
+                </div>
+
+                {/* Templates Section */}
+                <div className="col-span-full">
+                  <h3 className="font-subheading text-2xl font-bold text-igh-deep-blue mb-6 tracking-wide">Templates</h3>
+                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <Card className="hover:shadow-lg transition-shadow border-igh-navy/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center">
+                            <FileText className="text-igh-navy w-6 h-6 mr-3" />
+                            <span className="font-medium text-igh-deep-blue">Tax Organizer</span>
+                          </div>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="text-igh-navy border-igh-navy hover:bg-igh-navy hover:text-white font-medium ml-2"
+                          >
+                            <Download className="w-4 h-4 mr-1" />
+                            Download
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
+
+                    <Card className="hover:shadow-lg transition-shadow border-igh-navy/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center">
+                            <FileText className="text-igh-navy w-6 h-6 mr-3" />
+                            <span className="font-medium text-igh-deep-blue">SE Business Expense</span>
+                          </div>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="text-igh-navy border-igh-navy hover:bg-igh-navy hover:text-white font-medium ml-2"
+                          >
+                            <Download className="w-4 h-4 mr-1" />
+                            Download
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
+
+                    <Card className="hover:shadow-lg transition-shadow border-igh-navy/20">
+                      <CardContent className="p-6">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center">
+                            <FileText className="text-igh-navy w-6 h-6 mr-3" />
+                            <span className="font-medium text-igh-deep-blue">Rental Expense</span>
+                          </div>
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            className="text-igh-navy border-igh-navy hover:bg-igh-navy hover:text-white font-medium ml-2"
+                          >
+                            <Download className="w-4 h-4 mr-1" />
+                            Download
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </Card>
+                  </div>
+                </div>
               </div>
             </TabsContent>
 
-            {/* Tax Education Tab */}
-            <TabsContent value="education">
-              <div className="mb-8">
-                <h2 className="text-3xl font-bold text-gray-900 mb-4">Tax Education & Resources</h2>
-                <p className="text-lg text-gray-700 mb-8">Learn about tax strategies, changes, and best practices.</p>
-              </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <Card className="shadow-lg">
-                  <CardHeader>
-                    <CardTitle className="flex items-center">
-                      <GraduationCap className="text-igh-blue w-6 h-6 mr-2" />
-                      Tax Education Center
-                    </CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <ul className="space-y-3">
-                      <li className="flex items-center">
-                        <BookOpen className="text-igh-blue w-4 h-4 mr-2" />
-                        <span>Understanding Tax Deductions</span>
-                      </li>
-                      <li className="flex items-center">
-                        <BookOpen className="text-igh-blue w-4 h-4 mr-2" />
-                        <span>Retirement Planning & Taxes</span>
-                      </li>
-                      <li className="flex items-center">
-                        <BookOpen className="text-igh-blue w-4 h-4 mr-2" />
-                        <span>Small Business Tax Guide</span>
-                      </li>
-                      <li className="flex items-center">
-                        <BookOpen className="text-igh-blue w-4 h-4 mr-2" />
-                        <span>Investment Tax Strategies</span>
-                      </li>
-                    </ul>
-                  </CardContent>
-                </Card>
-
-                <Card className="shadow-lg">
-                  <CardHeader>
-                    <CardTitle className="flex items-center">
-                      <HelpCircle className="text-igh-red w-6 h-6 mr-2" />
-                      Frequently Asked Questions
-                    </CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <ul className="space-y-3">
-                      <li className="flex items-center">
-                        <HelpCircle className="text-igh-red w-4 h-4 mr-2" />
-                        <span>When should I file my taxes?</span>
-                      </li>
-                      <li className="flex items-center">
-                        <HelpCircle className="text-igh-red w-4 h-4 mr-2" />
-                        <span>What documents do I need?</span>
-                      </li>
-                      <li className="flex items-center">
-                        <HelpCircle className="text-igh-red w-4 h-4 mr-2" />
-                        <span>How to maximize my refund?</span>
-                      </li>
-                      <li className="flex items-center">
-                        <HelpCircle className="text-igh-red w-4 h-4 mr-2" />
-                        <span>What if I owe taxes?</span>
-                      </li>
-                    </ul>
-                  </CardContent>
-                </Card>
-              </div>
-            </TabsContent>
           </Tabs>
         </div>
       </section>
