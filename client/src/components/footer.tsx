@@ -63,29 +63,60 @@ export function Footer() {
             <h4 className="font-subheading text-lg font-semibold mb-4 text-white tracking-wide">RESOURCES</h4>
             <ul className="space-y-2 text-white">
               <li>
-                <a href="#" className="font-body hover:text-igh-gold transition-colors">
-                  Refund Tracker
-                </a>
+                <button 
+                  onClick={() => {
+                    window.location.href = '/resources';
+                    setTimeout(() => {
+                      const tabButton = document.querySelector('[value="federal"]') as HTMLButtonElement;
+                      if (tabButton) tabButton.click();
+                    }, 100);
+                  }}
+                  className="font-body hover:text-igh-gold transition-colors text-left"
+                >
+                  Federal Tax
+                </button>
               </li>
               <li>
-                <a href="#" className="font-body hover:text-igh-gold transition-colors">
-                  Payment Portal
-                </a>
+                <button 
+                  onClick={() => {
+                    window.location.href = '/resources';
+                    setTimeout(() => {
+                      const tabButton = document.querySelector('[value="state"]') as HTMLButtonElement;
+                      if (tabButton) tabButton.click();
+                    }, 100);
+                  }}
+                  className="font-body hover:text-igh-gold transition-colors text-left"
+                >
+                  State Tax
+                </button>
               </li>
               <li>
-                <a href="#" className="hover:text-igh-blue transition-colors">
-                  Secure File Upload
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-igh-blue transition-colors">
-                  Newsletter
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-igh-blue transition-colors">
+                <button 
+                  onClick={() => {
+                    window.location.href = '/resources';
+                    setTimeout(() => {
+                      const tabButton = document.querySelector('[value="calendar"]') as HTMLButtonElement;
+                      if (tabButton) tabButton.click();
+                    }, 100);
+                  }}
+                  className="font-body hover:text-igh-gold transition-colors text-left"
+                >
                   Tax Calendar
-                </a>
+                </button>
+              </li>
+              <li>
+                <button 
+                  onClick={() => {
+                    window.location.href = '/resources';
+                    setTimeout(() => {
+                      const tabButton = document.querySelector('[value="templates"]') as HTMLButtonElement;
+                      if (tabButton) tabButton.click();
+                    }, 100);
+                  }}
+                  className="font-body hover:text-igh-gold transition-colors text-left"
+                >
+                  Letters & Templates
+                </button>
               </li>
             </ul>
           </div>

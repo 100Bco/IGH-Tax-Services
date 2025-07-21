@@ -79,52 +79,7 @@ export function Navigation() {
                 const hoverColor = item.type === "service" ? "hover:text-igh-deep-blue" : "hover:text-igh-gold";
                 const activeUnderlineColor = item.type === "service" ? "bg-igh-navy" : "bg-igh-gold";
                 
-                // Special handling for Resources dropdown
-                if (item.label === "Resources") {
-                  return (
-                    <DropdownMenu key={item.href}>
-                      <DropdownMenuTrigger asChild>
-                        <button className={`font-medium transition-all duration-200 hover:scale-105 relative group tracking-wide flex items-center ${
-                          active 
-                            ? `${baseColor} font-semibold` 
-                            : `text-igh-navy ${hoverColor}`
-                        }`}>
-                          {item.label}
-                          <ChevronDown className="ml-1 h-4 w-4" />
-                          <span className={`absolute -bottom-1 left-0 h-0.5 transition-all duration-200 ${activeUnderlineColor} ${
-                            active ? 'w-full' : 'w-0 group-hover:w-full'
-                          }`}></span>
-                        </button>
-                      </DropdownMenuTrigger>
-                      <DropdownMenuContent align="end" className="w-48 bg-white shadow-lg border">
-                        <DropdownMenuItem asChild>
-                          <Link href="/resources" className="flex items-center w-full cursor-pointer">
-                            <Search className="mr-2 h-4 w-4 text-igh-navy" />
-                            Refund Tracker
-                          </Link>
-                        </DropdownMenuItem>
-                        <DropdownMenuItem asChild>
-                          <Link href="/resources" className="flex items-center w-full cursor-pointer">
-                            <CreditCard className="mr-2 h-4 w-4 text-igh-navy" />
-                            Payment Portal
-                          </Link>
-                        </DropdownMenuItem>
-                        <DropdownMenuItem asChild>
-                          <Link href="/resources" className="flex items-center w-full cursor-pointer">
-                            <Upload className="mr-2 h-4 w-4 text-igh-navy" />
-                            Secure File Upload
-                          </Link>
-                        </DropdownMenuItem>
-                        <DropdownMenuItem asChild>
-                          <Link href="/resources" className="flex items-center w-full cursor-pointer">
-                            <Calendar className="mr-2 h-4 w-4 text-igh-navy" />
-                            Tax Calendar
-                          </Link>
-                        </DropdownMenuItem>
-                      </DropdownMenuContent>
-                    </DropdownMenu>
-                  );
-                }
+
                 
                 return (
                   <Link
